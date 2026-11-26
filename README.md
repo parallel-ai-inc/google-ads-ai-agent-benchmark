@@ -29,7 +29,7 @@ python3 grader/grade.py --replay results --verify
 
 ## Results Summary (`v1.1.0`, Published 2026-11-25)
 
-Paired-model condition medians (`n = 3` models evaluated across all 3 conditions, recoverable whole-task pass count out of 25): **`C1` = 21/25**, **`C2` = 21/25**, **`C3` = 22/25**. In an unpaired `C1` reference run, **Gemini 4 Neon (Chat Only)** passed **25/25** at **208.5s** median wall-clock time (10x to 28x slower than `C2` coding agents).
+Paired-model condition medians (`n = 3` models evaluated across all 3 conditions, recoverable whole-task pass count out of 25): **`C1` = 21/25**, **`C2` = 21/25**, **`C3` = 22/25**. In an unpaired `C1` reference run, **Gemini 4 Neon (Chat Only)** passed **25/25** at **208.5s** median wall-clock time (10.1x to 28.2x the paired models' `C2` Python medians).
 
 | Cond | System | Model ID | Pass (Recov) | Strict JSON | Fields (130) | Median Time | Budgets | Negatives | Conversions | Waste | API v26 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Paired-model condition medians (`n = 3` models evaluated across all 3 conditions
 
 ## Failure-Mode Decomposition (Content Failures)
 
-Each failed attempt is classified mechanically in `grader/grade.py` against pre-registered trap signatures:
+Each failed attempt is classified mechanically in `grader/grade.py` (exact pre-registered trap signatures match first; unmatched numeric-only misses fall back to `arithmetic_or_aggregation`, unmatched classification/rule-field misses in rule-heavy tracks fall back to `google_ads_rule`, and multi-cause or remaining misses file under `mixed_or_unclassified`):
 
 | Failure Mode | `C1` Chat Only | `C2` Python Only | `C3` Python + Skills | Total |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Each failed attempt is classified mechanically in `grader/grade.py` against pre-
 
 - **Why Python (`C2`) mattered:** On 240-to-580-row exports (`B09`, `B19`), raw chat models drifted on dollar sums (`Claude Sonnet 5.5` C1) or burned 30,000 to 68,000 thinking tokens and 3.5 to 8 minutes per task (`Gemini 4 Neon` C1). Adding isolated Python eliminated manual aggregation drift and cut paired median wall-clock latency by 2.7x to 4.4x across models (`Sonnet 5.5`: 32.4s -> 7.4s, `Opus 5.5`: 38.8s -> 11.0s, `GPT-6.2 Astra`: 55.0s -> 20.7s).
 - **Why Python alone left Google Ads errors:** All 9 remaining `C2` failures across paired coding agents were Google Ads domain-rule errors: `B02` (edit-day daily spending limit uses the highest budget active on the edit day, `$270`, not the post-edit `$190`), `B07` (negative keyword ignored punctuation / period handling), `B23` (`Search lost top IS` is not overall `Search lost IS`), `B24` (September 2026 Search manual language deprecation and October 14, 2026 API `v26` Local Services PMax), and `B25` (November 11, 2026 API `v26.2` Demand Gen `OVERLAY_TEXT_ON_VIDEOS`).
-- **Honest `C3` Skills impact (including a regression):** Mounting `google-ads-skills@05e2eb7835` fixed `B02` on Claude Opus 5.5 and `B23` on Claude Sonnet 5.5, changed nothing on 22 of 25 tasks across paired models, could not solve out-of-scope API `v26`/`v26.2` tasks (`B24`/`B25`), and saw a regression on `B07` on Claude Sonnet 5.5 (`T05` was dropped from `unblocked_query_ids`, while `T14` `u.s.` was graded accurately). Separately, Claude Opus 5.5 missed `T14` (`u.s.` vs `us`) in all three conditions (`C1`, `C2`, `C3`), and `dev/engine/gads/metrics.py` inside the Skills pack itself splits `"u.s."` into `["u", "s"]` rather than ignoring periods per Google Ads Help 2453972.
+- **Honest `C3` Skills impact (including a regression):** Mounting `google-ads-skills@05e2eb7835` fixed `B02` on Claude Opus 5.5 and `B23` on Claude Sonnet 5.5, changed nothing on 22 of 25 tasks across paired models, could not solve out-of-scope API `v26`/`v26.2` tasks (`B24`/`B25`), and saw a regression on `B07` on Claude Sonnet 5.5 (`T05`, `"free plumbing quote"`, was dropped from `unblocked_query_ids` by misapplying the phrase negative `"free quote"` across non-contiguous words, while `T14` `u.s.` was graded accurately). Separately, Claude Opus 5.5 missed `T14` (`u.s.` vs `us`) in all three conditions (`C1`, `C2`, `C3`), and `dev/engine/gads/metrics.py` inside the Skills pack itself splits `"u.s."` into `["u", "s"]` rather than ignoring periods per Google Ads Help 2453972 (which explains none of Sonnet 5.5's `T05` regression).
 - **`B24` proto-layout note for `v1.2`:** In Google Ads API `v26`, `local_services_pmax_campaign_settings` nests under `pmax_campaign_settings` on the protobuf wire type; our `v1.1.0` `B24` synthetic JSON simplified that path to top-level `campaign.localServicesPmaxCampaignSettings` to focus on the `countryCode` + `listingId` semantic rule (no evaluated model flagged nesting; all failures were on `countryCode` + `listingId` mutual-exclusivity or September 2026 Search language deprecation). We keep `v1.1.0` frozen and will align exact protobuf nesting in `v1.2`.
 - **Native CLI harnesses:** Evaluations ran in isolated `/tmp/bench-workspaces-v1/` directories outside any git repository via authenticated provider CLIs (`claude`, `codex`, `agy`) with `AGENTS.md`/repo context excluded and zero MCP servers attached.
 
