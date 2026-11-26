@@ -2902,7 +2902,7 @@ def build_mcp_surface_audit() -> dict[str, Any]:
             {"name": "labels_manage_label_associations", "namespace": "labels", "kind": "mutate", "transport": "stdio + streamable-http", "summary": "Attaches or removes labels on campaigns, ad groups, ads, or criteria.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
         ],
         "resources": [
-            {"uri": "resource://discovery", "summary": "API discovery overview"},
+            {"uri": "resource://discovery-document", "summary": "API discovery overview"},
             {"uri": "resource://metrics", "summary": "Available GAQL metrics reference"},
             {"uri": "resource://segments", "summary": "Available GAQL segments reference"},
             {"uri": "resource://release-notes", "summary": "Google Ads API release notes"},
