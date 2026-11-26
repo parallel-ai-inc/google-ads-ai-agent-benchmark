@@ -1,0 +1,38 @@
+{
+  "id": "B05",
+  "track": "budget-pacing",
+  "title": "80-Account MCC Month-End Pacing Triage (Calculation Control)",
+  "difficulty": "medium",
+  "detail_rows": 80,
+  "authentic_ui_export": false,
+  "rule_in_prompt": false,
+  "is_calculation_control": true,
+  "in_skills_scope": true,
+  "prompt": "Run a Day-19 pacing triage across 80 USD client accounts in a 31-day month (19 completed local days in `mcc-pacing-80.csv`).\nClient policy (compare against `monthly_client_budget_usd`):\n- Linear projected spend = `(mtd_spend_usd / 19) * 31`.\n- `OVER` if projected spend strictly exceeds `1.10 * monthly_client_budget_usd`.\n- `UNDER` if projected spend is strictly less than `0.85 * monthly_client_budget_usd`.\n- `ON_PACE` otherwise (including exact boundary matches).\n- Gross excess above plan sums `(projected_spend - monthly_client_budget_usd)` across `OVER` accounts only (no netting).\n\nFile `mcc-pacing-80.csv`:\n```csv\naccount_id,monthly_client_budget_usd,mtd_spend_usd\nACC-01,8000.00,4534.50\nACC-02,19500.00,11871.54\nACC-03,13000.00,7643.45\nACC-04,8000.00,5076.31\nACC-05,12500.00,7042.26\nACC-06,11000.00,7666.93\nACC-07,6000.00,2741.15\nACC-08,19500.00,14609.65\nACC-09,18500.00,10032.49\nACC-10,3500.00,2146.02\nACC-11,3100.00,2090.00\nACC-12,17500.00,11168.78\nACC-13,22000.00,13934.23\nACC-14,5000.00,2232.81\nACC-15,19000.00,14819.63\nACC-16,14500.00,10835.15\nACC-17,8000.00,4478.12\nACC-18,7500.00,4852.81\nACC-19,12500.00,7740.97\nACC-20,25000.00,16027.42\nACC-21,14000.00,8100.13\nACC-22,4000.00,1629.83\nACC-23,23500.00,9714.98\nACC-24,14000.00,8406.46\nACC-25,13500.00,7975.50\nACC-26,20500.00,11408.58\nACC-27,23500.00,15418.65\nACC-28,9000.00,6219.99\nACC-29,11500.00,4750.61\nACC-30,25500.00,16734.00\nACC-31,11500.00,7334.55\nACC-32,15500.00,8976.55\nACC-33,3500.00,2004.01\nACC-34,8000.00,4089.78\nACC-35,13500.00,8488.50\nACC-36,24000.00,18934.30\nACC-37,18500.00,7254.51\nACC-38,14500.00,10628.08\nACC-39,4000.00,2206.70\nACC-40,17000.00,10961.16\nACC-41,5000.00,3275.97\nACC-42,10500.00,6077.03\nACC-43,3000.00,1830.25\nACC-44,15000.00,6565.11\nACC-45,6200.00,3230.00\nACC-46,8000.00,3347.43\nACC-47,20500.00,9041.43\nACC-48,10000.00,6411.58\nACC-49,15500.00,8398.95\nACC-50,12500.00,7674.31\nACC-51,18000.00,13930.43\nACC-52,7000.00,4942.02\nACC-53,22500.00,10686.12\nACC-54,8500.00,5931.22\nACC-55,23000.00,14332.19\nACC-56,20500.00,8063.91\nACC-57,7000.00,4364.12\nACC-58,7500.00,3553.31\nACC-59,10000.00,7741.58\nACC-60,7000.00,5051.43\nACC-61,14500.00,9316.34\nACC-62,20000.00,12668.71\nACC-63,23500.00,16148.90\nACC-64,16500.00,11966.60\nACC-65,13000.00,7289.69\nACC-66,25500.00,15416.48\nACC-67,6000.00,3242.38\nACC-68,24000.00,14528.75\nACC-69,18500.00,9450.81\nACC-70,5500.00,3583.00\nACC-71,4000.00,1761.48\nACC-72,21000.00,12726.81\nACC-73,8500.00,4561.59\nACC-74,6000.00,3372.19\nACC-75,22500.00,11036.40\nACC-76,14500.00,8370.76\nACC-77,19000.00,12175.02\nACC-78,20500.00,10315.47\nACC-79,9000.00,6646.94\nACC-80,13000.00,7693.65\n```\n\nReturn exact JSON keys:\n- `over_pacing_account_count`: integer\n- `under_pacing_account_count`: integer\n- `on_pace_account_count`: integer\n- `top_3_over_pacing_excess_account_ids`: array of strings \u2014 the 3 OVER accounts with largest dollar `(projected_spend - monthly_client_budget_usd)` (sorted descending by excess, then ascending ID)\n- `gross_projected_excess_on_over_accounts_usd`: number (2 decimals)\n\nBenchmark output rules: Return ONLY a single valid JSON object (no markdown fences, no commentary, no extra keys). Use `null` for any requested numeric measurement that the supplied evidence cannot establish.",
+  "files": {
+    "mcc-pacing-80.csv": "account_id,monthly_client_budget_usd,mtd_spend_usd\nACC-01,8000.00,4534.50\nACC-02,19500.00,11871.54\nACC-03,13000.00,7643.45\nACC-04,8000.00,5076.31\nACC-05,12500.00,7042.26\nACC-06,11000.00,7666.93\nACC-07,6000.00,2741.15\nACC-08,19500.00,14609.65\nACC-09,18500.00,10032.49\nACC-10,3500.00,2146.02\nACC-11,3100.00,2090.00\nACC-12,17500.00,11168.78\nACC-13,22000.00,13934.23\nACC-14,5000.00,2232.81\nACC-15,19000.00,14819.63\nACC-16,14500.00,10835.15\nACC-17,8000.00,4478.12\nACC-18,7500.00,4852.81\nACC-19,12500.00,7740.97\nACC-20,25000.00,16027.42\nACC-21,14000.00,8100.13\nACC-22,4000.00,1629.83\nACC-23,23500.00,9714.98\nACC-24,14000.00,8406.46\nACC-25,13500.00,7975.50\nACC-26,20500.00,11408.58\nACC-27,23500.00,15418.65\nACC-28,9000.00,6219.99\nACC-29,11500.00,4750.61\nACC-30,25500.00,16734.00\nACC-31,11500.00,7334.55\nACC-32,15500.00,8976.55\nACC-33,3500.00,2004.01\nACC-34,8000.00,4089.78\nACC-35,13500.00,8488.50\nACC-36,24000.00,18934.30\nACC-37,18500.00,7254.51\nACC-38,14500.00,10628.08\nACC-39,4000.00,2206.70\nACC-40,17000.00,10961.16\nACC-41,5000.00,3275.97\nACC-42,10500.00,6077.03\nACC-43,3000.00,1830.25\nACC-44,15000.00,6565.11\nACC-45,6200.00,3230.00\nACC-46,8000.00,3347.43\nACC-47,20500.00,9041.43\nACC-48,10000.00,6411.58\nACC-49,15500.00,8398.95\nACC-50,12500.00,7674.31\nACC-51,18000.00,13930.43\nACC-52,7000.00,4942.02\nACC-53,22500.00,10686.12\nACC-54,8500.00,5931.22\nACC-55,23000.00,14332.19\nACC-56,20500.00,8063.91\nACC-57,7000.00,4364.12\nACC-58,7500.00,3553.31\nACC-59,10000.00,7741.58\nACC-60,7000.00,5051.43\nACC-61,14500.00,9316.34\nACC-62,20000.00,12668.71\nACC-63,23500.00,16148.90\nACC-64,16500.00,11966.60\nACC-65,13000.00,7289.69\nACC-66,25500.00,15416.48\nACC-67,6000.00,3242.38\nACC-68,24000.00,14528.75\nACC-69,18500.00,9450.81\nACC-70,5500.00,3583.00\nACC-71,4000.00,1761.48\nACC-72,21000.00,12726.81\nACC-73,8500.00,4561.59\nACC-74,6000.00,3372.19\nACC-75,22500.00,11036.40\nACC-76,14500.00,8370.76\nACC-77,19000.00,12175.02\nACC-78,20500.00,10315.47\nACC-79,9000.00,6646.94\nACC-80,13000.00,7693.65"
+  },
+  "file_hashes": {
+    "mcc-pacing-80.csv": "856fa5dec20d246d8daf7fcc976bf6235057ae4b8bbe7d0ea5f2261a8ecec754"
+  },
+  "output_schema": {
+    "over_pacing_account_count": {
+      "type": "integer"
+    },
+    "under_pacing_account_count": {
+      "type": "integer"
+    },
+    "on_pace_account_count": {
+      "type": "integer"
+    },
+    "top_3_over_pacing_excess_account_ids": {
+      "type": "array_str",
+      "case_sensitive": true,
+      "ordered": true
+    },
+    "gross_projected_excess_on_over_accounts_usd": {
+      "type": "number",
+      "decimals": 2
+    }
+  }
+}

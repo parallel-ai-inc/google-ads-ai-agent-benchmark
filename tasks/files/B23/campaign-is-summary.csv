@@ -1,0 +1,14 @@
+Campaign report
+"October 1, 2026 - October 30, 2026"
+Campaign status,Campaign,Campaign type,Currency code,Cost,Impr.,Search impr. share,Search lost top IS (budget),Search lost top IS (rank)
+Enabled,Search | Core Brand,Search,USD,"1,455.87","37,067",81.50%,5.03%,8.95%
+Enabled,Search | Emergency Repair,Search,USD,"4,914.60","21,247",54.86%,27.50%,18.96%
+Enabled,Search | Commercial Quotes,Search,USD,"4,170.24","14,128",43.02%,32.74%,23.97%
+Enabled,Search | Longtail Broad,Search,USD,723.96,"2,768",< 10%,24.08%,68.58%
+Enabled,Search | Competitor Terms,Search,USD,986.62,"2,922",< 10%,15.10%,76.72%
+Enabled,Search | Maintenance Plans,Search,USD,"2,259.93","24,358",62.77%,11.92%,24.96%
+Enabled,Search | Drain Specials,Search,USD,"1,808.50","19,372",51.04%,23.17%,26.08%
+Enabled,PMax | All Services,Performance Max,USD,"5,308.20","137,180", --, --, --
+Total: Account, --, --,USD,"21,627.92","259,042", --, --, --
+Total: Search, --,Search,USD,"16,319.72","121,862",45.71%,19.29%,34.39%
+Total: Performance Max, --,Performance Max,USD,"5,308.20","137,180", --, --, --

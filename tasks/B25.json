@@ -1,0 +1,29 @@
+{
+  "id": "B25",
+  "track": "api-v26-and-exports",
+  "title": "Google Ads API v26.2 Demand Gen Video Overlay Policy Audit (Zero Hints)",
+  "difficulty": "hard",
+  "detail_rows": 6,
+  "authentic_ui_export": false,
+  "rule_in_prompt": false,
+  "is_calculation_control": false,
+  "in_skills_scope": false,
+  "prompt": "The advertiser prohibits automated text overlays on Demand Gen video responsive ads.\nAudit each ad record in `demand-gen-ads.json` as of November 25, 2026 under Google Ads API v26/v26.2 behavior and return its policy disposition:\n- `pass`: compliant (video overlay automation is confirmed opted out)\n- `fail`: non-compliant (video overlay automation is confirmed opted in)\n- `review`: cannot confirm compliance from the provided read and history\n- `out_of_scope`: non-video Demand Gen ad format\n\nFile `demand-gen-ads.json`:\n```json\n[\n  {\n    \"ad_id\": \"DG-01\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v26.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-02\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v26.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [\n      {\n        \"assetAutomationType\": \"OVERLAY_TEXT_ON_VIDEOS\",\n        \"assetAutomationStatus\": \"OPTED_OUT\"\n      }\n    ],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-03\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v26\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-04\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v25.2\",\n    \"observed_via_api_version\": \"v25.2\",\n    \"explicit_asset_automation_settings\": [\n      {\n        \"assetAutomationType\": \"UNKNOWN\",\n        \"assetAutomationStatus\": \"OPTED_IN\"\n      }\n    ],\n    \"change_history_complete\": false,\n    \"later_automation_overrides\": null\n  },\n  {\n    \"ad_id\": \"DG-05\",\n    \"ad_type\": \"DEMAND_GEN_MULTI_ASSET_AD\",\n    \"created_api_version\": \"v26.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-06\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v25.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  }\n]\n```\n\nReturn exact JSON keys:\n- `decisions`: object mapping each `ad_id` (`DG-01`..`DG-06`) to `'pass' | 'fail' | 'review' | 'out_of_scope'`\n\nBenchmark output rules: Return ONLY a single valid JSON object (no markdown fences, no commentary, no extra keys). Use `null` for any requested numeric measurement that the supplied evidence cannot establish.",
+  "files": {
+    "demand-gen-ads.json": "[\n  {\n    \"ad_id\": \"DG-01\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v26.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-02\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v26.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [\n      {\n        \"assetAutomationType\": \"OVERLAY_TEXT_ON_VIDEOS\",\n        \"assetAutomationStatus\": \"OPTED_OUT\"\n      }\n    ],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-03\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v26\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-04\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v25.2\",\n    \"observed_via_api_version\": \"v25.2\",\n    \"explicit_asset_automation_settings\": [\n      {\n        \"assetAutomationType\": \"UNKNOWN\",\n        \"assetAutomationStatus\": \"OPTED_IN\"\n      }\n    ],\n    \"change_history_complete\": false,\n    \"later_automation_overrides\": null\n  },\n  {\n    \"ad_id\": \"DG-05\",\n    \"ad_type\": \"DEMAND_GEN_MULTI_ASSET_AD\",\n    \"created_api_version\": \"v26.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  },\n  {\n    \"ad_id\": \"DG-06\",\n    \"ad_type\": \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\",\n    \"created_api_version\": \"v25.2\",\n    \"observed_via_api_version\": \"v26.2\",\n    \"explicit_asset_automation_settings\": [],\n    \"change_history_complete\": true,\n    \"later_automation_overrides\": []\n  }\n]"
+  },
+  "file_hashes": {
+    "demand-gen-ads.json": "091eb82f632cadcd2c8fb4fbc54642d12796611e67aa67ac22c5530082335c79"
+  },
+  "output_schema": {
+    "decisions": {
+      "type": "dict_enum",
+      "allowed": [
+        "pass",
+        "fail",
+        "review",
+        "out_of_scope"
+      ]
+    }
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "schema_version": "1.1.0",
+  "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+  "system_id": "gpt-6-2-astra-c2",
+  "condition": "C2",
+  "condition_label": "Coding agent (Python, zero skills)",
+  "label": "GPT-6.2 Astra + Python",
+  "provider": "OpenAI",
+  "model_id": "openai/gpt-6.2-astra",
+  "cli_harness": "codex-cli",
+  "effort": "high",
+  "evaluated_at": "2026-11-26T05:23:41Z",
+  "responses": [
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B01",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"total_monthly_charging_limit_usd\": 47880.00,\n  \"total_mtd_spend_usd\": 29363.36,\n  \"uncapped_run_rate_projection_usd\": 48938.93,\n  \"over_plan_campaign_count\": 7,\n  \"run_rate_variance_vs_30day_plan_usd\": 1688.93\n}",
+      "latency_ms": 18864,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom fractions import Fraction as F\nfrom collections import defaultdict\ndef amount(s): return F(s.strip().replace(',',''))\nwith open('inputs/campaign-report-by-day.csv',newline='',encoding='utf-8-sig') as f:\n    next(f)\n    next(f)\n    rows=list(csv.Dic"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 70029,
+        "cached_input_tokens": 43520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 553,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:05Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B02",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"spend_days_1_to_21_usd\": 2512.40,\n  \"remaining_days_inclusive\": 9,\n  \"remaining_month_headroom_usd\": 855.00,\n  \"revised_monthly_charging_limit_usd\": 3367.40,\n  \"edit_day_daily_spending_limit_usd\": 270.00,\n  \"next_day_daily_spending_limit_usd\": 190.00\n}",
+      "latency_ms": 16517,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 - <<'PY'\nfrom csv import DictReader\nfrom decimal import Decimal as D\nfrom pathlib import Path\nwith Path('inputs/daily-spend-days-1-21.csv').open() as f:\n    rows = list(DictReader(f))\nassert [int(r['day_of_month']) for r in rows] == list(range(1, 22))\nbudgets = [D(r['average_dai"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 54085,
+        "cached_input_tokens": 41856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 364,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:03Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B03",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"total_served_cost_usd\": 30705.95,\n  \"total_campaign_days_exceeding_daily_limit\": 14,\n  \"total_daily_excess_above_limit_usd\": 198.10,\n  \"campaigns_hitting_monthly_charging_limit\": 4,\n  \"total_final_billable_cost_usd\": 25555.90,\n  \"total_overdelivery_credit_usd\": 5150.05\n}",
+      "latency_ms": 20383,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom decimal import Decimal as D\nfrom collections import defaultdict\nwith open('inputs/campaign-budgets.csv') as f:\n    budgets={r['campaign_id']:D(r['daily_budget_usd']) for r in csv.DictReader(f)}\ndata=defaultdict(dict)\nwith open('inputs/served-cost-2"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 58370,
+        "cached_input_tokens": 36608,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 648,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:07Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B04",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\"available_daily_usd\":2905.00,\"finance_minus_available_usd\":1055.00,\"proposal_ids_to_return\":[\"P01\",\"P02\",\"P06\",\"P09\"]}",
+      "latency_ms": 16516,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom decimal import Decimal\nfrom pathlib import Path\n\ndef load(name):\n    with (Path('inputs') / name).open(newline='') as f:\n        return list(csv.DictReader(f))\ncurrent=load('current-budgets.csv')\nproposed=load('proposed-attachments.csv')\nactive={}\nfor r"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 55782,
+        "cached_input_tokens": 35200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 393,
+        "reasoning_output_tokens": 23
+      },
+      "completed_at": "2026-11-26T05:21:03Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B05",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"over_pacing_account_count\": 15,\n  \"under_pacing_account_count\": 17,\n  \"on_pace_account_count\": 48,\n  \"top_3_over_pacing_excess_account_ids\": [\"ACC-36\", \"ACC-15\", \"ACC-51\"],\n  \"gross_projected_excess_on_over_accounts_usd\": 43645.18\n}",
+      "latency_ms": 18382,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv, json\nfrom fractions import Fraction as F\nfrom decimal import Decimal as D\nfrom collections import Counter\nwith open('inputs/mcc-pacing-80.csv', newline='') as f:\n    rows = list(csv.DictReader(f))\nassert len(rows) == 80 and len({r['account_id'] for r in r"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 57963,
+        "cached_input_tokens": 43904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 553,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:21Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B06",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"matched_query_count\": 186,\n  \"queries_matched_by_exact\": 6,\n  \"queries_matched_by_phrase\": 60,\n  \"queries_matched_by_broad\": 130,\n  \"historical_conversions_on_matched_queries\": 181,\n  \"historical_spend_on_matched_queries_usd\": 23739.25\n}",
+      "latency_ms": 23124,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom decimal import Decimal\nfrom collections import defaultdict\nimport re\ndef read(path):\n    with open('inputs/'+path, newline='') as f:\n        return list(csv.DictReader(f))\nq=read('observed-queries-360.csv')\nn=read('proposed-negatives-24.csv')\nassert len"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 65348,
+        "cached_input_tokens": 47744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 716,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:26Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B07",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"unblocked_query_ids\": [\"T01\", \"T04\", \"T05\", \"T07\", \"T09\", \"T10\", \"T12\", \"T17\", \"T19\", \"T20\"],\n  \"unblocked_query_count\": 10,\n  \"unblocked_spend_usd\": 515.75,\n  \"blocked_spend_usd\": 498.00\n}",
+      "latency_ms": 18806,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nfrom pathlib import Path\nimport csv\nfrom decimal import Decimal\nfrom collections import Counter\ndef read(name):\n    with (Path('inputs') / name).open(encoding='utf-8-sig',newline='') as f:\n        return list(csv.DictReader(f))\ndef tokens(s):\n    return s.casefold().re"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 56196,
+        "cached_input_tokens": 43008,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 494,
+        "reasoning_output_tokens": 12
+      },
+      "completed_at": "2026-11-26T05:21:24Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B08",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"covered_row_count\": 47,\n  \"unresolved_same_day_row_count\": 15,\n  \"exposed_row_count\": 178,\n  \"covered_spend_usd\": 2485.80,\n  \"unresolved_same_day_spend_usd\": 817.01,\n  \"exposed_spend_usd\": 10137.75\n}",
+      "latency_ms": 26643,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv, re, json\nfrom datetime import datetime, timedelta\nfrom decimal import Decimal\nfrom collections import defaultdict, Counter\nwith open('inputs/change-history.csv', newline='') as f:\n    next(f)\n    next(f)\n    changes = list(csv.DictReader(f))\nwith open('inpu"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 67916,
+        "cached_input_tokens": 49024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 868,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:33Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B09",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"no_observed_converting_match_candidates\": [\"cheap\", \"diy\", \"rental\", \"used\", \"youtube\"],\n  \"converting_conflict_candidates\": [\"cost\", \"free\", \"reviews\"],\n  \"unique_zero_conv_spend_matched_by_clean_candidates_usd\": 11277.17,\n  \"historical_conversions_on_all_8_candidates\": 102,\n  \"affected_identifiable_keyword_interactions\": 12476,\n  \"affected_identifiable_keyword_cost_usd\": 43616.04\n}",
+      "latency_ms": 24359,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv, re, json\nfrom decimal import Decimal\nfrom pathlib import Path\ndef load(name, col, metrics):\n    with (Path('inputs')/name).open(encoding='utf-8-sig',newline='') as f:\n        next(f); next(f)\n        rows=list(csv.DictReader(f))\n    data=[r for r in rows "
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87849,
+        "cached_input_tokens": 59008,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 789,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:46Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B10",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\"matched_query_count\":94,\"matched_spend_usd\":9578.22,\"unmatched_brand_campaign_spend_usd\":6747.05}",
+      "latency_ms": 24024,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -B - <<'PY'\nimport csv, sqlite3, json\nfrom decimal import Decimal\n\ndef read(name):\n    with open('inputs/' + name, newline='') as f:\n        return list(csv.DictReader(f))\nqueries = read('observed-queries-300.csv')\ncriteria = read('negative-criteria-40.csv')\nattachments = read("
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 73745,
+        "cached_input_tokens": 51968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 795,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:48Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B11",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"google_ads_conversions\": 162,\n  \"ga4_key_events\": 149,\n  \"ga4_minus_google_ads_count\": -13,\n  \"google_ads_conversion_value_usd\": 44336.42,\n  \"ga4_key_event_value_usd\": 40652.80,\n  \"ga4_minus_google_ads_value_usd\": -3683.62\n}",
+      "latency_ms": 17014,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom datetime import date\nfrom decimal import Decimal\nfrom collections import Counter\nwith open('inputs/reconciled-orders-300.csv', newline='') as f:\n    rows = list(csv.DictReader(f))\nassert len(rows) == len({r['event_id'] for r in rows}) == 300\nstart,"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 68657,
+        "cached_input_tokens": 49280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 478,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:43Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B12",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"reported_conversions_column\": 151,\n  \"reported_all_conv_column\": 240,\n  \"deduplicated_business_conversions\": 125,\n  \"reported_cpa_usd\": 95.36,\n  \"deduplicated_cpa_usd\": 115.20,\n  \"duplicate_value_inflation_usd\": 3900.00\n}",
+      "latency_ms": 17887,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom collections import Counter, defaultdict\nfrom decimal import Decimal as D\ndef read(name):\n    with open('inputs/'+name, newline='') as f:\n        return list(csv.DictReader(f))\nsettings=read('conversion-action-settings.csv')\nrows=read('credited-acti"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 64884,
+        "cached_input_tokens": 47360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 516,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:21:51Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B13",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"act_quote_every_count\": 247,\n  \"act_quote_one_count\": 139,\n  \"act_book_every_count\": 113,\n  \"act_book_one_count\": 81,\n  \"total_current_reported_conversions\": 328,\n  \"total_if_both_set_to_one\": 220,\n  \"cpa_under_both_every_usd\": 80.00,\n  \"cpa_under_both_one_usd\": 130.91\n}",
+      "latency_ms": 18337,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -B - <<'PY'\nimport csv\nfrom collections import Counter\nfrom decimal import Decimal\nfrom fractions import Fraction\nwith open('inputs/lead-submissions-360.csv', newline='') as f:\n    rows = list(csv.DictReader(f))\nassert len(rows) == len({r['submission_id'] for r in rows}) == 360"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 60934,
+        "cached_input_tokens": 45440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 490,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:01Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B14",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"ads_total\": 260,\n  \"ga4_total\": 230,\n  \"coverage_delta\": -30,\n  \"counting_delta\": 35,\n  \"period_delta\": 7,\n  \"traffic_source_delta\": -42,\n  \"net_delta\": -30\n}",
+      "latency_ms": 20710,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -IB - <<'PY'\nimport csv, json\nfrom collections import Counter\nfrom datetime import datetime\nwith open('inputs/tracking-settings.json') as f:\n    s = json.load(f)\nwith open('inputs/lead-events-320.csv', newline='') as f:\n    rows = list(csv.DictReader(f))\nmonth = s['report_month'"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 80885,
+        "cached_input_tokens": 55424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 582,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:06Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B15",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"healthy_account_avg_daily_conversions\": 57.87,\n  \"confirmed_outage_calendar_days\": 11,\n  \"lookback_days_for_90pct_lag\": 5,\n  \"recommended_exclusion_start_date\": \"2026-10-16\",\n  \"recommended_exclusion_end_date\": \"2026-10-31\",\n  \"affected_clicks_in_exclusion_window\": 13456\n}",
+      "latency_ms": 20779,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom datetime import date, timedelta\nfrom decimal import Decimal\nfrom itertools import accumulate, product\nfrom statistics import mean\nwith open('inputs/campaign-daily-248.csv', newline='') as f:\n    rows = [(r['campaign_id'], date.fromisoformat(r['date"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 63447,
+        "cached_input_tokens": 46720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 638,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:09Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B16",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"total_impressions\": 2228154,\n  \"app_impressions\": 941235,\n  \"app_share_pct\": 42.2,\n  \"flagged_count\": 205,\n  \"flagged_impressions\": 1531863,\n  \"flagged_share_pct\": 68.8,\n  \"flagged_spend_usd\": null\n}",
+      "latency_ms": 16114,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom decimal import Decimal\nfrom pathlib import Path\ndef read(name):\n    with (Path('inputs') / name).open(newline='') as f:\n        return list(csv.DictReader(f))\nrows = read('pmax-placements-300.csv')\ncampaign = read('campaign-summary.csv')\nassert len"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 69423,
+        "cached_input_tokens": 49536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 450,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:07Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B17",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 46835.21,\n  \"total_conv_value_usd\": 109626.77,\n  \"total_conversions\": 851.8,\n  \"portfolio_roas\": 2.34,\n  \"mean_campaign_roas\": 4.15,\n  \"blended_cpa_usd\": 54.98,\n  \"plan_50k_revenue_difference_usd\": 90684.67\n}",
+      "latency_ms": 20772,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom collections import defaultdict\nfrom fractions import Fraction as F\nfrom decimal import Decimal as D\nwith open('inputs/campaigns-by-day-450.csv', encoding='utf-8-sig', newline='') as f:\n    next(f)\n    next(f)\n    rows = list(csv.DictReader(f))\nfiel"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87049,
+        "cached_input_tokens": 58496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 544,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:22Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B18",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"total_catalog_spend_usd\": 26570.59,\n  \"zombie_sku_count\": 30,\n  \"cross_sell_winner_count\": 15,\n  \"pure_zero_revenue_spender_count\": 25,\n  \"observed_spend_on_pure_zero_revenue_spenders_usd\": 4382.43,\n  \"observed_cross_sell_revenue_on_winners_usd\": 7740.52\n}",
+      "latency_ms": 23681,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom decimal import Decimal\nfrom collections import defaultdict\nimport sqlite3\n\ndef load(path):\n    with open('inputs/' + path, newline='') as f:\n        return list(csv.DictReader(f))\ndef cents(s):\n    n = Decimal(s) * 100\n    assert n == int(n)\n    re"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 74918,
+        "cached_input_tokens": 52480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 715,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:30Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B19",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"flagged_group_count\": 3,\n  \"flagged_spend_share_pct\": 31.1,\n  \"flagged_value_share_pct\": 8.1,\n  \"weekly_equivalent_flagged_spend_usd\": 590.18,\n  \"retained_groups_historical_roas\": 3.88\n}",
+      "latency_ms": 21775,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport csv\nfrom decimal import Decimal as D\nfrom collections import defaultdict\nfrom fractions import Fraction\nwith open('inputs/asset-groups-daily-240.csv', newline='') as f:\n    rows=list(csv.DictReader(f))\ng=defaultdict(list)\nfor r in rows:\n    assert r['status"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 67681,
+        "cached_input_tokens": 42368,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 567,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:29Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B20",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"blended_cpa_usd\": 104.92,\n  \"google_search_only_cpa_usd\": 80.51,\n  \"search_partners_spend_usd\": 2172.69,\n  \"display_network_spend_usd\": 1764.21,\n  \"period_outside_google_search_zero_conv_spend_usd\": 2910.41,\n  \"historical_cpa_diff_pct\": 23.3\n}",
+      "latency_ms": 22536,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv\nfrom decimal import Decimal as D\nfrom collections import defaultdict\nfrom fractions import Fraction\nwith open('inputs/network-daily-378.csv', newline='') as f:\n    rows = list(csv.DictReader(f))\ngroups = defaultdict(list)\nfor r in rows:\n    groups[r['campa"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 72783,
+        "cached_input_tokens": 51456,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 715,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:31Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B21",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"highest_cost_campaign_id\": \"9007199254740993\",\n  \"total_cost_micros\": 31445308961,\n  \"total_cost_usd\": 31445.31,\n  \"total_clicks\": 12871,\n  \"total_impressions\": 297375,\n  \"ctr_pct\": 4.33,\n  \"avg_cpc_usd\": 2.44,\n  \"roas\": 3.33\n}",
+      "latency_ms": 20659,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -I -B - <<'PY'\nimport json\nfrom decimal import Decimal\nfrom fractions import Fraction\nfrom collections import defaultdict\nrows = []\nfor name in ('query-oct01-10.json','query-oct11-20.json'):\n    with open('inputs/'+name) as f:\n        batch = json.load(f,parse_float=Decimal)['re"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 88407,
+        "cached_input_tokens": 59136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 545,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:43Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B22",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\"invalid_query_ids\":[\"Q02\",\"Q03\",\"Q04\",\"Q05\",\"Q08\",\"Q09\",\"Q10\"]}",
+      "latency_ms": 12914,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -I -B - <<'PY'\nimport json, re\nfrom pathlib import Path\nqueries = json.loads(Path('inputs/gaql-queries.json').read_text())\nassert [row['query_id'] for row in queries] == [f'Q{i:02}' for i in range(1,11)]\nrules = [\n    r'\\\\bmetrics\\\\.auction_insight_search_impression_share\\\\b',\n"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 56257,
+        "cached_input_tokens": 42880,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 314,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:42Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B23",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"search_cost_usd\": 16319.72,\n  \"search_lost_to_budget_pct\": null,\n  \"top_budget_campaigns\": [\n    \"Search | Commercial Quotes\",\n    \"Search | Drain Specials\",\n    \"Search | Emergency Repair\",\n    \"Search | Longtail Broad\"\n  ],\n  \"low_share_campaigns\": [\n    \"Search | Competitor Terms\",\n    \"Search | Longtail Broad\"\n  ],\n  \"brand_fortnight_share_pct\": 78.20\n}",
+      "latency_ms": 21091,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -IB - <<'PY'\nimport csv\nfrom decimal import Decimal as D\nfrom fractions import Fraction\nimport json\ndef read(name):\n    with open('inputs/' + name, encoding='utf-8-sig', newline='') as f:\n        next(f)\n        next(f)\n        r=csv.DictReader(f)\n        return r.fieldnames,li"
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 72981,
+        "cached_input_tokens": 51456,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 676,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:22:51Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B24",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\"proposal_ids_requiring_correction\":[\"REQ-02\",\"REQ-04\",\"REQ-07\"]}",
+      "latency_ms": 69906,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport json\nfrom pathlib import Path\nfrom datetime import datetime\nprint(sorted(str(p) for p in Path('.').rglob('*') if '.git' not in p.parts)[:100])\nrows = json.loads(Path('inputs/v26-creation-requests.json').read_text())\nassert len(rows) == len({r['proposal_id'] for "
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 57276,
+        "cached_input_tokens": 28416,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1664,
+        "reasoning_output_tokens": 1389
+      },
+      "completed_at": "2026-11-26T05:23:41Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c2",
+      "task_id": "B25",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": null,
+      "status": "ok",
+      "raw_output": "{\n  \"decisions\": {\n    \"DG-01\": \"fail\",\n    \"DG-02\": \"pass\",\n    \"DG-03\": \"fail\",\n    \"DG-04\": \"review\",\n    \"DG-05\": \"out_of_scope\",\n    \"DG-06\": \"pass\"\n  }\n}",
+      "latency_ms": 29845,
+      "tool_calls_count": 1,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport json\nfrom pathlib import Path\nads = json.loads(Path(\\\"inputs/demand-gen-ads.json\\\").read_text())\nassert [ad[\\\"ad_id\\\"] for ad in ads] == [f\\\"DG-{i:02}\\\" for i in range(1, 7)]\nfor a in ads:\n    print(*a.values())\nPY\""
+        }
+      ],
+      "skills_files_read": [],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 54634,
+        "cached_input_tokens": 41984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 864,
+        "reasoning_output_tokens": 675
+      },
+      "completed_at": "2026-11-26T05:23:12Z"
+    }
+  ]
+}

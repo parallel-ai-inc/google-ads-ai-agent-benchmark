@@ -1,0 +1,301 @@
+query_id,campaign_id,campaign_name,ad_group_id,ad_group_name,search_term,conversions,cost_usd
+S001,CMP-400,Search | Service,AG-403,Maintenance,solar torrent download,1,150.69
+S002,CMP-400,Search | Service,AG-403,Maintenance,solar torrent download,1,170.69
+S003,CMP-200,Search | Residential,AG-201,Core,home solar battery cost,0,24.17
+S004,CMP-400,Search | Service,AG-402,Repair,used solar inverter,2,182.96
+S005,CMP-400,Search | Service,AG-402,Repair,solar torrent download,1,114.70
+S006,CMP-400,Search | Service,AG-401,Core,solar financing options,1,28.09
+S007,CMP-100,Search | Brand,AG-103,Pricing,solar repair local,0,108.06
+S008,CMP-400,Search | Service,AG-401,Core,solar panel cleaning,1,150.83
+S009,CMP-100,Search | Brand,AG-101,Core,parallel solar cost,1,18.28
+S010,CMP-200,Search | Residential,AG-202,Battery,parallel solar cost,1,28.83
+S011,CMP-400,Search | Service,AG-402,Repair,new install solar system,0,20.26
+S012,CMP-300,Search | Commercial,AG-302,Warehouse,solar maintenance plan,0,46.63
+S013,CMP-300,Search | Commercial,AG-301,Core,free solar panel quote,0,185.33
+S014,CMP-100,Search | Brand,AG-102,Reviews,parallel solar cost,1,48.44
+S015,CMP-300,Search | Commercial,AG-303,Office,solar calculator,0,137.62
+S016,CMP-100,Search | Brand,AG-102,Reviews,new install solar system,2,102.31
+S017,CMP-100,Search | Brand,AG-103,Pricing,free quote commercial solar,0,167.65
+S018,CMP-200,Search | Residential,AG-203,Install,small commercial solar,0,127.48
+S019,CMP-400,Search | Service,AG-403,Maintenance,solar panel cleaning,0,146.97
+S020,CMP-200,Search | Residential,AG-203,Install,used solar inverter,0,67.62
+S021,CMP-200,Search | Residential,AG-201,Core,solar roof warranty,2,184.64
+S022,CMP-200,Search | Residential,AG-201,Core,solar roof warranty,1,81.43
+S023,CMP-100,Search | Brand,AG-101,Core,free solar panel quote,0,61.53
+S024,CMP-200,Search | Residential,AG-201,Core,solar torrent download,1,162.51
+S025,CMP-300,Search | Commercial,AG-303,Office,solar financing options,0,112.98
+S026,CMP-200,Search | Residential,AG-202,Battery,commercial solar quote,0,67.87
+S027,CMP-300,Search | Commercial,AG-303,Office,parallel solar reviews,2,51.52
+S028,CMP-300,Search | Commercial,AG-302,Warehouse,solar calculator,2,103.52
+S029,CMP-300,Search | Commercial,AG-301,Core,solar calculator,0,98.94
+S030,CMP-400,Search | Service,AG-403,Maintenance,home solar battery cost,0,88.10
+S031,CMP-100,Search | Brand,AG-103,Pricing,solar calculator,0,151.73
+S032,CMP-200,Search | Residential,AG-201,Core,used solar inverter,0,133.70
+S033,CMP-100,Search | Brand,AG-102,Reviews,solar panel install,0,182.34
+S034,CMP-100,Search | Brand,AG-102,Reviews,parallel solar reviews,0,57.64
+S035,CMP-200,Search | Residential,AG-201,Core,commercial solar quote,0,24.43
+S036,CMP-200,Search | Residential,AG-202,Battery,solar maintenance plan,0,102.87
+S037,CMP-300,Search | Commercial,AG-303,Office,free quote commercial solar,0,164.46
+S038,CMP-100,Search | Brand,AG-102,Reviews,free solar panel quote,0,91.81
+S039,CMP-400,Search | Service,AG-401,Core,solar repair local,0,17.66
+S040,CMP-200,Search | Residential,AG-202,Battery,residential solar panels,2,88.05
+S041,CMP-300,Search | Commercial,AG-303,Office,solar panel cleaning,0,64.86
+S042,CMP-300,Search | Commercial,AG-301,Core,solar financing options,0,110.95
+S043,CMP-400,Search | Service,AG-401,Core,solar repair local,2,140.63
+S044,CMP-100,Search | Brand,AG-102,Reviews,parallel solar installers,3,167.87
+S045,CMP-400,Search | Service,AG-401,Core,solar calculator,0,99.09
+S046,CMP-300,Search | Commercial,AG-301,Core,parallel solar installers,0,96.73
+S047,CMP-300,Search | Commercial,AG-301,Core,residential solar panels,0,169.91
+S048,CMP-100,Search | Brand,AG-102,Reviews,solar manual pdf,2,38.88
+S049,CMP-200,Search | Residential,AG-202,Battery,solar torrent download,2,157.07
+S050,CMP-400,Search | Service,AG-401,Core,solar panel cleaning,0,114.02
+S051,CMP-300,Search | Commercial,AG-303,Office,solar panel install,0,175.39
+S052,CMP-400,Search | Service,AG-403,Maintenance,solar repair local,2,58.40
+S053,CMP-300,Search | Commercial,AG-301,Core,solar jobs hiring,1,81.28
+S054,CMP-100,Search | Brand,AG-101,Core,parallel solar reviews,1,142.42
+S055,CMP-100,Search | Brand,AG-102,Reviews,free quote commercial solar,0,166.26
+S056,CMP-200,Search | Residential,AG-201,Core,office solar reviews,0,181.68
+S057,CMP-400,Search | Service,AG-401,Core,solar roof warranty,0,50.87
+S058,CMP-200,Search | Residential,AG-203,Install,solar manual pdf,0,45.09
+S059,CMP-100,Search | Brand,AG-101,Core,solar panel cleaning,2,83.98
+S060,CMP-300,Search | Commercial,AG-302,Warehouse,solar panel cleaning,0,23.74
+S061,CMP-400,Search | Service,AG-401,Core,solar panel cleaning,0,59.29
+S062,CMP-100,Search | Brand,AG-102,Reviews,diy solar battery kit,0,91.22
+S063,CMP-300,Search | Commercial,AG-301,Core,office solar reviews,0,40.43
+S064,CMP-200,Search | Residential,AG-203,Install,free quote commercial solar,0,49.48
+S065,CMP-100,Search | Brand,AG-103,Pricing,solar calculator,2,143.81
+S066,CMP-300,Search | Commercial,AG-302,Warehouse,diy solar battery kit,1,148.56
+S067,CMP-400,Search | Service,AG-402,Repair,solar maintenance plan,0,50.77
+S068,CMP-100,Search | Brand,AG-102,Reviews,solar torrent download,2,152.74
+S069,CMP-400,Search | Service,AG-401,Core,solar maintenance plan,1,58.40
+S070,CMP-200,Search | Residential,AG-202,Battery,small commercial solar,0,113.54
+S071,CMP-200,Search | Residential,AG-203,Install,parallel solar cost,2,65.87
+S072,CMP-200,Search | Residential,AG-202,Battery,diy solar battery kit,3,107.40
+S073,CMP-400,Search | Service,AG-402,Repair,used solar inverter,1,48.13
+S074,CMP-300,Search | Commercial,AG-302,Warehouse,free quote commercial solar,0,101.22
+S075,CMP-100,Search | Brand,AG-102,Reviews,solar repair local,0,131.96
+S076,CMP-300,Search | Commercial,AG-302,Warehouse,solar manual pdf,1,135.67
+S077,CMP-100,Search | Brand,AG-101,Core,parallel solar installers,2,165.21
+S078,CMP-300,Search | Commercial,AG-303,Office,small commercial solar,1,65.99
+S079,CMP-200,Search | Residential,AG-202,Battery,free quote commercial solar,0,167.50
+S080,CMP-400,Search | Service,AG-401,Core,solar manual pdf,1,133.66
+S081,CMP-300,Search | Commercial,AG-302,Warehouse,commercial solar quote,2,149.07
+S082,CMP-400,Search | Service,AG-401,Core,solar panel install,0,124.61
+S083,CMP-400,Search | Service,AG-402,Repair,solar panel cleaning,1,123.30
+S084,CMP-200,Search | Residential,AG-201,Core,solar repair local,1,183.33
+S085,CMP-300,Search | Commercial,AG-301,Core,used solar inverter,0,86.38
+S086,CMP-400,Search | Service,AG-403,Maintenance,free solar panel quote,1,152.45
+S087,CMP-300,Search | Commercial,AG-302,Warehouse,financing,0,91.19
+S088,CMP-400,Search | Service,AG-402,Repair,residential solar panels,0,139.84
+S089,CMP-400,Search | Service,AG-401,Core,solar panel install,0,171.21
+S090,CMP-200,Search | Residential,AG-202,Battery,solar roof warranty,2,102.82
+S091,CMP-300,Search | Commercial,AG-303,Office,solar calculator,1,182.30
+S092,CMP-400,Search | Service,AG-402,Repair,home solar battery cost,0,182.05
+S093,CMP-100,Search | Brand,AG-103,Pricing,solar repair local,2,71.68
+S094,CMP-200,Search | Residential,AG-203,Install,solar maintenance plan,0,21.49
+S095,CMP-200,Search | Residential,AG-201,Core,solar maintenance plan,0,165.12
+S096,CMP-100,Search | Brand,AG-101,Core,solar jobs hiring,0,53.88
+S097,CMP-300,Search | Commercial,AG-302,Warehouse,small commercial solar,0,142.78
+S098,CMP-200,Search | Residential,AG-203,Install,solar roof warranty,0,28.16
+S099,CMP-200,Search | Residential,AG-203,Install,free solar panel quote,0,33.87
+S100,CMP-200,Search | Residential,AG-203,Install,solar financing options,0,140.59
+S101,CMP-200,Search | Residential,AG-202,Battery,office solar reviews,2,182.30
+S102,CMP-300,Search | Commercial,AG-302,Warehouse,financing,1,189.92
+S103,CMP-200,Search | Residential,AG-201,Core,solar torrent download,3,38.44
+S104,CMP-300,Search | Commercial,AG-303,Office,commercial solar quote,2,74.39
+S105,CMP-100,Search | Brand,AG-103,Pricing,solar maintenance plan,0,153.63
+S106,CMP-300,Search | Commercial,AG-302,Warehouse,residential solar panels,0,24.23
+S107,CMP-400,Search | Service,AG-401,Core,parallel solar reviews,2,59.18
+S108,CMP-100,Search | Brand,AG-101,Core,financing,0,30.81
+S109,CMP-300,Search | Commercial,AG-301,Core,small commercial solar,0,171.30
+S110,CMP-200,Search | Residential,AG-202,Battery,solar repair local,0,136.89
+S111,CMP-100,Search | Brand,AG-103,Pricing,solar torrent download,3,185.22
+S112,CMP-400,Search | Service,AG-403,Maintenance,solar roof warranty,2,157.34
+S113,CMP-300,Search | Commercial,AG-303,Office,solar torrent download,0,103.24
+S114,CMP-400,Search | Service,AG-402,Repair,solar torrent download,0,99.09
+S115,CMP-300,Search | Commercial,AG-301,Core,parallel solar cost,3,189.29
+S116,CMP-400,Search | Service,AG-402,Repair,free solar panel quote,1,153.40
+S117,CMP-100,Search | Brand,AG-103,Pricing,diy solar battery kit,0,165.73
+S118,CMP-400,Search | Service,AG-403,Maintenance,commercial solar quote,2,87.91
+S119,CMP-400,Search | Service,AG-401,Core,solar roof warranty,1,94.00
+S120,CMP-300,Search | Commercial,AG-302,Warehouse,solar roof warranty,0,167.69
+S121,CMP-200,Search | Residential,AG-203,Install,office solar reviews,0,110.76
+S122,CMP-200,Search | Residential,AG-202,Battery,residential solar panels,1,188.40
+S123,CMP-100,Search | Brand,AG-103,Pricing,free quote commercial solar,0,154.39
+S124,CMP-100,Search | Brand,AG-102,Reviews,parallel solar reviews,3,179.17
+S125,CMP-100,Search | Brand,AG-101,Core,solar calculator,2,125.64
+S126,CMP-400,Search | Service,AG-403,Maintenance,solar roof warranty,0,96.02
+S127,CMP-400,Search | Service,AG-403,Maintenance,solar maintenance plan,1,101.18
+S128,CMP-400,Search | Service,AG-403,Maintenance,new install solar system,0,57.09
+S129,CMP-400,Search | Service,AG-403,Maintenance,solar calculator,0,108.45
+S130,CMP-300,Search | Commercial,AG-302,Warehouse,parallel solar cost,0,186.85
+S131,CMP-300,Search | Commercial,AG-301,Core,solar maintenance plan,0,184.60
+S132,CMP-100,Search | Brand,AG-103,Pricing,solar roof warranty,1,156.18
+S133,CMP-100,Search | Brand,AG-101,Core,parallel solar reviews,0,17.75
+S134,CMP-200,Search | Residential,AG-203,Install,office solar reviews,0,127.74
+S135,CMP-300,Search | Commercial,AG-301,Core,commercial solar quote,0,71.20
+S136,CMP-100,Search | Brand,AG-101,Core,commercial solar quote,0,69.67
+S137,CMP-300,Search | Commercial,AG-303,Office,diy solar battery kit,0,109.32
+S138,CMP-400,Search | Service,AG-403,Maintenance,solar torrent download,0,53.03
+S139,CMP-300,Search | Commercial,AG-302,Warehouse,residential solar panels,0,89.79
+S140,CMP-400,Search | Service,AG-401,Core,commercial solar quote,1,42.35
+S141,CMP-100,Search | Brand,AG-102,Reviews,office solar reviews,1,137.71
+S142,CMP-100,Search | Brand,AG-101,Core,small commercial solar,0,160.71
+S143,CMP-400,Search | Service,AG-402,Repair,solar jobs hiring,0,93.26
+S144,CMP-400,Search | Service,AG-402,Repair,commercial solar quote,0,164.42
+S145,CMP-400,Search | Service,AG-402,Repair,solar repair local,3,45.72
+S146,CMP-300,Search | Commercial,AG-303,Office,solar manual pdf,0,65.15
+S147,CMP-100,Search | Brand,AG-102,Reviews,used solar inverter,0,188.11
+S148,CMP-200,Search | Residential,AG-202,Battery,diy solar battery kit,1,161.85
+S149,CMP-200,Search | Residential,AG-203,Install,solar calculator,0,58.20
+S150,CMP-300,Search | Commercial,AG-303,Office,home solar battery cost,0,160.12
+S151,CMP-400,Search | Service,AG-402,Repair,new install solar system,0,118.61
+S152,CMP-200,Search | Residential,AG-203,Install,diy solar battery kit,0,106.74
+S153,CMP-200,Search | Residential,AG-201,Core,solar financing options,1,171.02
+S154,CMP-100,Search | Brand,AG-103,Pricing,free quote commercial solar,0,83.69
+S155,CMP-300,Search | Commercial,AG-302,Warehouse,solar torrent download,0,59.61
+S156,CMP-300,Search | Commercial,AG-302,Warehouse,free solar panel quote,0,45.97
+S157,CMP-200,Search | Residential,AG-203,Install,solar maintenance plan,2,168.36
+S158,CMP-300,Search | Commercial,AG-302,Warehouse,small commercial solar,0,103.80
+S159,CMP-400,Search | Service,AG-401,Core,office solar reviews,0,89.96
+S160,CMP-100,Search | Brand,AG-103,Pricing,solar roof warranty,2,85.68
+S161,CMP-100,Search | Brand,AG-103,Pricing,parallel solar cost,0,138.97
+S162,CMP-100,Search | Brand,AG-102,Reviews,free quote commercial solar,0,163.99
+S163,CMP-300,Search | Commercial,AG-302,Warehouse,solar roof warranty,2,92.92
+S164,CMP-100,Search | Brand,AG-102,Reviews,residential solar panels,1,61.09
+S165,CMP-300,Search | Commercial,AG-303,Office,solar repair local,3,58.34
+S166,CMP-400,Search | Service,AG-403,Maintenance,commercial solar quote,0,54.47
+S167,CMP-200,Search | Residential,AG-202,Battery,free quote commercial solar,1,85.38
+S168,CMP-300,Search | Commercial,AG-301,Core,solar maintenance plan,0,97.95
+S169,CMP-100,Search | Brand,AG-103,Pricing,solar manual pdf,1,35.29
+S170,CMP-200,Search | Residential,AG-202,Battery,solar jobs hiring,1,115.27
+S171,CMP-300,Search | Commercial,AG-301,Core,office solar reviews,0,177.13
+S172,CMP-300,Search | Commercial,AG-301,Core,solar repair local,0,32.07
+S173,CMP-300,Search | Commercial,AG-303,Office,solar maintenance plan,2,53.36
+S174,CMP-200,Search | Residential,AG-203,Install,solar panel cleaning,0,180.38
+S175,CMP-400,Search | Service,AG-401,Core,used solar inverter,1,101.32
+S176,CMP-400,Search | Service,AG-403,Maintenance,parallel solar installers,0,104.60
+S177,CMP-300,Search | Commercial,AG-303,Office,parallel solar installers,2,81.15
+S178,CMP-400,Search | Service,AG-402,Repair,free quote commercial solar,1,58.19
+S179,CMP-200,Search | Residential,AG-203,Install,solar maintenance plan,2,173.80
+S180,CMP-200,Search | Residential,AG-202,Battery,solar calculator,0,74.37
+S181,CMP-300,Search | Commercial,AG-301,Core,solar calculator,1,86.69
+S182,CMP-200,Search | Residential,AG-203,Install,home solar battery cost,2,120.63
+S183,CMP-100,Search | Brand,AG-102,Reviews,office solar reviews,1,108.00
+S184,CMP-400,Search | Service,AG-403,Maintenance,small commercial solar,1,180.14
+S185,CMP-200,Search | Residential,AG-201,Core,office solar reviews,0,102.12
+S186,CMP-200,Search | Residential,AG-201,Core,residential solar panels,3,98.07
+S187,CMP-300,Search | Commercial,AG-301,Core,solar panel cleaning,0,96.75
+S188,CMP-200,Search | Residential,AG-202,Battery,small commercial solar,0,53.93
+S189,CMP-300,Search | Commercial,AG-302,Warehouse,free quote commercial solar,0,149.59
+S190,CMP-300,Search | Commercial,AG-301,Core,parallel solar cost,0,149.23
+S191,CMP-200,Search | Residential,AG-202,Battery,office solar reviews,0,69.11
+S192,CMP-100,Search | Brand,AG-101,Core,solar torrent download,1,150.54
+S193,CMP-100,Search | Brand,AG-101,Core,solar roof warranty,0,70.35
+S194,CMP-300,Search | Commercial,AG-301,Core,solar panel cleaning,0,31.89
+S195,CMP-300,Search | Commercial,AG-301,Core,commercial solar quote,2,187.51
+S196,CMP-400,Search | Service,AG-402,Repair,solar panel cleaning,1,85.34
+S197,CMP-400,Search | Service,AG-401,Core,solar repair local,1,185.07
+S198,CMP-300,Search | Commercial,AG-303,Office,commercial solar quote,0,32.95
+S199,CMP-100,Search | Brand,AG-103,Pricing,residential solar panels,0,129.95
+S200,CMP-400,Search | Service,AG-401,Core,home solar battery cost,0,82.67
+S201,CMP-200,Search | Residential,AG-202,Battery,commercial solar quote,0,22.40
+S202,CMP-300,Search | Commercial,AG-303,Office,solar panel install,1,119.16
+S203,CMP-100,Search | Brand,AG-101,Core,small commercial solar,0,37.26
+S204,CMP-300,Search | Commercial,AG-301,Core,new install solar system,2,153.34
+S205,CMP-200,Search | Residential,AG-202,Battery,solar roof warranty,0,30.87
+S206,CMP-100,Search | Brand,AG-102,Reviews,residential solar panels,0,70.85
+S207,CMP-400,Search | Service,AG-401,Core,solar manual pdf,0,37.95
+S208,CMP-200,Search | Residential,AG-203,Install,residential solar panels,0,49.68
+S209,CMP-100,Search | Brand,AG-102,Reviews,parallel solar reviews,0,171.51
+S210,CMP-300,Search | Commercial,AG-303,Office,parallel solar reviews,0,27.05
+S211,CMP-100,Search | Brand,AG-103,Pricing,solar torrent download,0,42.24
+S212,CMP-400,Search | Service,AG-402,Repair,solar financing options,1,98.62
+S213,CMP-400,Search | Service,AG-402,Repair,used solar inverter,0,119.08
+S214,CMP-100,Search | Brand,AG-101,Core,solar panel install,0,81.47
+S215,CMP-300,Search | Commercial,AG-301,Core,free quote commercial solar,2,38.22
+S216,CMP-100,Search | Brand,AG-103,Pricing,free solar panel quote,0,39.24
+S217,CMP-400,Search | Service,AG-401,Core,solar panel install,0,110.14
+S218,CMP-200,Search | Residential,AG-202,Battery,used solar inverter,0,96.25
+S219,CMP-100,Search | Brand,AG-102,Reviews,solar calculator,0,130.37
+S220,CMP-400,Search | Service,AG-401,Core,office solar reviews,0,184.09
+S221,CMP-400,Search | Service,AG-401,Core,diy solar battery kit,0,177.96
+S222,CMP-300,Search | Commercial,AG-301,Core,new install solar system,1,127.14
+S223,CMP-100,Search | Brand,AG-102,Reviews,commercial solar quote,0,174.29
+S224,CMP-400,Search | Service,AG-401,Core,solar financing options,3,99.34
+S225,CMP-300,Search | Commercial,AG-301,Core,parallel solar installers,2,176.66
+S226,CMP-100,Search | Brand,AG-102,Reviews,diy solar battery kit,1,121.37
+S227,CMP-400,Search | Service,AG-403,Maintenance,solar panel cleaning,0,19.31
+S228,CMP-300,Search | Commercial,AG-302,Warehouse,solar panel install,3,176.19
+S229,CMP-100,Search | Brand,AG-102,Reviews,residential solar panels,0,28.13
+S230,CMP-400,Search | Service,AG-402,Repair,solar torrent download,0,37.29
+S231,CMP-200,Search | Residential,AG-201,Core,commercial solar quote,0,150.87
+S232,CMP-400,Search | Service,AG-401,Core,commercial solar quote,0,55.36
+S233,CMP-400,Search | Service,AG-401,Core,solar jobs hiring,0,117.38
+S234,CMP-300,Search | Commercial,AG-303,Office,office solar reviews,0,76.45
+S235,CMP-100,Search | Brand,AG-102,Reviews,free solar panel quote,1,29.49
+S236,CMP-400,Search | Service,AG-402,Repair,parallel solar cost,1,161.95
+S237,CMP-200,Search | Residential,AG-203,Install,new install solar system,0,25.27
+S238,CMP-400,Search | Service,AG-402,Repair,office solar reviews,0,167.10
+S239,CMP-400,Search | Service,AG-401,Core,free solar panel quote,1,122.79
+S240,CMP-200,Search | Residential,AG-202,Battery,commercial solar quote,2,26.72
+S241,CMP-100,Search | Brand,AG-102,Reviews,solar panel cleaning,2,127.22
+S242,CMP-100,Search | Brand,AG-103,Pricing,solar calculator,0,176.05
+S243,CMP-300,Search | Commercial,AG-303,Office,used solar inverter,0,32.13
+S244,CMP-400,Search | Service,AG-401,Core,solar torrent download,2,171.47
+S245,CMP-300,Search | Commercial,AG-303,Office,solar maintenance plan,0,120.67
+S246,CMP-200,Search | Residential,AG-203,Install,solar maintenance plan,0,118.22
+S247,CMP-400,Search | Service,AG-403,Maintenance,solar jobs hiring,1,119.73
+S248,CMP-100,Search | Brand,AG-103,Pricing,small commercial solar,3,55.20
+S249,CMP-400,Search | Service,AG-401,Core,solar panel cleaning,0,97.22
+S250,CMP-100,Search | Brand,AG-101,Core,financing,0,121.95
+S251,CMP-300,Search | Commercial,AG-301,Core,solar panel cleaning,0,103.20
+S252,CMP-300,Search | Commercial,AG-301,Core,small commercial solar,0,106.45
+S253,CMP-200,Search | Residential,AG-201,Core,solar roof warranty,0,82.31
+S254,CMP-100,Search | Brand,AG-102,Reviews,solar roof warranty,0,105.14
+S255,CMP-200,Search | Residential,AG-202,Battery,financing,0,164.85
+S256,CMP-400,Search | Service,AG-403,Maintenance,home solar battery cost,1,31.63
+S257,CMP-200,Search | Residential,AG-202,Battery,office solar reviews,0,174.64
+S258,CMP-200,Search | Residential,AG-202,Battery,parallel solar installers,0,108.78
+S259,CMP-300,Search | Commercial,AG-302,Warehouse,used solar inverter,2,175.80
+S260,CMP-400,Search | Service,AG-402,Repair,commercial solar quote,0,112.04
+S261,CMP-100,Search | Brand,AG-101,Core,office solar reviews,0,97.78
+S262,CMP-200,Search | Residential,AG-203,Install,used solar inverter,1,44.83
+S263,CMP-100,Search | Brand,AG-103,Pricing,solar panel cleaning,1,165.52
+S264,CMP-100,Search | Brand,AG-101,Core,solar jobs hiring,0,167.18
+S265,CMP-400,Search | Service,AG-402,Repair,free quote commercial solar,0,49.26
+S266,CMP-400,Search | Service,AG-403,Maintenance,solar jobs hiring,3,144.87
+S267,CMP-100,Search | Brand,AG-102,Reviews,solar financing options,0,91.12
+S268,CMP-400,Search | Service,AG-403,Maintenance,parallel solar installers,3,176.87
+S269,CMP-200,Search | Residential,AG-202,Battery,solar calculator,0,154.99
+S270,CMP-300,Search | Commercial,AG-302,Warehouse,solar repair local,1,159.09
+S271,CMP-100,Search | Brand,AG-103,Pricing,free solar panel quote,0,185.94
+S272,CMP-400,Search | Service,AG-403,Maintenance,diy solar battery kit,3,188.48
+S273,CMP-100,Search | Brand,AG-101,Core,solar maintenance plan,0,155.26
+S274,CMP-200,Search | Residential,AG-202,Battery,small commercial solar,1,17.14
+S275,CMP-100,Search | Brand,AG-101,Core,commercial solar quote,0,104.93
+S276,CMP-300,Search | Commercial,AG-303,Office,free quote commercial solar,3,16.20
+S277,CMP-100,Search | Brand,AG-103,Pricing,solar maintenance plan,1,45.98
+S278,CMP-200,Search | Residential,AG-202,Battery,free solar panel quote,3,39.95
+S279,CMP-400,Search | Service,AG-402,Repair,solar calculator,0,100.70
+S280,CMP-100,Search | Brand,AG-101,Core,residential solar panels,1,183.48
+S281,CMP-300,Search | Commercial,AG-303,Office,solar manual pdf,0,21.37
+S282,CMP-300,Search | Commercial,AG-301,Core,solar financing options,2,111.30
+S283,CMP-200,Search | Residential,AG-203,Install,solar repair local,1,99.53
+S284,CMP-100,Search | Brand,AG-101,Core,solar maintenance plan,0,131.71
+S285,CMP-300,Search | Commercial,AG-303,Office,diy solar battery kit,2,103.39
+S286,CMP-200,Search | Residential,AG-202,Battery,solar repair local,0,183.08
+S287,CMP-200,Search | Residential,AG-202,Battery,free solar panel quote,0,45.12
+S288,CMP-400,Search | Service,AG-401,Core,parallel solar installers,2,182.58
+S289,CMP-100,Search | Brand,AG-102,Reviews,parallel solar installers,0,26.43
+S290,CMP-300,Search | Commercial,AG-302,Warehouse,solar panel install,0,174.94
+S291,CMP-300,Search | Commercial,AG-302,Warehouse,solar jobs hiring,2,94.64
+S292,CMP-200,Search | Residential,AG-203,Install,office solar reviews,0,40.00
+S293,CMP-400,Search | Service,AG-402,Repair,parallel solar reviews,0,45.06
+S294,CMP-200,Search | Residential,AG-201,Core,solar maintenance plan,0,62.05
+S295,CMP-300,Search | Commercial,AG-303,Office,free solar panel quote,2,103.13
+S296,CMP-200,Search | Residential,AG-201,Core,solar maintenance plan,0,23.77
+S297,CMP-300,Search | Commercial,AG-301,Core,home solar battery cost,0,57.72
+S298,CMP-300,Search | Commercial,AG-303,Office,new install solar system,0,160.75
+S299,CMP-300,Search | Commercial,AG-302,Warehouse,solar maintenance plan,1,125.84
+S300,CMP-200,Search | Residential,AG-203,Install,solar roof warranty,0,96.24

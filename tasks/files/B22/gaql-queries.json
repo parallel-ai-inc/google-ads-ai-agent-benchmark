@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "Q01",
+    "gaql": "SELECT campaign.id, campaign.name, metrics.cost_micros, metrics.conversions FROM campaign WHERE segments.date DURING LAST_30_DAYS AND campaign.status = 'ENABLED'"
+  },
+  {
+    "query_id": "Q02",
+    "gaql": "SELECT campaign.name, metrics.auction_insight_search_impression_share FROM campaign WHERE segments.date DURING LAST_30_DAYS"
+  },
+  {
+    "query_id": "Q03",
+    "gaql": "SELECT campaign.id, metrics.cost FROM campaign WHERE campaign.status = 'ENABLED'"
+  },
+  {
+    "query_id": "Q04",
+    "gaql": "SELECT campaign.id, campaign.name FROM campaign WHERE campaign.status = 'ACTIVE'"
+  },
+  {
+    "query_id": "Q05",
+    "gaql": "SELECT * FROM search_term_view WHERE segments.date DURING LAST_7_DAYS"
+  },
+  {
+    "query_id": "Q06",
+    "gaql": "SELECT asset_group.id, asset_group.name, asset_group.status, metrics.cost_micros, metrics.conversions_value FROM asset_group WHERE segments.date DURING LAST_30_DAYS"
+  },
+  {
+    "query_id": "Q07",
+    "gaql": "SELECT ad_group_criterion.keyword.text, ad_group_criterion.quality_info.quality_score, metrics.clicks FROM keyword_view WHERE segments.date DURING LAST_30_DAYS"
+  },
+  {
+    "query_id": "Q08",
+    "gaql": "SELECT campaign.id, metrics.clicks FROM campaign WHERE campaign.status = 'ENABLED' OR campaign.status = 'PAUSED'"
+  },
+  {
+    "query_id": "Q09",
+    "gaql": "SELECT campaign.name, metrics.clicks FROM campaign GROUP BY campaign.name"
+  },
+  {
+    "query_id": "Q10",
+    "gaql": "SELECT click_view.gclid, campaign.id FROM click_view WHERE segments.date DURING LAST_7_DAYS"
+  }
+]

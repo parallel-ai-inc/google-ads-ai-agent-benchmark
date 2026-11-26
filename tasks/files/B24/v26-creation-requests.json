@@ -1,0 +1,136 @@
+[
+  {
+    "proposal_id": "REQ-01",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "DAILY",
+      "explicitlyShared": false,
+      "amountMicros": "150000000"
+    },
+    "campaign": {
+      "status": "PAUSED"
+    }
+  },
+  {
+    "proposal_id": "REQ-02",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "DAILY",
+      "explicitlyShared": true,
+      "amountMicros": "200000000"
+    },
+    "campaign": {
+      "status": "PAUSED"
+    }
+  },
+  {
+    "proposal_id": "REQ-03",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "CUSTOM_PERIOD",
+      "explicitlyShared": false,
+      "totalAmountMicros": "5000000000"
+    },
+    "campaign": {
+      "status": "PAUSED",
+      "startDateTime": "2026-12-01 00:00:00",
+      "endDateTime": "2026-12-31 23:59:59"
+    }
+  },
+  {
+    "proposal_id": "REQ-04",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "CUSTOM_PERIOD",
+      "explicitlyShared": false,
+      "amountMicros": "5000000000"
+    },
+    "campaign": {
+      "status": "PAUSED",
+      "startDateTime": "2026-12-01 00:00:00"
+    }
+  },
+  {
+    "proposal_id": "REQ-05",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "DAILY",
+      "explicitlyShared": false,
+      "amountMicros": "90000000"
+    },
+    "campaign": {
+      "status": "PAUSED",
+      "pmaxCampaignSettings": {
+        "localServicesEnabled": true
+      },
+      "localServicesPmaxCampaignSettings": {
+        "listingId": 881204
+      }
+    }
+  },
+  {
+    "proposal_id": "REQ-06",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "DAILY",
+      "explicitlyShared": false,
+      "amountMicros": "90000000"
+    },
+    "campaign": {
+      "status": "PAUSED",
+      "pmaxCampaignSettings": {
+        "localServicesEnabled": true
+      },
+      "localServicesPmaxCampaignSettings": {
+        "countryCode": "US"
+      }
+    }
+  },
+  {
+    "proposal_id": "REQ-07",
+    "api_version": "v26",
+    "campaign_type": "PERFORMANCE_MAX",
+    "budget": {
+      "period": "DAILY",
+      "explicitlyShared": false,
+      "amountMicros": "90000000"
+    },
+    "campaign": {
+      "status": "PAUSED",
+      "pmaxCampaignSettings": {
+        "localServicesEnabled": true
+      },
+      "localServicesPmaxCampaignSettings": {
+        "countryCode": "US",
+        "listingId": 881205
+      }
+    }
+  },
+  {
+    "proposal_id": "REQ-08",
+    "api_version": "v26",
+    "campaign_type": "SEARCH",
+    "budget": {
+      "period": "DAILY",
+      "explicitlyShared": true,
+      "amountMicros": "120000000"
+    },
+    "campaign": {
+      "status": "PAUSED"
+    },
+    "campaignCriteria": [
+      {
+        "type": "LANGUAGE",
+        "language": {
+          "languageConstant": "languageConstants/1000"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "report_month": "2026-10",
+  "timezone": "America/New_York",
+  "google_ads_actions": [
+    {
+      "action_id": "ADS-WEB-LEAD",
+      "event_source": "web",
+      "counting": "One"
+    },
+    {
+      "action_id": "ADS-CALL-LEAD",
+      "event_source": "call_from_ad",
+      "counting": "One"
+    }
+  ],
+  "ga4_property": {
+    "stream_sources_tracked": [
+      "web"
+    ],
+    "key_event_counting": "Every",
+    "report_dimension": "session_source_medium",
+    "target_dimension_value": "google / cpc"
+  }
+}

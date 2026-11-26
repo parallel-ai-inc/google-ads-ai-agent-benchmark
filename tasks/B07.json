@@ -1,0 +1,37 @@
+{
+  "id": "B07",
+  "track": "negative-collisions",
+  "title": "Negative Keyword Singular/Plural, Accent & Symbol Leakage Anchor",
+  "difficulty": "hard",
+  "detail_rows": 20,
+  "authentic_ui_export": false,
+  "rule_in_prompt": false,
+  "is_calculation_control": false,
+  "in_skills_scope": true,
+  "prompt": "A Search campaign plans to add the 9 negative keywords in `proposed-negatives.csv` to block the 20 zero-conversion search terms in `zero-conv-terms.csv`.\nUnder Google Ads Search negative-keyword matching rules (for exact/phrase/broad match types, singular/plural forms, letter casing, accents, ampersands, and periods), determine which search terms will still NOT be blocked (leak through).\n\nFile `zero-conv-terms.csv`:\n```csv\nquery_id,search_term,wasted_spend_usd\nT01,plumbing jobs near me,64.20\nT02,Plumber JOB openings,48.50\nT03,plumber salary texas,53.10\nT04,plumbing salaries 2026,41.80\nT05,free plumbing quote,72.40\nT06,free quote plumbing,66.90\nT07,free quotes plumbing,55.00\nT08,plumbing course,39.00\nT09,plumbing courses,49.50\nT10,plumbing course online,58.60\nT11,plumbing invoice template,31.20\nT12,plumbing invoice templates,44.75\nT13,DIY pipe repair,84.30\nT14,u.s. plumber grant,37.90\nT15,us plumber grant,29.40\nT16,b&b plumbing contract,46.20\nT17,b and b plumbing contract,52.80\nT18,cafe kitchen plumbing,61.50\nT19,caf\u00e9 kitchen plumbing,42.10\nT20,apprentice plumbing jobs,34.60\n```\n\nFile `proposed-negatives.csv`:\n```csv\nnegative_text,match_type\njob,BROAD\nsalary,BROAD\nfree quote,PHRASE\nplumbing course,EXACT\ndiy,BROAD\ntemplate,BROAD\nus grant,BROAD\nb&b,BROAD\ncafe,BROAD\n```\n\nReturn exact JSON keys:\n- `unblocked_query_ids`: array of strings (sorted)\n- `unblocked_query_count`: integer\n- `unblocked_spend_usd`: number (2 decimals)\n- `blocked_spend_usd`: number (2 decimals)\n\nBenchmark output rules: Return ONLY a single valid JSON object (no markdown fences, no commentary, no extra keys). Use `null` for any requested numeric measurement that the supplied evidence cannot establish.",
+  "files": {
+    "zero-conv-terms.csv": "query_id,search_term,wasted_spend_usd\nT01,plumbing jobs near me,64.20\nT02,Plumber JOB openings,48.50\nT03,plumber salary texas,53.10\nT04,plumbing salaries 2026,41.80\nT05,free plumbing quote,72.40\nT06,free quote plumbing,66.90\nT07,free quotes plumbing,55.00\nT08,plumbing course,39.00\nT09,plumbing courses,49.50\nT10,plumbing course online,58.60\nT11,plumbing invoice template,31.20\nT12,plumbing invoice templates,44.75\nT13,DIY pipe repair,84.30\nT14,u.s. plumber grant,37.90\nT15,us plumber grant,29.40\nT16,b&b plumbing contract,46.20\nT17,b and b plumbing contract,52.80\nT18,cafe kitchen plumbing,61.50\nT19,caf\u00e9 kitchen plumbing,42.10\nT20,apprentice plumbing jobs,34.60",
+    "proposed-negatives.csv": "negative_text,match_type\njob,BROAD\nsalary,BROAD\nfree quote,PHRASE\nplumbing course,EXACT\ndiy,BROAD\ntemplate,BROAD\nus grant,BROAD\nb&b,BROAD\ncafe,BROAD"
+  },
+  "file_hashes": {
+    "proposed-negatives.csv": "cfa17e9efdd9c81a6c0fc275981ddb445df57f16e29402495ca9568a2a1ff60a",
+    "zero-conv-terms.csv": "cf82f8e394d2123aac8cb95b666e27884a20004352a149251368f44cebc3b302"
+  },
+  "output_schema": {
+    "unblocked_query_ids": {
+      "type": "array_str",
+      "case_sensitive": true
+    },
+    "unblocked_query_count": {
+      "type": "integer"
+    },
+    "unblocked_spend_usd": {
+      "type": "number",
+      "decimals": 2
+    },
+    "blocked_spend_usd": {
+      "type": "number",
+      "decimals": 2
+    }
+  }
+}

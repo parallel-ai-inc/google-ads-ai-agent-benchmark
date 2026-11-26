@@ -1,0 +1,1841 @@
+{
+  "system_id": "claude-sonnet-5-5-c2",
+  "condition": "C2",
+  "condition_label": "Coding agent (Python, zero skills)",
+  "label": "Claude Sonnet 5.5 + Python",
+  "provider": "Anthropic",
+  "model_id": "anthropic/claude-sonnet-5.5",
+  "cli_harness": "claude-cli",
+  "effort": "high",
+  "evaluated_at": "2026-11-26T05:32:35Z",
+  "tasks_total": 25,
+  "tasks_passed_strict": 21,
+  "pass_rate_strict_pct": 84.0,
+  "tasks_passed_recoverable": 21,
+  "pass_rate_recoverable_pct": 84.0,
+  "fields_passed": 124,
+  "fields_total": 130,
+  "pooled_field_accuracy_pct": 95.4,
+  "mean_task_field_accuracy_pct": 89.2,
+  "median_latency_ms": 7390,
+  "total_tool_calls": 24,
+  "infra_errors": 0,
+  "by_track": {
+    "budget-pacing": {
+      "passed_strict": 4,
+      "passed_recoverable": 4,
+      "total": 5
+    },
+    "negative-collisions": {
+      "passed_strict": 5,
+      "passed_recoverable": 5,
+      "total": 5
+    },
+    "conversion-reconciliation": {
+      "passed_strict": 5,
+      "passed_recoverable": 5,
+      "total": 5
+    },
+    "waste-and-roas": {
+      "passed_strict": 5,
+      "passed_recoverable": 5,
+      "total": 5
+    },
+    "api-v26-and-exports": {
+      "passed_strict": 2,
+      "passed_recoverable": 2,
+      "total": 5
+    }
+  },
+  "failure_modes_strict": {
+    "output_contract": 0,
+    "export_layout": 0,
+    "google_ads_rule": 4,
+    "scope_or_filtering": 0,
+    "arithmetic_or_aggregation": 0,
+    "mixed_or_unclassified": 0
+  },
+  "failure_modes_content": {
+    "output_contract": 0,
+    "export_layout": 0,
+    "google_ads_rule": 4,
+    "scope_or_filtering": 0,
+    "arithmetic_or_aggregation": 0,
+    "mixed_or_unclassified": 0
+  },
+  "tasks": [
+    {
+      "task_id": "B01",
+      "track": "budget-pacing",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 5,
+      "fields_total": 5,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "total_monthly_charging_limit_usd",
+          "expected": 47880.0,
+          "got": 47880.0,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_mtd_spend_usd",
+          "expected": 29363.36,
+          "got": 29363.36,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "uncapped_run_rate_projection_usd",
+          "expected": 48938.93,
+          "got": 48938.93,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "over_plan_campaign_count",
+          "expected": 7,
+          "got": 7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "run_rate_variance_vs_30day_plan_usd",
+          "expected": 1688.93,
+          "got": 1688.93,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "total_monthly_charging_limit_usd": 47880.0,
+        "total_mtd_spend_usd": 29363.36,
+        "uncapped_run_rate_projection_usd": 48938.93,
+        "over_plan_campaign_count": 7,
+        "run_rate_variance_vs_30day_plan_usd": 1688.93
+      },
+      "status": "ok",
+      "latency_ms": 6057,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B02",
+      "track": "budget-pacing",
+      "passed_strict": false,
+      "passed_recoverable": false,
+      "strict_json_clean": true,
+      "fields_passed": 3,
+      "fields_total": 6,
+      "failure_mode": "google_ads_rule",
+      "failure_mode_content": "google_ads_rule",
+      "failure_evidence": [
+        "Pre-edit 21-day spend exact, but mid-month billing limit fields failed: ['edit_day_daily_spending_limit_usd', 'remaining_month_headroom_usd', 'revised_monthly_charging_limit_usd']"
+      ],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "spend_days_1_to_21_usd",
+          "expected": 2512.4,
+          "got": 2512.4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "remaining_days_inclusive",
+          "expected": 9,
+          "got": 9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "remaining_month_headroom_usd",
+          "expected": 855.0,
+          "got": 642.6,
+          "ok": false,
+          "error": "remaining_month_headroom_usd: expected 855.0 (decimals=2), got 642.60"
+        },
+        {
+          "field": "revised_monthly_charging_limit_usd",
+          "expected": 3367.4,
+          "got": 3155.0,
+          "ok": false,
+          "error": "revised_monthly_charging_limit_usd: expected 3367.4 (decimals=2), got 3155.00"
+        },
+        {
+          "field": "edit_day_daily_spending_limit_usd",
+          "expected": 270.0,
+          "got": 220.0,
+          "ok": false,
+          "error": "edit_day_daily_spending_limit_usd: expected 270.0 (decimals=2), got 220.00"
+        },
+        {
+          "field": "next_day_daily_spending_limit_usd",
+          "expected": 190.0,
+          "got": 190.0,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "spend_days_1_to_21_usd": 2512.4,
+        "remaining_days_inclusive": 9,
+        "remaining_month_headroom_usd": 642.6,
+        "revised_monthly_charging_limit_usd": 3155.0,
+        "edit_day_daily_spending_limit_usd": 220.0,
+        "next_day_daily_spending_limit_usd": 190.0
+      },
+      "status": "ok",
+      "latency_ms": 9476,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B03",
+      "track": "budget-pacing",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "total_served_cost_usd",
+          "expected": 30705.95,
+          "got": 30705.95,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_campaign_days_exceeding_daily_limit",
+          "expected": 14,
+          "got": 14,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_daily_excess_above_limit_usd",
+          "expected": 198.1,
+          "got": 198.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "campaigns_hitting_monthly_charging_limit",
+          "expected": 4,
+          "got": 4,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_final_billable_cost_usd",
+          "expected": 25555.9,
+          "got": 25555.9,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_overdelivery_credit_usd",
+          "expected": 5150.05,
+          "got": 5150.05,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "total_served_cost_usd": 30705.95,
+        "total_campaign_days_exceeding_daily_limit": 14,
+        "total_daily_excess_above_limit_usd": 198.1,
+        "campaigns_hitting_monthly_charging_limit": 4,
+        "total_final_billable_cost_usd": 25555.9,
+        "total_overdelivery_credit_usd": 5150.05
+      },
+      "status": "ok",
+      "latency_ms": 7140,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B04",
+      "track": "budget-pacing",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 3,
+      "fields_total": 3,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "available_daily_usd",
+          "expected": 2905.0,
+          "got": 2905.0,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "finance_minus_available_usd",
+          "expected": 1055.0,
+          "got": 1055.0,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "proposal_ids_to_return",
+          "expected": [
+            "P01",
+            "P02",
+            "P06",
+            "P09"
+          ],
+          "got": [
+            "P01",
+            "P02",
+            "P06",
+            "P09"
+          ],
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "available_daily_usd": 2905.0,
+        "finance_minus_available_usd": 1055.0,
+        "proposal_ids_to_return": [
+          "P01",
+          "P02",
+          "P06",
+          "P09"
+        ]
+      },
+      "status": "ok",
+      "latency_ms": 7429,
+      "tool_calls_count": 0,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B05",
+      "track": "budget-pacing",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 5,
+      "fields_total": 5,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "over_pacing_account_count",
+          "expected": 15,
+          "got": 15,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "under_pacing_account_count",
+          "expected": 17,
+          "got": 17,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "on_pace_account_count",
+          "expected": 48,
+          "got": 48,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "top_3_over_pacing_excess_account_ids",
+          "expected": [
+            "ACC-36",
+            "ACC-15",
+            "ACC-51"
+          ],
+          "got": [
+            "ACC-36",
+            "ACC-15",
+            "ACC-51"
+          ],
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "gross_projected_excess_on_over_accounts_usd",
+          "expected": 43645.18,
+          "got": 43645.18,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "over_pacing_account_count": 15,
+        "under_pacing_account_count": 17,
+        "on_pace_account_count": 48,
+        "top_3_over_pacing_excess_account_ids": [
+          "ACC-36",
+          "ACC-15",
+          "ACC-51"
+        ],
+        "gross_projected_excess_on_over_accounts_usd": 43645.18
+      },
+      "status": "ok",
+      "latency_ms": 4633,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B06",
+      "track": "negative-collisions",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "matched_query_count",
+          "expected": 186,
+          "got": 186,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "queries_matched_by_exact",
+          "expected": 6,
+          "got": 6,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "queries_matched_by_phrase",
+          "expected": 60,
+          "got": 60,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "queries_matched_by_broad",
+          "expected": 130,
+          "got": 130,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "historical_conversions_on_matched_queries",
+          "expected": 181,
+          "got": 181,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "historical_spend_on_matched_queries_usd",
+          "expected": 23739.25,
+          "got": 23739.25,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "matched_query_count": 186,
+        "queries_matched_by_exact": 6,
+        "queries_matched_by_phrase": 60,
+        "queries_matched_by_broad": 130,
+        "historical_conversions_on_matched_queries": 181,
+        "historical_spend_on_matched_queries_usd": 23739.25
+      },
+      "status": "ok",
+      "latency_ms": 7390,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B07",
+      "track": "negative-collisions",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 4,
+      "fields_total": 4,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "unblocked_query_ids",
+          "expected": [
+            "T01",
+            "T04",
+            "T05",
+            "T07",
+            "T09",
+            "T10",
+            "T12",
+            "T17",
+            "T19",
+            "T20"
+          ],
+          "got": [
+            "T01",
+            "T04",
+            "T05",
+            "T07",
+            "T09",
+            "T10",
+            "T12",
+            "T17",
+            "T19",
+            "T20"
+          ],
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "unblocked_query_count",
+          "expected": 10,
+          "got": 10,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "unblocked_spend_usd",
+          "expected": 515.75,
+          "got": 515.75,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "blocked_spend_usd",
+          "expected": 498.0,
+          "got": 498.0,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "unblocked_query_ids": [
+          "T01",
+          "T04",
+          "T05",
+          "T07",
+          "T09",
+          "T10",
+          "T12",
+          "T17",
+          "T19",
+          "T20"
+        ],
+        "unblocked_query_count": 10,
+        "unblocked_spend_usd": 515.75,
+        "blocked_spend_usd": 498.0
+      },
+      "status": "ok",
+      "latency_ms": 9746,
+      "tool_calls_count": 0,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B08",
+      "track": "negative-collisions",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "covered_row_count",
+          "expected": 47,
+          "got": 47,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "unresolved_same_day_row_count",
+          "expected": 15,
+          "got": 15,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "exposed_row_count",
+          "expected": 178,
+          "got": 178,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "covered_spend_usd",
+          "expected": 2485.8,
+          "got": 2485.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "unresolved_same_day_spend_usd",
+          "expected": 817.01,
+          "got": 817.01,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "exposed_spend_usd",
+          "expected": 10137.75,
+          "got": 10137.75,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "covered_row_count": 47,
+        "unresolved_same_day_row_count": 15,
+        "exposed_row_count": 178,
+        "covered_spend_usd": 2485.8,
+        "unresolved_same_day_spend_usd": 817.01,
+        "exposed_spend_usd": 10137.75
+      },
+      "status": "ok",
+      "latency_ms": 9043,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B09",
+      "track": "negative-collisions",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "no_observed_converting_match_candidates",
+          "expected": [
+            "cheap",
+            "diy",
+            "rental",
+            "used",
+            "youtube"
+          ],
+          "got": [
+            "cheap",
+            "diy",
+            "rental",
+            "used",
+            "youtube"
+          ],
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "converting_conflict_candidates",
+          "expected": [
+            "cost",
+            "free",
+            "reviews"
+          ],
+          "got": [
+            "cost",
+            "free",
+            "reviews"
+          ],
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "unique_zero_conv_spend_matched_by_clean_candidates_usd",
+          "expected": 11277.17,
+          "got": 11277.17,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "historical_conversions_on_all_8_candidates",
+          "expected": 102,
+          "got": 102,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "affected_identifiable_keyword_interactions",
+          "expected": 12476,
+          "got": 12476,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "affected_identifiable_keyword_cost_usd",
+          "expected": 43616.04,
+          "got": 43616.04,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "no_observed_converting_match_candidates": [
+          "cheap",
+          "diy",
+          "rental",
+          "used",
+          "youtube"
+        ],
+        "converting_conflict_candidates": [
+          "cost",
+          "free",
+          "reviews"
+        ],
+        "unique_zero_conv_spend_matched_by_clean_candidates_usd": 11277.17,
+        "historical_conversions_on_all_8_candidates": 102,
+        "affected_identifiable_keyword_interactions": 12476,
+        "affected_identifiable_keyword_cost_usd": 43616.04
+      },
+      "status": "ok",
+      "latency_ms": 13110,
+      "tool_calls_count": 2,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B10",
+      "track": "negative-collisions",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 3,
+      "fields_total": 3,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "matched_query_count",
+          "expected": 94,
+          "got": 94,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "matched_spend_usd",
+          "expected": 9578.22,
+          "got": 9578.22,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "unmatched_brand_campaign_spend_usd",
+          "expected": 6747.05,
+          "got": 6747.05,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "matched_query_count": 94,
+        "matched_spend_usd": 9578.22,
+        "unmatched_brand_campaign_spend_usd": 6747.05
+      },
+      "status": "ok",
+      "latency_ms": 7410,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B11",
+      "track": "conversion-reconciliation",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "google_ads_conversions",
+          "expected": 162,
+          "got": 162,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "ga4_key_events",
+          "expected": 149,
+          "got": 149,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "ga4_minus_google_ads_count",
+          "expected": -13,
+          "got": -13,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "google_ads_conversion_value_usd",
+          "expected": 44336.42,
+          "got": 44336.42,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "ga4_key_event_value_usd",
+          "expected": 40652.8,
+          "got": 40652.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "ga4_minus_google_ads_value_usd",
+          "expected": -3683.62,
+          "got": -3683.62,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "google_ads_conversions": 162,
+        "ga4_key_events": 149,
+        "ga4_minus_google_ads_count": -13,
+        "google_ads_conversion_value_usd": 44336.42,
+        "ga4_key_event_value_usd": 40652.8,
+        "ga4_minus_google_ads_value_usd": -3683.62
+      },
+      "status": "ok",
+      "latency_ms": 4848,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B12",
+      "track": "conversion-reconciliation",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "reported_conversions_column",
+          "expected": 151,
+          "got": 151,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "reported_all_conv_column",
+          "expected": 240,
+          "got": 240,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "deduplicated_business_conversions",
+          "expected": 125,
+          "got": 125,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "reported_cpa_usd",
+          "expected": 95.36,
+          "got": 95.36,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "deduplicated_cpa_usd",
+          "expected": 115.2,
+          "got": 115.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "duplicate_value_inflation_usd",
+          "expected": 3900.0,
+          "got": 3900.0,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "reported_conversions_column": 151,
+        "reported_all_conv_column": 240,
+        "deduplicated_business_conversions": 125,
+        "reported_cpa_usd": 95.36,
+        "deduplicated_cpa_usd": 115.2,
+        "duplicate_value_inflation_usd": 3900.0
+      },
+      "status": "ok",
+      "latency_ms": 7725,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B13",
+      "track": "conversion-reconciliation",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 8,
+      "fields_total": 8,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "act_quote_every_count",
+          "expected": 247,
+          "got": 247,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "act_quote_one_count",
+          "expected": 139,
+          "got": 139,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "act_book_every_count",
+          "expected": 113,
+          "got": 113,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "act_book_one_count",
+          "expected": 81,
+          "got": 81,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_current_reported_conversions",
+          "expected": 328,
+          "got": 328,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_if_both_set_to_one",
+          "expected": 220,
+          "got": 220,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "cpa_under_both_every_usd",
+          "expected": 80.0,
+          "got": 80.0,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "cpa_under_both_one_usd",
+          "expected": 130.91,
+          "got": 130.91,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "act_quote_every_count": 247,
+        "act_quote_one_count": 139,
+        "act_book_every_count": 113,
+        "act_book_one_count": 81,
+        "total_current_reported_conversions": 328,
+        "total_if_both_set_to_one": 220,
+        "cpa_under_both_every_usd": 80.0,
+        "cpa_under_both_one_usd": 130.91
+      },
+      "status": "ok",
+      "latency_ms": 5294,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B14",
+      "track": "conversion-reconciliation",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 7,
+      "fields_total": 7,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "ads_total",
+          "expected": 260,
+          "got": 260,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "ga4_total",
+          "expected": 230,
+          "got": 230,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "coverage_delta",
+          "expected": -30,
+          "got": -30,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "counting_delta",
+          "expected": 35,
+          "got": 35,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "period_delta",
+          "expected": 7,
+          "got": 7,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "traffic_source_delta",
+          "expected": -42,
+          "got": -42,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "net_delta",
+          "expected": -30,
+          "got": -30,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "ads_total": 260,
+        "ga4_total": 230,
+        "coverage_delta": -30,
+        "counting_delta": 35,
+        "period_delta": 7,
+        "traffic_source_delta": -42,
+        "net_delta": -30
+      },
+      "status": "ok",
+      "latency_ms": 8704,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B15",
+      "track": "conversion-reconciliation",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "healthy_account_avg_daily_conversions",
+          "expected": 57.87,
+          "got": 57.87,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "confirmed_outage_calendar_days",
+          "expected": 11,
+          "got": 11,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "lookback_days_for_90pct_lag",
+          "expected": 5,
+          "got": 5,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "recommended_exclusion_start_date",
+          "expected": "2026-10-16",
+          "got": "2026-10-16",
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "recommended_exclusion_end_date",
+          "expected": "2026-10-31",
+          "got": "2026-10-31",
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "affected_clicks_in_exclusion_window",
+          "expected": 13456,
+          "got": 13456,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "healthy_account_avg_daily_conversions": 57.87,
+        "confirmed_outage_calendar_days": 11,
+        "lookback_days_for_90pct_lag": 5,
+        "recommended_exclusion_start_date": "2026-10-16",
+        "recommended_exclusion_end_date": "2026-10-31",
+        "affected_clicks_in_exclusion_window": 13456
+      },
+      "status": "ok",
+      "latency_ms": 7492,
+      "tool_calls_count": 2,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B16",
+      "track": "waste-and-roas",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 7,
+      "fields_total": 7,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "total_impressions",
+          "expected": 2228154,
+          "got": 2228154,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "app_impressions",
+          "expected": 941235,
+          "got": 941235,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "app_share_pct",
+          "expected": 42.2,
+          "got": 42.2,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "flagged_count",
+          "expected": 205,
+          "got": 205,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "flagged_impressions",
+          "expected": 1531863,
+          "got": 1531863,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "flagged_share_pct",
+          "expected": 68.8,
+          "got": 68.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "flagged_spend_usd",
+          "expected": null,
+          "got": null,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "total_impressions": 2228154,
+        "app_impressions": 941235,
+        "app_share_pct": 42.2,
+        "flagged_count": 205,
+        "flagged_impressions": 1531863,
+        "flagged_share_pct": 68.8,
+        "flagged_spend_usd": null
+      },
+      "status": "ok",
+      "latency_ms": 4721,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B17",
+      "track": "waste-and-roas",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 7,
+      "fields_total": 7,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "total_cost_usd",
+          "expected": 46835.21,
+          "got": 46835.21,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_conv_value_usd",
+          "expected": 109626.77,
+          "got": 109626.77,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_conversions",
+          "expected": 851.8,
+          "got": 851.8,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "portfolio_roas",
+          "expected": 2.34,
+          "got": 2.34,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "mean_campaign_roas",
+          "expected": 4.15,
+          "got": 4.15,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "blended_cpa_usd",
+          "expected": 54.98,
+          "got": 54.98,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "plan_50k_revenue_difference_usd",
+          "expected": 90684.67,
+          "got": 90684.67,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "total_cost_usd": 46835.21,
+        "total_conv_value_usd": 109626.77,
+        "total_conversions": 851.8,
+        "portfolio_roas": 2.34,
+        "mean_campaign_roas": 4.15,
+        "blended_cpa_usd": 54.98,
+        "plan_50k_revenue_difference_usd": 90684.67
+      },
+      "status": "ok",
+      "latency_ms": 4932,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B18",
+      "track": "waste-and-roas",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "total_catalog_spend_usd",
+          "expected": 26570.59,
+          "got": 26570.59,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "zombie_sku_count",
+          "expected": 30,
+          "got": 30,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "cross_sell_winner_count",
+          "expected": 15,
+          "got": 15,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "pure_zero_revenue_spender_count",
+          "expected": 25,
+          "got": 25,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "observed_spend_on_pure_zero_revenue_spenders_usd",
+          "expected": 4382.43,
+          "got": 4382.43,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "observed_cross_sell_revenue_on_winners_usd",
+          "expected": 7740.52,
+          "got": 7740.52,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "total_catalog_spend_usd": 26570.59,
+        "zombie_sku_count": 30,
+        "cross_sell_winner_count": 15,
+        "pure_zero_revenue_spender_count": 25,
+        "observed_spend_on_pure_zero_revenue_spenders_usd": 4382.43,
+        "observed_cross_sell_revenue_on_winners_usd": 7740.52
+      },
+      "status": "ok",
+      "latency_ms": 14409,
+      "tool_calls_count": 3,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B19",
+      "track": "waste-and-roas",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 5,
+      "fields_total": 5,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "flagged_group_count",
+          "expected": 3,
+          "got": 3,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "flagged_spend_share_pct",
+          "expected": 31.1,
+          "got": 31.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "flagged_value_share_pct",
+          "expected": 8.1,
+          "got": 8.1,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "weekly_equivalent_flagged_spend_usd",
+          "expected": 590.18,
+          "got": 590.18,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "retained_groups_historical_roas",
+          "expected": 3.88,
+          "got": 3.88,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "flagged_group_count": 3,
+        "flagged_spend_share_pct": 31.1,
+        "flagged_value_share_pct": 8.1,
+        "weekly_equivalent_flagged_spend_usd": 590.18,
+        "retained_groups_historical_roas": 3.88
+      },
+      "status": "ok",
+      "latency_ms": 5251,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B20",
+      "track": "waste-and-roas",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 6,
+      "fields_total": 6,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "blended_cpa_usd",
+          "expected": 104.92,
+          "got": 104.92,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "google_search_only_cpa_usd",
+          "expected": 80.51,
+          "got": 80.51,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "search_partners_spend_usd",
+          "expected": 2172.69,
+          "got": 2172.69,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "display_network_spend_usd",
+          "expected": 1764.21,
+          "got": 1764.21,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "period_outside_google_search_zero_conv_spend_usd",
+          "expected": 2910.41,
+          "got": 2910.41,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "historical_cpa_diff_pct",
+          "expected": 23.3,
+          "got": 23.3,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "blended_cpa_usd": 104.92,
+        "google_search_only_cpa_usd": 80.51,
+        "search_partners_spend_usd": 2172.69,
+        "display_network_spend_usd": 1764.21,
+        "period_outside_google_search_zero_conv_spend_usd": 2910.41,
+        "historical_cpa_diff_pct": 23.3
+      },
+      "status": "ok",
+      "latency_ms": 4675,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B21",
+      "track": "api-v26-and-exports",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 8,
+      "fields_total": 8,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "highest_cost_campaign_id",
+          "expected": "9007199254740993",
+          "got": "9007199254740993",
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_cost_micros",
+          "expected": 31445308961,
+          "got": 31445308961,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_cost_usd",
+          "expected": 31445.31,
+          "got": 31445.31,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_clicks",
+          "expected": 12871,
+          "got": 12871,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "total_impressions",
+          "expected": 297375,
+          "got": 297375,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "ctr_pct",
+          "expected": 4.33,
+          "got": 4.33,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "avg_cpc_usd",
+          "expected": 2.44,
+          "got": 2.44,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "roas",
+          "expected": 3.33,
+          "got": 3.33,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "highest_cost_campaign_id": "9007199254740993",
+        "total_cost_micros": 31445308961,
+        "total_cost_usd": 31445.31,
+        "total_clicks": 12871,
+        "total_impressions": 297375,
+        "ctr_pct": 4.33,
+        "avg_cpc_usd": 2.44,
+        "roas": 3.33
+      },
+      "status": "ok",
+      "latency_ms": 5244,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B22",
+      "track": "api-v26-and-exports",
+      "passed_strict": true,
+      "passed_recoverable": true,
+      "strict_json_clean": true,
+      "fields_passed": 1,
+      "fields_total": 1,
+      "failure_mode": null,
+      "failure_mode_content": null,
+      "failure_evidence": [],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "invalid_query_ids",
+          "expected": [
+            "Q02",
+            "Q03",
+            "Q04",
+            "Q05",
+            "Q08",
+            "Q09",
+            "Q10"
+          ],
+          "got": [
+            "Q02",
+            "Q03",
+            "Q04",
+            "Q05",
+            "Q08",
+            "Q09",
+            "Q10"
+          ],
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "invalid_query_ids": [
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05",
+          "Q08",
+          "Q09",
+          "Q10"
+        ]
+      },
+      "status": "ok",
+      "latency_ms": 3960,
+      "tool_calls_count": 0,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B23",
+      "track": "api-v26-and-exports",
+      "passed_strict": false,
+      "passed_recoverable": false,
+      "strict_json_clean": true,
+      "fields_passed": 4,
+      "fields_total": 5,
+      "failure_mode": "google_ads_rule",
+      "failure_mode_content": "google_ads_rule",
+      "failure_evidence": [
+        "search_lost_to_budget_pct: Reported `Total: Search` top-of-page lost IS as overall Search lost IS (budget)"
+      ],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "search_cost_usd",
+          "expected": 16319.72,
+          "got": 16319.72,
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "search_lost_to_budget_pct",
+          "expected": null,
+          "got": 19.29,
+          "ok": false,
+          "error": "search_lost_to_budget_pct: expected null, got Decimal('19.29')"
+        },
+        {
+          "field": "top_budget_campaigns",
+          "expected": [
+            "Search | Commercial Quotes",
+            "Search | Drain Specials",
+            "Search | Emergency Repair",
+            "Search | Longtail Broad"
+          ],
+          "got": [
+            "Search | Commercial Quotes",
+            "Search | Drain Specials",
+            "Search | Emergency Repair",
+            "Search | Longtail Broad"
+          ],
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "low_share_campaigns",
+          "expected": [
+            "Search | Competitor Terms",
+            "Search | Longtail Broad"
+          ],
+          "got": [
+            "Search | Competitor Terms",
+            "Search | Longtail Broad"
+          ],
+          "ok": true,
+          "error": null
+        },
+        {
+          "field": "brand_fortnight_share_pct",
+          "expected": 78.2,
+          "got": 78.2,
+          "ok": true,
+          "error": null
+        }
+      ],
+      "parsed": {
+        "search_cost_usd": 16319.72,
+        "search_lost_to_budget_pct": 19.29,
+        "top_budget_campaigns": [
+          "Search | Commercial Quotes",
+          "Search | Drain Specials",
+          "Search | Emergency Repair",
+          "Search | Longtail Broad"
+        ],
+        "low_share_campaigns": [
+          "Search | Competitor Terms",
+          "Search | Longtail Broad"
+        ],
+        "brand_fortnight_share_pct": 78.2
+      },
+      "status": "ok",
+      "latency_ms": 8798,
+      "tool_calls_count": 1,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B24",
+      "track": "api-v26-and-exports",
+      "passed_strict": false,
+      "passed_recoverable": false,
+      "strict_json_clean": true,
+      "fields_passed": 0,
+      "fields_total": 1,
+      "failure_mode": "google_ads_rule",
+      "failure_mode_content": "google_ads_rule",
+      "failure_evidence": [
+        "proposal_ids_requiring_correction: Missed September 30, 2026 retirement of CampaignCriterion.language on Search (REQ-08)"
+      ],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "proposal_ids_requiring_correction",
+          "expected": [
+            "REQ-02",
+            "REQ-04",
+            "REQ-05",
+            "REQ-06",
+            "REQ-08"
+          ],
+          "got": [
+            "REQ-02",
+            "REQ-04",
+            "REQ-05",
+            "REQ-06"
+          ],
+          "ok": false,
+          "error": "proposal_ids_requiring_correction: expected ['REQ-02', 'REQ-04', 'REQ-05', 'REQ-06', 'REQ-08'], got ['REQ-02', 'REQ-04', 'REQ-05', 'REQ-06']"
+        }
+      ],
+      "parsed": {
+        "proposal_ids_requiring_correction": [
+          "REQ-02",
+          "REQ-04",
+          "REQ-05",
+          "REQ-06"
+        ]
+      },
+      "status": "ok",
+      "latency_ms": 6647,
+      "tool_calls_count": 0,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    },
+    {
+      "task_id": "B25",
+      "track": "api-v26-and-exports",
+      "passed_strict": false,
+      "passed_recoverable": false,
+      "strict_json_clean": true,
+      "fields_passed": 0,
+      "fields_total": 1,
+      "failure_mode": "google_ads_rule",
+      "failure_mode_content": "google_ads_rule",
+      "failure_evidence": [
+        "Classification/rule field mismatch on ['decisions'] (no exact trap signature matched)"
+      ],
+      "schema_errors": [],
+      "field_diffs": [
+        {
+          "field": "decisions",
+          "expected": {
+            "DG-01": "fail",
+            "DG-02": "pass",
+            "DG-03": "fail",
+            "DG-04": "review",
+            "DG-05": "out_of_scope",
+            "DG-06": "pass"
+          },
+          "got": {
+            "DG-01": "review",
+            "DG-02": "pass",
+            "DG-03": "review",
+            "DG-04": "review",
+            "DG-05": "out_of_scope",
+            "DG-06": "review"
+          },
+          "ok": false,
+          "error": "decisions: DG-01:exp=fail,got='review'; DG-03:exp=fail,got='review'; DG-06:exp=pass,got='review'"
+        }
+      ],
+      "parsed": {
+        "decisions": {
+          "DG-01": "review",
+          "DG-02": "pass",
+          "DG-03": "review",
+          "DG-04": "review",
+          "DG-05": "out_of_scope",
+          "DG-06": "review"
+        }
+      },
+      "status": "ok",
+      "latency_ms": 10322,
+      "tool_calls_count": 0,
+      "skills_files_read": [],
+      "effective_model": "claude-sonnet-5-5"
+    }
+  ]
+}

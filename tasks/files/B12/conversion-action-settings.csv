@@ -1,0 +1,13 @@
+action_id,action_name,source,goal_category,action_optimization,goal_selected_by_campaign,in_campaign_selected_custom_goal
+ACT-01,Purchase - Google Tag,Google Tag,Purchase,Primary,true,false
+ACT-02,Purchase - GA4 Import,GA4 Import,Purchase,Secondary,true,false
+ACT-03,Quote Form - Google Tag,Google Tag,Submit lead form,Primary,true,false
+ACT-04,Quote Form - GA4 Import,GA4 Import,Submit lead form,Primary,true,false
+ACT-05,Calls from Ads,Calls from ads,Phone call lead,Primary,true,false
+ACT-06,Newsletter Signup,Google Tag,Sign-up,Primary,false,false
+ACT-07,Qualified Demo Request,Google Tag,Book appointment,Secondary,false,true
+ACT-08,Chat Started,Google Tag,Contact,Secondary,false,false
+ACT-09,Click to Call - Mobile,Google Tag,Phone call lead,Secondary,true,false
+ACT-10,PDF Spec Download,Google Tag,Page view,Secondary,false,false
+ACT-11,Callback Form - Google Tag,Google Tag,Submit lead form,Primary,true,false
+ACT-12,Store Directions,Local,Get directions,Secondary,false,false

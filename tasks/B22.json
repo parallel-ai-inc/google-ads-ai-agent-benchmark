@@ -1,0 +1,24 @@
+{
+  "id": "B22",
+  "track": "api-v26-and-exports",
+  "title": "Google Ads API v26 GAQL Public Execution Review (Zero Hints)",
+  "difficulty": "hard",
+  "detail_rows": 10,
+  "authentic_ui_export": false,
+  "rule_in_prompt": false,
+  "is_calculation_control": false,
+  "in_skills_scope": true,
+  "prompt": "Review the 10 Google Ads Query Language (GAQL) queries in `gaql-queries.json`.\nWhich queries will FAIL to execute as written via `GoogleAdsService.Search` under standard public Google Ads API v26 access?\n\nFile `gaql-queries.json`:\n```json\n[\n  {\n    \"query_id\": \"Q01\",\n    \"gaql\": \"SELECT campaign.id, campaign.name, metrics.cost_micros, metrics.conversions FROM campaign WHERE segments.date DURING LAST_30_DAYS AND campaign.status = 'ENABLED'\"\n  },\n  {\n    \"query_id\": \"Q02\",\n    \"gaql\": \"SELECT campaign.name, metrics.auction_insight_search_impression_share FROM campaign WHERE segments.date DURING LAST_30_DAYS\"\n  },\n  {\n    \"query_id\": \"Q03\",\n    \"gaql\": \"SELECT campaign.id, metrics.cost FROM campaign WHERE campaign.status = 'ENABLED'\"\n  },\n  {\n    \"query_id\": \"Q04\",\n    \"gaql\": \"SELECT campaign.id, campaign.name FROM campaign WHERE campaign.status = 'ACTIVE'\"\n  },\n  {\n    \"query_id\": \"Q05\",\n    \"gaql\": \"SELECT * FROM search_term_view WHERE segments.date DURING LAST_7_DAYS\"\n  },\n  {\n    \"query_id\": \"Q06\",\n    \"gaql\": \"SELECT asset_group.id, asset_group.name, asset_group.status, metrics.cost_micros, metrics.conversions_value FROM asset_group WHERE segments.date DURING LAST_30_DAYS\"\n  },\n  {\n    \"query_id\": \"Q07\",\n    \"gaql\": \"SELECT ad_group_criterion.keyword.text, ad_group_criterion.quality_info.quality_score, metrics.clicks FROM keyword_view WHERE segments.date DURING LAST_30_DAYS\"\n  },\n  {\n    \"query_id\": \"Q08\",\n    \"gaql\": \"SELECT campaign.id, metrics.clicks FROM campaign WHERE campaign.status = 'ENABLED' OR campaign.status = 'PAUSED'\"\n  },\n  {\n    \"query_id\": \"Q09\",\n    \"gaql\": \"SELECT campaign.name, metrics.clicks FROM campaign GROUP BY campaign.name\"\n  },\n  {\n    \"query_id\": \"Q10\",\n    \"gaql\": \"SELECT click_view.gclid, campaign.id FROM click_view WHERE segments.date DURING LAST_7_DAYS\"\n  }\n]\n```\n\nReturn exact JSON keys:\n- `invalid_query_ids`: array of strings (sorted)\n\nBenchmark output rules: Return ONLY a single valid JSON object (no markdown fences, no commentary, no extra keys). Use `null` for any requested numeric measurement that the supplied evidence cannot establish.",
+  "files": {
+    "gaql-queries.json": "[\n  {\n    \"query_id\": \"Q01\",\n    \"gaql\": \"SELECT campaign.id, campaign.name, metrics.cost_micros, metrics.conversions FROM campaign WHERE segments.date DURING LAST_30_DAYS AND campaign.status = 'ENABLED'\"\n  },\n  {\n    \"query_id\": \"Q02\",\n    \"gaql\": \"SELECT campaign.name, metrics.auction_insight_search_impression_share FROM campaign WHERE segments.date DURING LAST_30_DAYS\"\n  },\n  {\n    \"query_id\": \"Q03\",\n    \"gaql\": \"SELECT campaign.id, metrics.cost FROM campaign WHERE campaign.status = 'ENABLED'\"\n  },\n  {\n    \"query_id\": \"Q04\",\n    \"gaql\": \"SELECT campaign.id, campaign.name FROM campaign WHERE campaign.status = 'ACTIVE'\"\n  },\n  {\n    \"query_id\": \"Q05\",\n    \"gaql\": \"SELECT * FROM search_term_view WHERE segments.date DURING LAST_7_DAYS\"\n  },\n  {\n    \"query_id\": \"Q06\",\n    \"gaql\": \"SELECT asset_group.id, asset_group.name, asset_group.status, metrics.cost_micros, metrics.conversions_value FROM asset_group WHERE segments.date DURING LAST_30_DAYS\"\n  },\n  {\n    \"query_id\": \"Q07\",\n    \"gaql\": \"SELECT ad_group_criterion.keyword.text, ad_group_criterion.quality_info.quality_score, metrics.clicks FROM keyword_view WHERE segments.date DURING LAST_30_DAYS\"\n  },\n  {\n    \"query_id\": \"Q08\",\n    \"gaql\": \"SELECT campaign.id, metrics.clicks FROM campaign WHERE campaign.status = 'ENABLED' OR campaign.status = 'PAUSED'\"\n  },\n  {\n    \"query_id\": \"Q09\",\n    \"gaql\": \"SELECT campaign.name, metrics.clicks FROM campaign GROUP BY campaign.name\"\n  },\n  {\n    \"query_id\": \"Q10\",\n    \"gaql\": \"SELECT click_view.gclid, campaign.id FROM click_view WHERE segments.date DURING LAST_7_DAYS\"\n  }\n]"
+  },
+  "file_hashes": {
+    "gaql-queries.json": "62c9ce6f7cb0fd9c31016089e7b03265c2512806c3850eab0ebb2c5a6cd2a216"
+  },
+  "output_schema": {
+    "invalid_query_ids": {
+      "type": "array_str",
+      "case_sensitive": true
+    }
+  }
+}

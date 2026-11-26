@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "https://github.com/googleads/google-ads-mcp",
+  "pinned_release": "v0.0.6",
+  "release_date": "2026-11-02",
+  "pinned_commit": "44ca777051",
+  "guide_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+  "guide_updated_on": "2026-11-19",
+  "verified_on": "2026-11-25",
+  "mode": "Read and partial mutate",
+  "note": "A tool surface documents which Google Ads operations a server exposes. It is orthogonal to analytical accuracy and is never scored inside the 25-task benchmark pass rate.",
+  "propose_and_confirm": {
+    "mechanism": "Two-step confirmation using an unkeyed SHA-256 digest of request parameters",
+    "is_cryptographic_access_control": false,
+    "hard_block_mutations": "Disable the `assets` and `labels` namespaces in `tools_config.yaml`",
+    "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/ads_mcp/propose_and_confirm.py"
+  },
+  "tools": [
+    {
+      "name": "customers_list_accessible_customers",
+      "namespace": "customers",
+      "kind": "read",
+      "transport": "stdio + streamable-http",
+      "summary": "Lists customer IDs directly accessible to the authenticated Google account.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/README.md"
+    },
+    {
+      "name": "metadata_get_resource_metadata",
+      "namespace": "metadata",
+      "kind": "read",
+      "transport": "stdio + streamable-http",
+      "summary": "Lists selectable, filterable, and sortable fields for a Google Ads API resource.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/README.md"
+    },
+    {
+      "name": "search_search",
+      "namespace": "search",
+      "kind": "read",
+      "transport": "stdio + streamable-http",
+      "summary": "Builds and executes a read-only GoogleAdsService.SearchStream GAQL query.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/README.md"
+    },
+    {
+      "name": "assets_create_asset",
+      "namespace": "assets",
+      "kind": "mutate",
+      "transport": "stdio (image_asset_path) + streamable-http (base64 image_asset_data)",
+      "summary": "Creates standalone assets (TEXT, IMAGE, YOUTUBE_VIDEO, SITELINK, CALLOUT, STRUCTURED_SNIPPET) in the asset library.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/ads_mcp/tools/create_asset.py"
+    },
+    {
+      "name": "assets_upload_video_asset",
+      "namespace": "assets",
+      "kind": "mutate",
+      "transport": "local stdio only",
+      "summary": "Uploads a local video file to YouTube in a background task so video assets can reference it.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/README.md"
+    },
+    {
+      "name": "labels_manage_labels",
+      "namespace": "labels",
+      "kind": "mutate",
+      "transport": "stdio + streamable-http",
+      "summary": "Creates, updates, or removes account labels.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/README.md"
+    },
+    {
+      "name": "labels_manage_label_associations",
+      "namespace": "labels",
+      "kind": "mutate",
+      "transport": "stdio + streamable-http",
+      "summary": "Attaches or removes labels on campaigns, ad groups, ads, or criteria.",
+      "source_url": "https://github.com/googleads/google-ads-mcp/blob/44ca777051/README.md"
+    }
+  ],
+  "resources": [
+    {
+      "uri": "resource://discovery",
+      "summary": "API discovery overview"
+    },
+    {
+      "uri": "resource://metrics",
+      "summary": "Available GAQL metrics reference"
+    },
+    {
+      "uri": "resource://segments",
+      "summary": "Available GAQL segments reference"
+    },
+    {
+      "uri": "resource://release-notes",
+      "summary": "Google Ads API release notes"
+    }
+  ],
+  "atomic_actions": [
+    {
+      "action": "List accessible customer accounts",
+      "status": "exposed",
+      "tool": "customers_list_accessible_customers"
+    },
+    {
+      "action": "Run read-only GAQL campaign / search-term report",
+      "status": "exposed",
+      "tool": "search_search"
+    },
+    {
+      "action": "Inspect resource field metadata",
+      "status": "exposed",
+      "tool": "metadata_get_resource_metadata"
+    },
+    {
+      "action": "Create standalone IMAGE or TEXT asset in asset library",
+      "status": "exposed",
+      "tool": "assets_create_asset"
+    },
+    {
+      "action": "Attach or detach a label on a campaign",
+      "status": "exposed",
+      "tool": "labels_manage_label_associations"
+    },
+    {
+      "action": "Upload local video file to YouTube",
+      "status": "transport_conditional",
+      "tool": "assets_upload_video_asset (local stdio only)"
+    },
+    {
+      "action": "Link a created asset to a campaign, ad group, or PMax asset group",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Update campaign daily budget or shared budget",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Add campaign, ad-group, or shared-list negative keywords",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Pause or enable a campaign, ad group, or PMax asset group",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Update conversion action optimization or counting settings",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Create a Smart Bidding Data Exclusion",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Update campaign network settings (Search Partners / Display)",
+      "status": "no_registered_operation",
+      "tool": null
+    },
+    {
+      "action": "Configure ad-level asset automation (e.g., OVERLAY_TEXT_ON_VIDEOS)",
+      "status": "no_registered_operation",
+      "tool": null
+    }
+  ]
+}

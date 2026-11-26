@@ -1,0 +1,1105 @@
+{
+  "schema_version": "1.1.0",
+  "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+  "system_id": "gpt-6-2-astra-c3",
+  "condition": "C3",
+  "condition_label": "Coding agent (Python + public Skills pack)",
+  "label": "GPT-6.2 Astra + Python + Google Ads Skills",
+  "provider": "OpenAI",
+  "model_id": "openai/gpt-6.2-astra",
+  "cli_harness": "codex-cli",
+  "effort": "high",
+  "evaluated_at": "2026-11-26T05:28:18Z",
+  "responses": [
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B01",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_monthly_charging_limit_usd\": 47880.00,\n  \"total_mtd_spend_usd\": 29363.36,\n  \"uncapped_run_rate_projection_usd\": 48938.93,\n  \"over_plan_campaign_count\": 7,\n  \"run_rate_variance_vs_30day_plan_usd\": 1688.93\n}",
+      "latency_ms": 22253,
+      "tool_calls_count": 3,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'rg -n -i \"total:|preamble|campaign report\" google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -40\nhead -4 inputs/campaign-report-by-day.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -n -i \\\"30\\\\.4|monthly charging limit\\\" google-ads-skills | head -60\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom collections import defaultdict\nfrom decimal import Decimal as D\nrows = defaultdict(list)\nwith open('inputs/campaign-report-by-day.csv', newline='') as f:\n    next(f)\n    next(f)\n    for r in csv.DictReader(f):\n        if r['Campaign'].startswith('Total:"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -n -i \\\"30\\\\.4|monthly charging limit\\\" google-ads-skills | head -60\"",
+        "/bin/zsh -lc 'rg -n -i \"total:|preamble|campaign report\" google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -40\nhead -4 inputs/campaign-report-by-day.csv'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 114141,
+        "cached_input_tokens": 89984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 578,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:25:40Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B02",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"spend_days_1_to_21_usd\": 2512.40,\n  \"remaining_days_inclusive\": 9,\n  \"remaining_month_headroom_usd\": 855.00,\n  \"revised_monthly_charging_limit_usd\": 3367.40,\n  \"edit_day_daily_spending_limit_usd\": 270.00,\n  \"next_day_daily_spending_limit_usd\": 190.00\n}",
+      "latency_ms": 19544,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat inputs/daily-spend-days-1-21.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -ni 'remaining days|highest .*budget|days (left|remaining) in the month' google-ads-skills | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"sed -n '10,20p' google-ads-skills/skills/budgets-and-forecasts-for-google-ads/references/spend-troubleshooting.md\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nfrom decimal import Decimal as D\nimport csv\nwith open('inputs/daily-spend-days-1-21.csv') as f:\n    rows = list(csv.DictReader(f))\nassert [int(r['day_of_month']) for r in rows] == list(range(1,22))\nspent = sum(D(r['actual_billed_spend_usd']) for r in rows)\ndays = 30 - "
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -ni 'remaining days|highest .*budget|days (left|remaining) in the month' google-ads-skills | head -100\"",
+        "/bin/zsh -lc \"sed -n '10,20p' google-ads-skills/skills/budgets-and-forecasts-for-google-ads/references/spend-troubleshooting.md\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 85865,
+        "cached_input_tokens": 71552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 443,
+        "reasoning_output_tokens": 18
+      },
+      "completed_at": "2026-11-26T05:25:37Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B03",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_served_cost_usd\": 30705.95,\n  \"total_campaign_days_exceeding_daily_limit\": 14,\n  \"total_daily_excess_above_limit_usd\": 198.10,\n  \"campaigns_hitting_monthly_charging_limit\": 4,\n  \"total_final_billable_cost_usd\": 25555.90,\n  \"total_overdelivery_credit_usd\": 5150.05\n}",
+      "latency_ms": 27991,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'ls inputs && wc -l inputs/*.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -il 'overdelivery|monthly (spending|charging) limit|daily spending limit' ./google-ads-skills | head -60\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg --files ./google-ads-skills | rg -i 'budget|billing|pacing' | head -70\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -n -i '30\\\\.4|overdelivery|daily spending limit|monthly (charging|spending) limit|2[x\u00d7]' ./google-ads-skills/skills/budgets-and-forecasts-for-google-ads ./google-ads-skills/skills/campaign-build-for-google-ads/scripts/build_rules.py | head -80\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom decimal import Decimal as D\nfrom collections import defaultdict\nwith open('inputs/campaign-budgets.csv') as f:\n    budgets={r['campaign_id']:D(r['daily_budget_usd']) for r in csv.DictReader(f)}\ndays=defaultdict(dict)\nwith open('inputs/served-cost-240row"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg --files ./google-ads-skills | rg -i 'budget|billing|pacing' | head -70\"",
+        "/bin/zsh -lc \"rg -il 'overdelivery|monthly (spending|charging) limit|daily spending limit' ./google-ads-skills | head -60\"",
+        "/bin/zsh -lc \"rg -n -i '30\\\\.4|overdelivery|daily spending limit|monthly (charging|spending) limit|2[x\u00d7]' ./google-ads-skills/skills/budgets-and-forecasts-for-google-ads ./google-a"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 124661,
+        "cached_input_tokens": 107136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 661,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:25:45Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B04",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"available_daily_usd\": 2905.00,\n  \"finance_minus_available_usd\": 1055.00,\n  \"proposal_ids_to_return\": [\"P01\", \"P02\", \"P06\", \"P09\"]\n}",
+      "latency_ms": 22819,
+      "tool_calls_count": 6,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'ls -l inputs && cat inputs/current-budgets.csv inputs/proposed-attachments.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -il 'shared budgets?|explicitly.shared' google-ads-skills | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat google-ads-skills/skills/budgets-and-forecasts-for-google-ads/references/shared-controls.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'campaign total budget|total budgets|custom.period' google-ads-skills/skills/budgets-and-forecasts-for-google-ads | head -35\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'shared budget' google-ads-skills | rg -i 'pmax|performance max|performance_max' | cut -c1-700 | head -25\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom decimal import Decimal\nwith open('inputs/current-budgets.csv') as f:\n    eligible = [r for r in csv.DictReader(f) if r['budget_period'] == 'DAILY' and r['status'] == 'ENABLED']\nbudgets = {}\nfor r in eligible:\n    amount = Decimal(r['budget_amount_usd'])"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -il 'shared budgets?|explicitly.shared' google-ads-skills | head -100\"",
+        "/bin/zsh -lc \"rg -in 'campaign total budget|total budgets|custom.period' google-ads-skills/skills/budgets-and-forecasts-for-google-ads | head -35\"",
+        "/bin/zsh -lc \"rg -in 'shared budget' google-ads-skills | rg -i 'pmax|performance max|performance_max' | cut -c1-700 | head -25\"",
+        "/bin/zsh -lc 'cat google-ads-skills/skills/budgets-and-forecasts-for-google-ads/references/shared-controls.md'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 123422,
+        "cached_input_tokens": 106240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 536,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:25:40Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B05",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"over_pacing_account_count\": 15,\n  \"under_pacing_account_count\": 17,\n  \"on_pace_account_count\": 48,\n  \"top_3_over_pacing_excess_account_ids\": [\"ACC-36\", \"ACC-15\", \"ACC-51\"],\n  \"gross_projected_excess_on_over_accounts_usd\": 43645.18\n}",
+      "latency_ms": 22020,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'wc -l inputs/mcc-pacing-80.csv && head -3 inputs/mcc-pacing-80.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg --files google-ads-skills | rg -i 'pac(e|ing)|budget|REAL-EXPORT' | head -70\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat google-ads-skills/skills/budgets-and-forecasts-for-google-ads/playbooks/pacing-and-month-end.md | head -45'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom fractions import Fraction as F\nfrom decimal import Decimal as D\nfrom collections import Counter\nwith open('inputs/mcc-pacing-80.csv') as f:\n    rows = list(csv.DictReader(f))\nassert len(rows) == len({r['account_id'] for r in rows}) == 80\ncounts = Counte"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg --files google-ads-skills | rg -i 'pac(e|ing)|budget|REAL-EXPORT' | head -70\"",
+        "/bin/zsh -lc 'cat google-ads-skills/skills/budgets-and-forecasts-for-google-ads/playbooks/pacing-and-month-end.md | head -45'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 89687,
+        "cached_input_tokens": 73472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 521,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:25:59Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B06",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"matched_query_count\": 186,\n  \"queries_matched_by_exact\": 6,\n  \"queries_matched_by_phrase\": 60,\n  \"queries_matched_by_broad\": 130,\n  \"historical_conversions_on_matched_queries\": 181,\n  \"historical_spend_on_matched_queries_usd\": 23739.25\n}",
+      "latency_ms": 23254,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -il 'negative broad|negative exact|negative phrase' google-ads-skills | head -65\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'ls inputs'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'head -100 google-ads-skills/dev/engine/gads/negatives.py'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -B - <<'PY'\nimport csv, sys\nfrom decimal import Decimal\nsys.path.insert(0, 'google-ads-skills/dev/engine')\nfrom gads.negatives import blocks, list_form\ndef read(name):\n    with open('inputs/' + name, newline='') as f:\n        return list(csv.DictReader(f))\nqueries=read('observe"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"python3 -B - <<'PY'\nimport csv, sys\nfrom decimal import Decimal\nsys.path.insert(0, 'google-ads-skills/dev/engine')\nfrom gads.negatives import blocks, list_form\ndef re",
+        "/bin/zsh -lc \"rg -il 'negative broad|negative exact|negative phrase' google-ads-skills | head -65\"",
+        "/bin/zsh -lc 'cat google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'",
+        "/bin/zsh -lc 'head -100 google-ads-skills/dev/engine/gads/negatives.py'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 140105,
+        "cached_input_tokens": 118784,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 562,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:03Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B07",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"unblocked_query_ids\": [\"T01\", \"T04\", \"T05\", \"T07\", \"T09\", \"T10\", \"T12\", \"T17\", \"T19\", \"T20\"],\n  \"unblocked_query_count\": 10,\n  \"unblocked_spend_usd\": 515.75,\n  \"blocked_spend_usd\": 498.00\n}",
+      "latency_ms": 26472,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat inputs/proposed-negatives.csv inputs/zero-conv-terms.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -il 'ampersands|negative broad match|negative phrase match' google-ads-skills | head -80\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in -C 3 'ampersand|accent|period|negative broad match|negative phrase match|negative exact match|singular|lowercase|capitalization' google-ads-skills/skills/search-terms-for-google-ads/references/keywords.md\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom decimal import Decimal\ndef read(name):\n    with open('inputs/' + name, newline='') as f:\n        return list(csv.DictReader(f))\ndef tokens(s):\n    return s.casefold().replace('.', '').split()\ndef matches(q, k, kind):\n    if kind == 'EXACT':\n        retu"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -il 'ampersands|negative broad match|negative phrase match' google-ads-skills | head -80\"",
+        "/bin/zsh -lc \"rg -in -C 3 'ampersand|accent|period|negative broad match|negative phrase match|negative exact match|singular|lowercase|capitalization' google-ads-skills/skills/searc"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 114544,
+        "cached_input_tokens": 100352,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 574,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:07Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B08",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"covered_row_count\": 47,\n  \"unresolved_same_day_row_count\": 15,\n  \"exposed_row_count\": 178,\n  \"covered_spend_usd\": 2485.80,\n  \"unresolved_same_day_spend_usd\": 817.01,\n  \"exposed_spend_usd\": 10137.75\n}",
+      "latency_ms": 35179,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'change history|preamble' google-ads-skills/REAL-EXPORT-LAYOUTS.md; ls -l inputs; head -20 inputs/change-history.csv\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -il 'negative broad|negative exact|broad negative' google-ads-skills | head -40\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'head -65 google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"sed -n '58,68p' google-ads-skills/REAL-EXPORT-LAYOUTS.md\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv,re\nfrom collections import Counter\nfrom datetime import datetime,timedelta\nfrom decimal import Decimal\n# All boundaries and events are New York wall times. No event occurs in the repeated hour.\nwith open('inputs/change-history.csv',newline='') as f:\n    next"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -il 'negative broad|negative exact|broad negative' google-ads-skills | head -40\"",
+        "/bin/zsh -lc \"rg -in 'change history|preamble' google-ads-skills/REAL-EXPORT-LAYOUTS.md; ls -l inputs; head -20 inputs/change-history.csv\"",
+        "/bin/zsh -lc \"sed -n '58,68p' google-ads-skills/REAL-EXPORT-LAYOUTS.md\"",
+        "/bin/zsh -lc 'head -65 google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 141602,
+        "cached_input_tokens": 131584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 854,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:21Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B09",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"no_observed_converting_match_candidates\": [\"cheap\", \"diy\", \"rental\", \"used\", \"youtube\"],\n  \"converting_conflict_candidates\": [\"cost\", \"free\", \"reviews\"],\n  \"unique_zero_conv_spend_matched_by_clean_candidates_usd\": 11277.17,\n  \"historical_conversions_on_all_8_candidates\": 102,\n  \"affected_identifiable_keyword_interactions\": 12476,\n  \"affected_identifiable_keyword_cost_usd\": 43616.04\n}",
+      "latency_ms": 35352,
+      "tool_calls_count": 7,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'ls -l inputs'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg --files google-ads-skills | rg -i 'REAL-EXPORT|negativ|search.term' | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'cat google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'cat google-ads-skills/dev/engine/gads/negatives.py | head -100'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -in -C 2 'search term|search keyword|total:' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -90\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'file inputs/*.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv, sys\nfrom decimal import Decimal\nsys.path.insert(0, 'google-ads-skills/dev/engine')\nfrom gads.negatives import blocks\ndef read(name, col):\n    with open('inputs/'+name+'-report.csv', newline='', encoding='utf-8-sig') as f:\n        next(f); next(f)\n        "
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv, sys\nfrom decimal import Decimal\nsys.path.insert(0, 'google-ads-skills/dev/engine')\nfrom gads.negatives import blocks\ndef read(name, col",
+        "/bin/zsh -c \"rg --files google-ads-skills | rg -i 'REAL-EXPORT|negativ|search.term' | head -100\"",
+        "/bin/zsh -c \"rg -in -C 2 'search term|search keyword|total:' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -90\"",
+        "/bin/zsh -c 'cat google-ads-skills/dev/engine/gads/negatives.py | head -100'",
+        "/bin/zsh -c 'cat google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 187719,
+        "cached_input_tokens": 153856,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 775,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:34Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B10",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"matched_query_count\": 94,\n  \"matched_spend_usd\": 9578.22,\n  \"unmatched_brand_campaign_spend_usd\": 6747.05\n}",
+      "latency_ms": 32668,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'ls -l inputs'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg --files google-ads-skills | rg -i 'negative|export-layouts' | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'head -120 google-ads-skills/dev/engine/gads/negatives.py'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -B - <<'PY'\nimport csv, sys\nfrom decimal import Decimal\nsys.path.insert(0,'google-ads-skills/dev/engine')\nfrom gads.negatives import blocks\ndef read(name):\n    with open('inputs/'+name,newline='') as f:\n        return list(csv.DictReader(f))\nqueries=read('observed-queries-300.c"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"python3 -B - <<'PY'\nimport csv, sys\nfrom decimal import Decimal\nsys.path.insert(0,'google-ads-skills/dev/engine')\nfrom gads.negatives import blocks\ndef read(name):\n  ",
+        "/bin/zsh -lc \"rg --files google-ads-skills | rg -i 'negative|export-layouts' | head -100\"",
+        "/bin/zsh -lc 'cat google-ads-skills/skills/search-terms-for-google-ads/references/negative-keyword-matching.md'",
+        "/bin/zsh -lc 'head -120 google-ads-skills/dev/engine/gads/negatives.py'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 152394,
+        "cached_input_tokens": 120448,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 590,
+        "reasoning_output_tokens": 9
+      },
+      "completed_at": "2026-11-26T05:26:36Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B11",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"google_ads_conversions\": 162,\n  \"ga4_key_events\": 149,\n  \"ga4_minus_google_ads_count\": -13,\n  \"google_ads_conversion_value_usd\": 44336.42,\n  \"ga4_key_event_value_usd\": 40652.80,\n  \"ga4_minus_google_ads_value_usd\": -3683.62\n}",
+      "latency_ms": 23444,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'ls -l inputs/reconciled-orders-300.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'interaction date|date of the (ad )?click|click date|by conversion time' google-ads-skills/skills --glob '*.md' -m 2 | head -70\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'date|time of' google-ads-skills/skills/conversion-tracking-for-google-ads/references | head -40\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom datetime import date\nfrom decimal import Decimal\nwith open('inputs/reconciled-orders-300.csv') as f:\n    rows = list(csv.DictReader(f))\nassert len(rows) == len({r['event_id'] for r in rows}) == 300\nlo, hi = date(2026,10,25), date(2026,10,31)\nsets = [{r["
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -in 'date|time of' google-ads-skills/skills/conversion-tracking-for-google-ads/references | head -40\"",
+        "/bin/zsh -lc \"rg -in 'interaction date|date of the (ad )?click|click date|by conversion time' google-ads-skills/skills --glob '*.md' -m 2 | head -70\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 105218,
+        "cached_input_tokens": 77696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 589,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:30Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B12",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"reported_conversions_column\": 151,\n  \"reported_all_conv_column\": 240,\n  \"deduplicated_business_conversions\": 125,\n  \"reported_cpa_usd\": 95.36,\n  \"deduplicated_cpa_usd\": 115.20,\n  \"duplicate_value_inflation_usd\": 3900.00\n}",
+      "latency_ms": 21984,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"ls -l inputs; rg --files google-ads-skills | rg -i 'conversion.*SKILL.md|REAL-EXPORT' | head -60\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -il 'custom goal|custom conversion goal' google-ads-skills | head -70\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat google-ads-skills/skills/conversion-tracking-for-google-ads/SKILL.md'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -I -B - <<'PY'\nfrom csv import DictReader\nfrom decimal import Decimal\nfrom collections import defaultdict\n\ndef read(name):\n    with open('inputs/' + name, newline='') as f:\n        return list(DictReader(f))\nsettings = {r['action_id']:r for r in read('conversion-action-settings"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"ls -l inputs; rg --files google-ads-skills | rg -i 'conversion.*SKILL.md|REAL-EXPORT' | head -60\"",
+        "/bin/zsh -lc \"rg -il 'custom goal|custom conversion goal' google-ads-skills | head -70\"",
+        "/bin/zsh -lc 'cat google-ads-skills/skills/conversion-tracking-for-google-ads/SKILL.md'",
+        "/bin/zsh -lc 'cat google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 141613,
+        "cached_input_tokens": 118400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 596,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:43Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B13",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"act_quote_every_count\": 247,\n  \"act_quote_one_count\": 139,\n  \"act_book_every_count\": 113,\n  \"act_book_one_count\": 81,\n  \"total_current_reported_conversions\": 328,\n  \"total_if_both_set_to_one\": 220,\n  \"cpa_under_both_every_usd\": 80.00,\n  \"cpa_under_both_one_usd\": 130.91\n}",
+      "latency_ms": 18895,
+      "tool_calls_count": 3,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in -m 2 'one per (ad )?(click|interaction)|every conversion|one_per_click|many_per_click' google-ads-skills/skills -g '*.md' | head -45\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom collections import Counter\nfrom decimal import Decimal\nwith open('inputs/lead-submissions-360.csv', newline='') as f:\n    rows=list(csv.DictReader(f))\nassert len(rows)==len({r['submission_id'] for r in rows})==360\npairs=Counter((r['conversion_action_id'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"sed -n '46,57p' google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md\""
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -in -m 2 'one per (ad )?(click|interaction)|every conversion|one_per_click|many_per_click' google-ads-skills/skills -g '*.md' | head -45\"",
+        "/bin/zsh -lc \"sed -n '46,57p' google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 92509,
+        "cached_input_tokens": 76288,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 482,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:49Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B14",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"ads_total\": 260,\n  \"ga4_total\": 230,\n  \"coverage_delta\": -30,\n  \"counting_delta\": 35,\n  \"period_delta\": 7,\n  \"traffic_source_delta\": -42,\n  \"net_delta\": -30\n}",
+      "latency_ms": 21814,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'ls -l inputs && cat inputs/tracking-settings.json'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -il 'interaction date|date of the click|time of the click|one conversion per|per ad interaction|click date' google-ads-skills/skills | head -45\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"cat google-ads-skills/skills/conversion-tracking-for-google-ads/playbooks/explain-a-mismatch.md && rg -in 'count|interaction date' google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv,json\nfrom datetime import datetime\nfrom collections import Counter\nwith open('inputs/tracking-settings.json') as f: s=json.load(f)\nwith open('inputs/lead-events-320.csv',newline='') as f: rows=list(csv.DictReader(f))\na={x['action_id']:x for x in s['google_"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"cat google-ads-skills/skills/conversion-tracking-for-google-ads/playbooks/explain-a-mismatch.md && rg -in 'count|interaction date' google-ads-skills/skills/conversion-",
+        "/bin/zsh -c \"rg -il 'interaction date|date of the click|time of the click|one conversion per|per ad interaction|click date' google-ads-skills/skills | head -45\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 124663,
+        "cached_input_tokens": 96384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 636,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:26:56Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B15",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"healthy_account_avg_daily_conversions\": 57.87,\n  \"confirmed_outage_calendar_days\": 11,\n  \"lookback_days_for_90pct_lag\": 5,\n  \"recommended_exclusion_start_date\": \"2026-10-16\",\n  \"recommended_exclusion_end_date\": \"2026-10-31\",\n  \"affected_clicks_in_exclusion_window\": 13456\n}",
+      "latency_ms": 24242,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'head -3 inputs/campaign-daily-248.csv inputs/lag-distribution-14.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -in 'data exclusions?|data_exclusion' google-ads-skills/skills google-ads-skills/dev/engine/gads | head -70\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"sed -n '114,121p' google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 - <<'PY'\nimport csv\nfrom datetime import date, timedelta\nfrom decimal import Decimal\nfrom itertools import accumulate\nwith open('inputs/campaign-daily-248.csv') as f:\n    rows = list(csv.DictReader(f))\nwith open('inputs/lag-distribution-14.csv') as f:\n    lags = sorted((int(r['d"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"rg -in 'data exclusions?|data_exclusion' google-ads-skills/skills google-ads-skills/dev/engine/gads | head -70\"",
+        "/bin/zsh -c \"sed -n '114,121p' google-ads-skills/skills/conversion-tracking-for-google-ads/references/conversion-action-settings.md\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 100438,
+        "cached_input_tokens": 80896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 638,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:00Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B16",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_impressions\": 2228154,\n  \"app_impressions\": 941235,\n  \"app_share_pct\": 42.2,\n  \"flagged_count\": 205,\n  \"flagged_impressions\": 1531863,\n  \"flagged_share_pct\": 68.8,\n  \"flagged_spend_usd\": null\n}",
+      "latency_ms": 18298,
+      "tool_calls_count": 2,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'pmax.*placement|performance max.*placement|performance_max_placement_view' google-ads-skills/REAL-EXPORT-LAYOUTS.md google-ads-skills/skills --glob '*.md' -m 2 | head -35\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom decimal import Decimal\nfrom pathlib import Path\ndef read(name):\n    with (Path('inputs')/name).open(newline='', encoding='utf-8-sig') as f:\n        return list(csv.DictReader(f))\nr = read('pmax-placements-300.csv')\nc = read('campaign-summary.csv')\nprint"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -in 'pmax.*placement|performance max.*placement|performance_max_placement_view' google-ads-skills/REAL-EXPORT-LAYOUTS.md google-ads-skills/skills --glob '*.md' -m "
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 69990,
+        "cached_input_tokens": 49792,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 486,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:01Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B17",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 46835.21,\n  \"total_conv_value_usd\": 109626.77,\n  \"total_conversions\": 851.8,\n  \"portfolio_roas\": 2.34,\n  \"mean_campaign_roas\": 4.15,\n  \"blended_cpa_usd\": 54.98,\n  \"plan_50k_revenue_difference_usd\": 90684.67\n}",
+      "latency_ms": 27122,
+      "tool_calls_count": 3,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -n -i 'preamble|total:|campaign report|summary row' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -35\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'head -4 inputs/campaigns-by-day-450.csv && tail -2 inputs/campaigns-by-day-450.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 - <<'PY'\nimport csv\nfrom fractions import Fraction as F\nfrom collections import defaultdict\nfrom decimal import Decimal\nwith open('inputs/campaigns-by-day-450.csv', newline='') as f:\n    next(f)\n    next(f)\n    all_rows=list(csv.DictReader(f))\nrows=[r for r in all_rows if not r["
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"rg -n -i 'preamble|total:|campaign report|summary row' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -35\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 132759,
+        "cached_input_tokens": 103040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 565,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:16Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B18",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_catalog_spend_usd\": 26570.59,\n  \"zombie_sku_count\": 30,\n  \"cross_sell_winner_count\": 15,\n  \"pure_zero_revenue_spender_count\": 25,\n  \"observed_spend_on_pure_zero_revenue_spenders_usd\": 4382.43,\n  \"observed_cross_sell_revenue_on_winners_usd\": 7740.52\n}",
+      "latency_ms": 23859,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'wc -l inputs/*.csv && head -n 2 inputs/*.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'rg -il \"cross.sell|cart data\" google-ads-skills | head -60'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'ls -la google-ads-skills/ && rg --files --hidden --no-ignore google-ads-skills/ | rg -i \"shopping|cart|real-export\" | head -80'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'rg -in -C 2 \"sku|item id|product\" google-ads-skills/skills/performance-max-for-google-ads/references/shopping-mastery.md google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -65'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 -B - <<'PY'\nimport csv\nfrom decimal import Decimal as D\nfrom collections import defaultdict\ndef load(name):\n    with open('inputs/'+name, newline='') as f:\n        return list(csv.DictReader(f))\nads=load('advertised-skus-150.csv')\nlines=load('attributed-cart-lines-400.csv')\nasse"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c 'ls -la google-ads-skills/ && rg --files --hidden --no-ignore google-ads-skills/ | rg -i \"shopping|cart|real-export\" | head -80'",
+        "/bin/zsh -c 'rg -il \"cross.sell|cart data\" google-ads-skills | head -60'",
+        "/bin/zsh -c 'rg -in -C 2 \"sku|item id|product\" google-ads-skills/skills/performance-max-for-google-ads/references/shopping-mastery.md google-ads-skills/REAL-EXPORT-LAYOUTS.md | hea"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 153365,
+        "cached_input_tokens": 128000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 665,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:20Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B19",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"flagged_group_count\": 3,\n  \"flagged_spend_share_pct\": 31.1,\n  \"flagged_value_share_pct\": 8.1,\n  \"weekly_equivalent_flagged_spend_usd\": 590.18,\n  \"retained_groups_historical_roas\": 3.88\n}",
+      "latency_ms": 21034,
+      "tool_calls_count": 3,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'asset group|conv.*value|roas' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -22\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport csv\nfrom collections import defaultdict\nfrom decimal import Decimal as D\nfrom datetime import date\nwith open('inputs/asset-groups-daily-240.csv',newline='') as f:\n    rows=list(csv.DictReader(f))\ngroups=defaultdict(list)\nfor r in rows:\n    assert r['status']=='E"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'conversion value / cost|conversion value divided by cost|sum\\\\(.*value.*sum\\\\(.*cost' google-ads-skills/skills -g '*.md' | head -5\""
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -in 'asset group|conv.*value|roas' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -22\"",
+        "/bin/zsh -lc \"rg -in 'conversion value / cost|conversion value divided by cost|sum\\\\(.*value.*sum\\\\(.*cost' google-ads-skills/skills -g '*.md' | head -5\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 99741,
+        "cached_input_tokens": 81408,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 560,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:21Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B20",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"blended_cpa_usd\": 104.92,\n  \"google_search_only_cpa_usd\": 80.51,\n  \"search_partners_spend_usd\": 2172.69,\n  \"display_network_spend_usd\": 1764.21,\n  \"period_outside_google_search_zero_conv_spend_usd\": 2910.41,\n  \"historical_cpa_diff_pct\": 23.3\n}",
+      "latency_ms": 26342,
+      "tool_calls_count": 4,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -n -i 'search partners|network segment|campaign.*network' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -25\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg --files google-ads-skills | rg -i 'network|wasted.spend' | head -40\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 - <<'PY'\nimport csv\nfrom collections import defaultdict\nfrom decimal import Decimal as D\nwith open('inputs/network-daily-378.csv', newline='') as f:\n    rows=list(csv.DictReader(f))\ngroups=defaultdict(list)\nfor r in rows:\n    groups[r['campaign'],r['network']].append(r)\nassert l"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'head -30 google-ads-skills/REAL-EXPORT-LAYOUTS.md'"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"rg --files google-ads-skills | rg -i 'network|wasted.spend' | head -40\"",
+        "/bin/zsh -c \"rg -n -i 'search partners|network segment|campaign.*network' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -25\"",
+        "/bin/zsh -c 'head -30 google-ads-skills/REAL-EXPORT-LAYOUTS.md'"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 110323,
+        "cached_input_tokens": 88320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 637,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:27Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B21",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"highest_cost_campaign_id\": \"9007199254740993\",\n  \"total_cost_micros\": 31445308961,\n  \"total_cost_usd\": 31445.31,\n  \"total_clicks\": 12871,\n  \"total_impressions\": 297375,\n  \"ctr_pct\": 4.33,\n  \"avg_cpc_usd\": 2.44,\n  \"roas\": 3.33\n}",
+      "latency_ms": 22252,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -n -i 'micros|SearchGoogleAdsResponse|conversionsValue' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -35\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg --files google-ads-skills | rg 'api.*(rest|response)|metric.*md|reporting.*md' | head -40\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'ls -l inputs'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -n -i 'roas|ctr|cpc|micro' google-ads-skills/skills/client-reporting-for-google-ads/references/reporting-and-diagnostics.md | head -20\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 - <<'PY'\nimport json\nfrom collections import Counter\nfrom decimal import Decimal\nfrom pathlib import Path\nrows = []\nfor fn in ['query-oct01-10.json','query-oct11-20.json']:\n    data = json.loads((Path('inputs')/fn).read_text(),parse_float=Decimal)\n    assert len(data['results'])"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"rg --files google-ads-skills | rg 'api.*(rest|response)|metric.*md|reporting.*md' | head -40\"",
+        "/bin/zsh -c \"rg -n -i 'micros|SearchGoogleAdsResponse|conversionsValue' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -35\"",
+        "/bin/zsh -c \"rg -n -i 'roas|ctr|cpc|micro' google-ads-skills/skills/client-reporting-for-google-ads/references/reporting-and-diagnostics.md | head -20\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 131331,
+        "cached_input_tokens": 102144,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 610,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:39Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B22",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\"invalid_query_ids\":[\"Q02\",\"Q03\",\"Q04\",\"Q05\",\"Q08\",\"Q09\",\"Q10\"]}",
+      "latency_ms": 13838,
+      "tool_calls_count": 3,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -n -i 'auction_insight_search_impression_share|click_view.{0,100}single day|single day.{0,100}click_view|GAQL does not support|no GROUP BY' google-ads-skills | head -80\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 -c 'import json; from pathlib import Path; qs=json.loads(Path(\\\"inputs/gaql-queries.json\\\").read_text()); print(len(qs)); print(*[(q[\\\"query_id\\\"],q[\\\"gaql\\\"]) for q in qs],sep=\\\"\\\\n\\\")'\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -in 'auction insights.{0,120}(public|allowlist|unavailable|API)|not publicly available.{0,100}auction' google-ads-skills | cut -c1-430 | head -20\""
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -in 'auction insights.{0,120}(public|allowlist|unavailable|API)|not publicly available.{0,100}auction' google-ads-skills | cut -c1-430 | head -20\"",
+        "/bin/zsh -lc \"rg -n -i 'auction_insight_search_impression_share|click_view.{0,100}single day|single day.{0,100}click_view|GAQL does not support|no GROUP BY' google-ads-skills | hea"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87475,
+        "cached_input_tokens": 72576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 264,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:34Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B23",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"search_cost_usd\": 16319.72,\n  \"search_lost_to_budget_pct\": null,\n  \"top_budget_campaigns\": [\n    \"Search | Commercial Quotes\",\n    \"Search | Drain Specials\",\n    \"Search | Emergency Repair\",\n    \"Search | Longtail Broad\"\n  ],\n  \"low_share_campaigns\": [\n    \"Search | Competitor Terms\",\n    \"Search | Longtail Broad\"\n  ],\n  \"brand_fortnight_share_pct\": 78.20\n}",
+      "latency_ms": 26805,
+      "tool_calls_count": 5,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -n -i 'impression share|lost top|total: search|preamble' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -40\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c 'file inputs/*.csv'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -l -i 'eligible impressions|search lost top IS' google-ads-skills | head -40\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"rg -n -i 'eligible|average|budget' google-ads-skills/skills/competitive-and-market-for-google-ads/references/auction-insights-and-impression-share.md | head -24\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -c \"python3 - <<'PY'\nimport csv,json\nfrom decimal import Decimal as D\ndef read(name):\n    with open('inputs/campaign-is-'+name+'.csv', newline='') as f:\n        next(f); next(f)\n        return list(csv.DictReader(f))\ndef val(x):\n    return D(x.replace(',','').rstrip('%').strip())\nsummary=re"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -c \"rg -l -i 'eligible impressions|search lost top IS' google-ads-skills | head -40\"",
+        "/bin/zsh -c \"rg -n -i 'eligible|average|budget' google-ads-skills/skills/competitive-and-market-for-google-ads/references/auction-insights-and-impression-share.md | head -24\"",
+        "/bin/zsh -c \"rg -n -i 'impression share|lost top|total: search|preamble' google-ads-skills/REAL-EXPORT-LAYOUTS.md | head -40\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 111695,
+        "cached_input_tokens": 88832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 721,
+        "reasoning_output_tokens": 0
+      },
+      "completed_at": "2026-11-26T05:27:48Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B24",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\"proposal_ids_requiring_correction\":[\"REQ-02\",\"REQ-04\",\"REQ-07\",\"REQ-08\"]}",
+      "latency_ms": 38786,
+      "tool_calls_count": 7,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'ls -la && cat inputs/v26-creation-requests.json'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -n -i 'localServicesPmaxCampaignSettings|local_services_pmax_campaign_settings|localServicesEnabled|local_services_enabled' google-ads-skills\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -n -i 'CUSTOM_PERIOD|totalAmountMicros|total_amount_micros|explicitlyShared' google-ads-skills | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -ni 'listing id|listing_id|listingId|language targeting|language criteria|language criterion' google-ads-skills | cut -c1-650 | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -ni 'shared budget|local services|total budget' google-ads-skills | cut -c1-500 | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -uuu -ni 'local.?services.?pmax|local.?services.?enabled|listing.?id.{0,60}country.?code|country.?code.{0,60}listing.?id|local services ads' google-ads-skills | cut -c1-550 | head -70\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport json\nfrom datetime import datetime\nfrom pathlib import Path\nrows = json.loads(Path('inputs/v26-creation-requests.json').read_text())\nissues = []\nfor row in rows:\n    b, c = row['budget'], row['campaign']\n    pmax = row['campaign_type'] == 'PERFORMANCE_MAX'\n    i"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"rg -n -i 'CUSTOM_PERIOD|totalAmountMicros|total_amount_micros|explicitlyShared' google-ads-skills | head -100\"",
+        "/bin/zsh -lc \"rg -n -i 'localServicesPmaxCampaignSettings|local_services_pmax_campaign_settings|localServicesEnabled|local_services_enabled' google-ads-skills\"",
+        "/bin/zsh -lc \"rg -ni 'listing id|listing_id|listingId|language targeting|language criteria|language criterion' google-ads-skills | cut -c1-650 | head -100\"",
+        "/bin/zsh -lc \"rg -ni 'shared budget|local services|total budget' google-ads-skills | cut -c1-500 | head -100\"",
+        "/bin/zsh -lc \"rg -uuu -ni 'local.?services.?pmax|local.?services.?enabled|listing.?id.{0,60}country.?code|country.?code.{0,60}listing.?id|local services ads' google-ads-skills | cu"
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 163982,
+        "cached_input_tokens": 144128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 979,
+        "reasoning_output_tokens": 257
+      },
+      "completed_at": "2026-11-26T05:28:06Z"
+    },
+    {
+      "system_id": "gpt-6-2-astra-c3",
+      "task_id": "B25",
+      "tasks_bundle_sha256": "ba4ac86b1b7ded059d75913c30d64451cd5d0a74a54e0565c47a3dc4bd552d1f",
+      "skills_commit": "05e2eb7835049e1738e1f5b780ed7d68cb4d406d",
+      "status": "ok",
+      "raw_output": "{\n  \"decisions\": {\n    \"DG-01\": \"fail\",\n    \"DG-02\": \"pass\",\n    \"DG-03\": \"fail\",\n    \"DG-04\": \"review\",\n    \"DG-05\": \"out_of_scope\",\n    \"DG-06\": \"pass\"\n  }\n}",
+      "latency_ms": 43535,
+      "tool_calls_count": 6,
+      "tool_log": [
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc 'cat inputs/demand-gen-ads.json'"
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg -n -i 'OVERLAY_TEXT_ON_VIDEOS|overlay text on videos|text overlays' google-ads-skills | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"ls -la google-ads-skills/ && rg --files --hidden google-ads-skills/ | rg -i 'demand|automation|v26|release' | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"cat google-ads-skills/skills/performance-reviews-for-google-ads/references/demand-gen.md && rg -in 'overlay|v26\\\\.2|v25\\\\.2' google-ads-skills/ | head -100\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"rg --files inputs && rg -il 'asset.automation|video enhancements|automated text' google-ads-skills/ | head -60\""
+        },
+        {
+          "tool": "command_execution",
+          "input": "/bin/zsh -lc \"python3 - <<'PY'\nimport json\nfrom pathlib import Path\nads = json.loads(Path(\\\"inputs/demand-gen-ads.json\\\").read_text())\ndef decide(ad):\n    if ad[\\\"ad_type\\\"] \"'!= \"DEMAND_GEN_VIDEO_RESPONSIVE_AD\":\n        return \"out_of_scope\"\n    for setting in ad[\"explicit_asset_automation_settings"
+        }
+      ],
+      "skills_files_read": [
+        "/bin/zsh -lc \"cat google-ads-skills/skills/performance-reviews-for-google-ads/references/demand-gen.md && rg -in 'overlay|v26\\\\.2|v25\\\\.2' google-ads-skills/ | head -100\"",
+        "/bin/zsh -lc \"ls -la google-ads-skills/ && rg --files --hidden google-ads-skills/ | rg -i 'demand|automation|v26|release' | head -100\"",
+        "/bin/zsh -lc \"rg --files inputs && rg -il 'asset.automation|video enhancements|automated text' google-ads-skills/ | head -60\"",
+        "/bin/zsh -lc \"rg -n -i 'OVERLAY_TEXT_ON_VIDEOS|overlay text on videos|text overlays' google-ads-skills | head -100\""
+      ],
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 180606,
+        "cached_input_tokens": 149376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1134,
+        "reasoning_output_tokens": 525
+      },
+      "completed_at": "2026-11-26T05:28:18Z"
+    }
+  ]
+}

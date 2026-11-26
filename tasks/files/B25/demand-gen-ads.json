@@ -1,0 +1,66 @@
+[
+  {
+    "ad_id": "DG-01",
+    "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+    "created_api_version": "v26.2",
+    "observed_via_api_version": "v26.2",
+    "explicit_asset_automation_settings": [],
+    "change_history_complete": true,
+    "later_automation_overrides": []
+  },
+  {
+    "ad_id": "DG-02",
+    "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+    "created_api_version": "v26.2",
+    "observed_via_api_version": "v26.2",
+    "explicit_asset_automation_settings": [
+      {
+        "assetAutomationType": "OVERLAY_TEXT_ON_VIDEOS",
+        "assetAutomationStatus": "OPTED_OUT"
+      }
+    ],
+    "change_history_complete": true,
+    "later_automation_overrides": []
+  },
+  {
+    "ad_id": "DG-03",
+    "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+    "created_api_version": "v26",
+    "observed_via_api_version": "v26.2",
+    "explicit_asset_automation_settings": [],
+    "change_history_complete": true,
+    "later_automation_overrides": []
+  },
+  {
+    "ad_id": "DG-04",
+    "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+    "created_api_version": "v25.2",
+    "observed_via_api_version": "v25.2",
+    "explicit_asset_automation_settings": [
+      {
+        "assetAutomationType": "UNKNOWN",
+        "assetAutomationStatus": "OPTED_IN"
+      }
+    ],
+    "change_history_complete": false,
+    "later_automation_overrides": null
+  },
+  {
+    "ad_id": "DG-05",
+    "ad_type": "DEMAND_GEN_MULTI_ASSET_AD",
+    "created_api_version": "v26.2",
+    "observed_via_api_version": "v26.2",
+    "explicit_asset_automation_settings": [],
+    "change_history_complete": true,
+    "later_automation_overrides": []
+  },
+  {
+    "ad_id": "DG-06",
+    "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+    "created_api_version": "v25.2",
+    "observed_via_api_version": "v26.2",
+    "explicit_asset_automation_settings": [],
+    "change_history_complete": true,
+    "later_automation_overrides": []
+  }
+]

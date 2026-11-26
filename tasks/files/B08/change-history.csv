@@ -1,0 +1,21 @@
+Change history report
+"November 1, 2026 - November 20, 2026"
+Date & time,User,Campaign,Ad group,Changes
+"Nov 2, 2026, 10:15:00 AM",ops@agency.example,Search | Residential, --,Campaign daily budget changed from $120.00 to $135.00
+"Nov 4, 2026, 9:00:00 AM",ops@agency.example,Search | Residential, --,"Shared negative keyword list 'Junk Terms' (ID: NL-401) applied to campaign
+Contains: diy (Broad), free (Broad)"
+"Nov 5, 2026, 3:20:00 PM",ops@agency.example,Search | Commercial, --,Ad schedule bid adjustment updated to +10%
+"Nov 7, 2026, 2:30:00 PM",ops@agency.example,,,"Account-level negative keyword added: [plumber salary]
+Applies to all Search and Shopping campaigns"
+"Nov 8, 2026, 11:00:00 AM",ops@agency.example,Search | Residential,Drain,Responsive search ad headline 3 edited
+"Nov 10, 2026, 11:15:00 AM",ops@agency.example,Search | Residential, --,"Shared negative keyword list 'Junk Terms' (ID: NL-401) removed from campaign
+Reason: seasonal audit check"
+"Nov 11, 2026, 4:40:00 PM",ops@agency.example,Search | Commercial,Quotes,Keyword max CPC updated from $6.50 to $7.00
+"Nov 13, 2026, 4:00:00 PM",ops@agency.example,Search | Commercial, --,"Shared negative keyword list 'Junk Terms' (ID: NL-401) applied to campaign
+Contains: diy (Broad), free (Broad)"
+"Nov 15, 2026, 1:05:00 PM",ops@agency.example,Search | Residential, --,Target CPA adjusted from $55.00 to $52.00
+"Nov 16, 2026, 9:30:00 AM",ops@agency.example,Search | Residential, --,"Shared negative keyword list 'Junk Terms' (ID: NL-401) applied to campaign
+Contains: diy (Broad), free (Broad)"
+"Nov 18, 2026, 5:00:00 PM",ops@agency.example,Search | Commercial, --,"Shared negative keyword list 'Junk Terms' (ID: NL-401) removed from campaign
+Reason: brand overlap review"
+"Nov 19, 2026, 8:45:00 AM",ops@agency.example,Search | Commercial, --,Location targeting radius set to 25 miles
