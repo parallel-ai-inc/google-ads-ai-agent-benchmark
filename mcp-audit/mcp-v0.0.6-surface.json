@@ -75,7 +75,7 @@
   ],
   "resources": [
     {
-      "uri": "resource://discovery",
+      "uri": "resource://discovery-document",
       "summary": "API discovery overview"
     },
     {
