@@ -2,6 +2,13 @@
 
 MIT-licensed `verifiers` v1 environment for **AdsBench (`v1.2.0`) — The Open Benchmark for Google Ads AI Agents** by [Parallel AI Research](https://www.withparallel.ai/research/google-ads-ai-agent-benchmark-2027).
 
+> **Reading the results (plain English)**
+> - **25 questions, 3 attempts each (`75` rollouts per model).** Scores measure first-try accuracy (`pass@1`) and how many questions a model got 100% right all three times (`pass^3`, reliability).
+> - **All or nothing.** Each question has about five graded figures, and one wrong dollar amount or rule fails the attempt.
+> - **Core and Recent Changes (`Currency`).** Core (`B01`–`B23`) tests evergreen Google Ads math and rules. API Currency (`B24`, `B25`) tests late-2026 platform changes — "Currency" measures how current a model is, not account money.
+> - **What is tested.** AI models alone in a sealed workspace with Python and no internet. No live Google Ads account and no Parallel product were tested.
+> - **Public Leaderboard & Full Traces:** [app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals)
+
 ## Overview
 
 - **25 tasks** across 5 Google Ads tracks (**23 Core** evergreen operational tasks `B01`–`B23` + **2 API v26 / v26.2 Currency** tasks `B24`–`B25`).
@@ -37,16 +44,15 @@ vf-run adsbench @ configs/chat-only.toml --dry-run
 
 ## Prime Intellect Hosted Evaluations
 
-Once pushed to the Prime Intellect Environments Hub (`<owner>/adsbench@1.2.0`):
+Published on Prime Intellect Environments Hub as **`parallel-ai/adsbench@1.2.0`**:
 
 ```bash
 # Generic coding agent (isolated Python sandbox, files on disk, offline network policy)
-prime eval run <owner>/adsbench@1.2.0 \
+prime eval run parallel-ai/adsbench@1.2.0 \
   -m openai/gpt-6-luna -n 25 -r 3 --hosted
 
 # Zero-tool chat-only baseline via checked-in TOML (enforces harness="null" and max_turns=1)
-# Update `[env.taskset] id = "<owner>/adsbench@1.2.0"` before hosted dispatch:
-vf-run <owner>/adsbench@1.2.0 @ configs/chat-only.toml -m openai/gpt-6-luna
+vf-run parallel-ai/adsbench@1.2.0 @ configs/chat-only.toml -m openai/gpt-6-luna
 ```
 
 *(Note: verify `prime eval run` hosted argument passthrough for `chat_only` + `null` harness with a 1-task smoke rollout before launching a full matrix.)*
