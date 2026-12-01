@@ -1,10 +1,11 @@
 {
   "id": "B12",
   "track": "conversion-reconciliation",
+  "category": "core",
   "title": "240-Event Campaign Goal, Custom Goal & Duplicate Business-Event Audit",
   "difficulty": "hard",
   "detail_rows": 240,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

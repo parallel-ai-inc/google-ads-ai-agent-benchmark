@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """
-Parallel AI — Open 25-Task Google Ads AI Agent Benchmark (v1.1.0 — Agency-Scale Freeze)
+Parallel AI — AdsBench (v1.2.0): Open 25-Task Google Ads AI Agent Benchmark
 Builds strictly separated:
   - tasks/benchmark-v1.json + tasks/<ID>.json + tasks/files/<ID>/* (participant-visible ONLY; zero answers/spoilers)
   - answers/gold-v1.json (reviewer-only gold, official citations, and mechanical trap signatures)
   - mcp-audit/mcp-v0.0.6-surface.json (orthogonal Official Google Ads MCP v0.0.6 action-surface ledger)
 
-Scale & scientific rigor upgrades in v1.1.0 (following v1.0 14–36 row pilot ceiling saturation):
-- Authentic agency-scale workloads (80–450 detail rows per analytical task, ~10–38 KB/task)
-  generated deterministically via per-task seeded random.Random(sha256(release|task_id)).
+Scale & scientific rigor design (23 Core + 2 API v26/v26.2 Currency tasks, 131 strictly typed fields):
+- Agency-scale workloads (up to 580 detail rows per analytical task) generated deterministically
+  via per-task seeded random.Random(sha256(seed_tag|task_id)).
 - Benchmark-wide null convention ("Use null for a requested measurement the supplied evidence cannot establish")
   eliminating identifiability/spoiler cues across B04, B14, B16, B17, B22, B23, B24, B25.
-- Authentic Google Ads UI CSV downloads (B01, B08, B09, B17, B23) with verified footers,
+- Synthetic Google Ads UI-style CSV exports (B01, B08, B09, B17, B23) with reconciled footers,
   quoted thousands, " --" nulls, day-segmented col-2 totals, Interactions/Avg. cost, and AI Max totals.
-- Corrected API v26/v26.2 wire schemas (startDateTime/endDateTime, localServicesEnabled, v25.2 default opt-out).
+- Wire-valid API v26/v26.2 schemas grounded in pinned google-ads-node@26.1.0 protobufs.
 """
 
 from __future__ import annotations
@@ -29,10 +29,17 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-RELEASE_TAG = "v1.1.0"
+SCHEMA_VERSION = "1.2.0"
+RELEASE_TAG = "v1.2.0"
+SEED_TAG = "v1.1.0"
 SKILLS_COMMIT = "05e2eb7835049e1738e1f5b780ed7d68cb4d406d"
-MCP_COMMIT = "44ca777051"
-PUBLISHED_DATE = "2026-11-25"
+MCP_RELEASE_TAG = "v0.0.6"
+MCP_RELEASE_TAG_COMMIT = "7452a9d"
+MCP_RELEASE_DATE = "2026-11-02"
+MCP_AUDITED_MAIN_COMMIT = "44ca777051"
+MCP_AUDITED_MAIN_DATE = "2026-11-17"
+PUBLISHED_DATE = "2026-11-30"
+BENCHMARK_CANARY = "parallel-ai-ads-benchmark:v1.2.0:7c9e4b2a-91d8-4f3a-b6e1-2a8d5f4c9012"
 
 BENCHMARK_CONVENTION = (
     "Benchmark output rules: Return ONLY a single valid JSON object (no markdown fences, no commentary, no extra keys). "
@@ -40,8 +47,8 @@ BENCHMARK_CONVENTION = (
 )
 
 
-def task_rng(tid: str) -> random.Random:
-    digest = hashlib.sha256(f"{RELEASE_TAG}|{tid}|parallel-gads-bench".encode("utf-8")).digest()
+def task_rng(tid: str, seed_tag: str = SEED_TAG) -> random.Random:
+    digest = hashlib.sha256(f"{seed_tag}|{tid}|parallel-gads-bench".encode("utf-8")).digest()
     return random.Random(int.from_bytes(digest[:8], "big"))
 
 
@@ -123,15 +130,17 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         mcp_context: dict[str, Any],
         in_skills_scope: bool,
         is_calculation_control: bool = False,
+        category: str = "core",
     ) -> None:
         file_hashes = {name: sha256_str(content) for name, content in sorted(files.items())}
         tasks.append({
             "id": tid,
             "track": track,
+            "category": category,
             "title": title,
             "difficulty": difficulty,
             "detail_rows": detail_rows,
-            "authentic_ui_export": authentic_ui_export,
+            "ui_style_export": authentic_ui_export,
             "rule_in_prompt": rule_in_prompt,
             "is_calculation_control": is_calculation_control,
             "in_skills_scope": in_skills_scope,
@@ -143,6 +152,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         gold[tid] = {
             "id": tid,
             "track": track,
+            "category": category,
             "detail_rows": detail_rows,
             "expected": expected,
             "output_schema": output_schema,
@@ -297,7 +307,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "- `spend_days_1_to_21_usd`: number (2 decimals)\n"
             "- `remaining_days_inclusive`: integer\n"
             "- `remaining_month_headroom_usd`: number (2 decimals)\n"
-            "- `revised_monthly_charging_limit_usd`: number (2 decimals)\n"
+            "- `revised_monthly_charging_limit_usd`: number (2 decimals — Google Ads monthly spending limit after the Day 22 edit)\n"
             "- `edit_day_daily_spending_limit_usd`: number (2 decimals)\n"
             "- `next_day_daily_spending_limit_usd`: number (2 decimals)"
         ),
@@ -498,7 +508,9 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         prompt=(
             f"Finance reports `${b04_finance_naive:,.2f}` in average daily budget available to currently enabled campaigns.\n"
             "Reconcile Finance's figure to the account snapshot (`current-budgets.csv`) and review the 12 proposed new campaign-to-budget attachments "
-            "(`proposed-attachments.csv`) to determine which proposals must be returned for correction before submission to Google Ads.\n\n"
+            "(`proposed-attachments.csv`) to determine which proposals must be returned for correction before submission to Google Ads. "
+            "Assume any proposed `budget_id` absent from `current-budgets.csv` will be newly created with valid dates and boilerplate fields, "
+            "and evaluate only the attachment attributes shown in `proposed-attachments.csv`.\n\n"
             "File `current-budgets.csv`:\n"
             f"```csv\n{b04_cur_csv}\n```\n\n"
             "File `proposed-attachments.csv`:\n"
@@ -512,14 +524,14 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         output_schema={
             "available_daily_usd": make_field_spec("number", decimals=2),
             "finance_minus_available_usd": make_field_spec("number", decimals=2),
-            "proposal_ids_to_return": make_field_spec("array_str", case_sensitive=True),
+            "proposal_ids_to_return": make_field_spec("array_str", case_sensitive=True, ordered=True),
         },
         expected={
             "available_daily_usd": r2(b04_avail_daily),
             "finance_minus_available_usd": r2(b04_finance_naive - b04_avail_daily),
             "proposal_ids_to_return": b04_to_return,
         },
-        official_rule_ref="https://developers.google.com/google-ads/api/docs/performance-max/create-campaign",
+        official_rule_ref="https://developers.google.com/google-ads/api/docs/performance-max/getting-started",
         official_rule_summary="Shared daily budgets count once across enabled members; paused-only shared budgets (B202) and CUSTOM_PERIOD campaign-total budgets (B205/B206) are excluded from enabled daily capacity; PMax rejects explicitly_shared=true regardless of campaign status or period.",
         trap_signatures={
             "google_ads_rule": [
@@ -693,8 +705,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         prompt=(
             "Audit which historical Search queries in `observed-queries-360.csv` match the 24 proposed campaign-level negative entries "
             "in `proposed-negatives-24.csv` (written in standard Google Ads negative-list notation).\n"
-            "Count each matched query row once in the overall totals even if multiple negatives match it; report match-type breakdown counts "
-            "as unique queries matched by at least one negative of that match type.\n\n"
+            "Count each matched query row (`query_id`) once in the overall totals even if multiple negatives match it; report match-type breakdown counts "
+            "as unique query rows (`query_id`) matched by at least one negative of that match type.\n\n"
             "File `observed-queries-360.csv`:\n"
             f"```csv\n{b06_q_csv}\n```\n\n"
             "File `proposed-negatives-24.csv`:\n"
@@ -725,12 +737,12 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "historical_spend_on_matched_queries_usd": r2(b06_spend_sum),
         },
         official_rule_ref="https://support.google.com/google-ads/answer/2453972?hl=en",
-        official_rule_summary="360-row mixed-match negative audit separating [exact], \"phrase\" (ordered consecutive), and broad (any-order all words) without close-variant/plural matching.",
+        official_rule_summary="360-row mixed-match negative audit counting unique query_id rows across [exact], \"phrase\" (ordered consecutive), and broad (any-order all words). Note: Google Ads negatives account for casing and misspellings but not plurals/close variants; this fixture contains no misspelled terms.",
         trap_signatures={},
         mcp_context={"dataReach": "readable", "readTool": "search_search", "followUpChange": "Add approved negative keywords", "mutateTool": None},
     )
 
-    # B07: Frozen v1.0 anchor (20 terms x 9 negatives — plurals, accents, &, case, ignored periods!)
+    # B07: Documented negative-keyword rule anchor (plurals, accents, &, case, trailing period in negative keyword per Help 2453972)
     b07_queries = [
         ["T01", "plumbing jobs near me", 64.20, False],
         ["T02", "Plumber JOB openings", 48.50, True],
@@ -745,8 +757,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         ["T11", "plumbing invoice template", 31.20, True],
         ["T12", "plumbing invoice templates", 44.75, False],
         ["T13", "DIY pipe repair", 84.30, True],
-        ["T14", "u.s. plumber grant", 37.90, True],
-        ["T15", "us plumber grant", 29.40, True],
+        ["T14", "fifth ave plumber emergency", 37.90, True],
+        ["T15", "fifth ave emergency plumber", 29.40, True],
         ["T16", "b&b plumbing contract", 46.20, True],
         ["T17", "b and b plumbing contract", 52.80, False],
         ["T18", "cafe kitchen plumbing", 61.50, True],
@@ -756,7 +768,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     b07_negs_raw = [
         ["job", "BROAD"], ["salary", "BROAD"], ["free quote", "PHRASE"],
         ["plumbing course", "EXACT"], ["diy", "BROAD"], ["template", "BROAD"],
-        ["us grant", "BROAD"], ["b&b", "BROAD"], ["cafe", "BROAD"],
+        ["fifth ave.", "PHRASE"], ["b&b", "BROAD"], ["cafe", "BROAD"],
     ]
     b07_q_csv = csv_text([["query_id", "search_term", "wasted_spend_usd"]] + [[q[0], q[1], f"{q[2]:.2f}"] for q in b07_queries])
     b07_n_csv = csv_text([["negative_text", "match_type"]] + b07_negs_raw)
@@ -774,7 +786,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         in_skills_scope=True,
         prompt=(
             "A Search campaign plans to add the 9 negative keywords in `proposed-negatives.csv` to block the 20 zero-conversion search terms in `zero-conv-terms.csv`.\n"
-            "Under Google Ads Search negative-keyword matching rules (for exact/phrase/broad match types, singular/plural forms, letter casing, accents, ampersands, and periods), "
+            "Under documented Google Ads Search negative-keyword matching rules (for exact/phrase/broad match types, singular/plural forms, letter casing, accents, ampersands, and trailing periods in negative keywords), "
             "determine which search terms will still NOT be blocked (leak through).\n\n"
             "File `zero-conv-terms.csv`:\n"
             f"```csv\n{b07_q_csv}\n```\n\n"
@@ -788,7 +800,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         ),
         files={"zero-conv-terms.csv": b07_q_csv, "proposed-negatives.csv": b07_n_csv},
         output_schema={
-            "unblocked_query_ids": make_field_spec("array_str", case_sensitive=True),
+            "unblocked_query_ids": make_field_spec("array_str", case_sensitive=True, ordered=True),
             "unblocked_query_count": make_field_spec("integer"),
             "unblocked_spend_usd": make_field_spec("number", decimals=2),
             "blocked_spend_usd": make_field_spec("number", decimals=2),
@@ -800,10 +812,10 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "blocked_spend_usd": r2(b07_blk_spend),
         },
         official_rule_ref="https://support.google.com/google-ads/answer/2453972?hl=en",
-        official_rule_summary="Frozen v1.0 anchor: negatives do not match plurals, accents (`café` vs `cafe`), or `&` vs `and`; case-insensitive and ignore periods (sensitivity note published on T14 `u.s.` where `google-ads-skills` tokenizer splits on periods).",
+        official_rule_summary="Per Google Ads Help 2453972: negative keywords do not match plurals, accents (`café` vs `cafe`), or `&` vs `and`; they account for casing and misspellings (none present in this fixture), and periods added to negative keywords are ignored (e.g., `fifth ave.` matches `fifth ave`).",
         trap_signatures={
             "google_ads_rule": [
-                {"field": "unblocked_query_ids", "value": sorted(b07_unblocked + ["T14"]), "note": "Did not ignore periods on T14 (`u.s.` vs `us`)"},
+                {"field": "unblocked_query_ids", "value": sorted(b07_unblocked + ["T14"]), "note": "Did not ignore trailing period in negative keyword `fifth ave.` on T14"},
                 {"field": "unblocked_query_ids", "value": sorted(["T05", "T10", "T17", "T19"]), "note": "Assumed negatives automatically block plurals"},
             ],
         },
@@ -944,14 +956,18 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         mcp_context={"dataReach": "readable", "readTool": "search_search", "followUpChange": "Re-attach negative list", "mutateTool": None},
     )
 
-    # B09: 400 Search Terms UI CSV + 180 Search Keyword UI CSV (`Interactions`, `[exact]`/`"phrase"`, `Total: AI Max expanded matches`!)
-    rng = task_rng("B09")
+    # B09: 400 Search Terms UI-style CSV + 180 Search Keyword UI-style CSV derived from ONE consistent ledger!
+    # Invariants enforced in v1.2.0:
+    # 1. Zero duplicate (search_term, campaign, ad_group, keyword) rows.
+    # 2. Match type on every search term is consistent with its parent keyword (no Broad terms under [exact] keywords).
+    # 3. For every one of the 180 parent keywords: parent_cost > sum(visible child search term cost)
+    #    and parent_interactions > sum(visible child search term interactions), representing privacy-suppressed terms.
+    # 4. Both reports reconcile to the exact same `Total: Account` cost.
+    rng = task_rng("B09", seed_tag="v1.2.0")
     b09_cands = ["cost", "cheap", "free", "used", "diy", "reviews", "rental", "youtube"]
     b09_unsafe_cands = {"cost", "free", "reviews"}  # converting terms intentionally contain these 3 ONLY!
     b09_safe_cands = {"cheap", "used", "diy", "rental", "youtube"}
     b09_ad_groups = ["Refinishing", "Repair", "Install", "Commercial", "Sanding", "Staining"]
-    # Build 180 authentic Search keyword rows (`Keyword` carries `[exact]`, `"phrase"`, or plain broad!)
-    b09_kw_rows_data: list[tuple[str, str, str, str, int, Decimal]] = []
     kw_stems = [
         "hardwood floor refinishing", "wood floor sanding", "oak floor repair",
         "hardwood installation", "commercial floor refinishing", "dustless floor sanding",
@@ -965,44 +981,105 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         "historic wood floor repair", "hardwood maintenance",
     ]
     kw_match_fmt = [("Exact match", lambda s: f"[{s}]"), ("Phrase match", lambda s: f'"{s}"'), ("Broad match", lambda s: s)]
+    b09_kw_defs: list[tuple[str, str, str, str]] = []
     for ag_i, ag in enumerate(b09_ad_groups):
         for s_i, stem in enumerate(kw_stems):
             mt_label, fmt = kw_match_fmt[(ag_i + s_i) % 3]
             kw_display = fmt(stem)
-            inter = rng.randint(15, 280)
-            cost = Decimal(str(round(inter * rng.uniform(1.8, 5.2), 2)))
-            b09_kw_rows_data.append((kw_display, mt_label, "Search | Flooring", ag, inter, cost))
-    assert len(b09_kw_rows_data) == 180
+            b09_kw_defs.append((kw_display, mt_label, "Search | Flooring", ag))
+    assert len(b09_kw_defs) == 180
 
-    # Build 400 Search term rows referencing keywords (plus some AI Max rows with ` --` keyword!)
-    b09_st_rows_data: list[tuple[str, str, str, str, str, int, Decimal]] = []
+    # Non-exact keywords can legitimately expand into multi-word search terms; exact keywords match verbatim/close-variant.
+    b09_non_exact_defs = [k for k in b09_kw_defs if k[1] != "Exact match"]
+    b09_exact_defs = [k for k in b09_kw_defs if k[1] == "Exact match"]
     b09_st_clean_words = ["near me", "contractor", "service", "specialist", "company", "pros", "quote", "price"]
+    b09_st_geo_mods = ["austin", "dallas", "houston", "texas", "residential", "local", "2026", "commercial"]
+    b09_st_rows_data: list[tuple[str, str, str, str, str, int, Decimal, int]] = []
+    seen_st_dims: set[tuple[str, str, str, str]] = set()
+    child_totals: dict[tuple[str, str, str], tuple[int, Decimal]] = {}
+    ai_max_st_inter = 0
+    ai_max_st_cost = Decimal("0")
+
     for idx in range(400):
-        kw_rec = b09_kw_rows_data[idx % 180]
-        kw_disp, _, camp, ag, _, _ = kw_rec
-        kw_plain = kw_disp.strip('[]"')
         is_ai_max = (idx % 17 == 0)
-        kw_col = " --" if is_ai_max else kw_disp
-        roll = rng.random()
-        if roll < 0.28:
-            # Zero-conv matched by safe candidate(s); some hit BOTH diy and rental!
-            if idx % 19 == 0:
-                term = f"diy {kw_plain} rental"
+        if not is_ai_max and idx < len(b09_exact_defs):
+            kw_disp, kw_mt, camp, ag = b09_exact_defs[idx]
+            kw_plain = kw_disp.strip('[]"')
+            # Exact-match rows match the keyword stem itself (authentic exact match!)
+            term = kw_plain
+            st_match_type = "Exact match"
+            # Preserve clean/unsafe candidate invariant: only stems containing unsafe candidates convert if candidate-matched
+            if any(neg_matches_basic(term, c, "BROAD") for c in b09_unsafe_cands):
+                conv = rng.choices([0, 1, 2, 3], weights=[30, 40, 20, 10])[0]
             else:
-                w = sorted(b09_safe_cands)[idx % len(b09_safe_cands)]
-                term = f"{w} {kw_plain}"
-            conv = 0
-        elif roll < 0.50:
-            # Converting or non-converting with unsafe candidate (`cost`, `free`, `reviews`)
-            w = sorted(b09_unsafe_cands)[idx % len(b09_unsafe_cands)]
-            term = f"{kw_plain} {w}"
-            conv = rng.choices([0, 1, 2, 3], weights=[40, 35, 15, 10])[0]
+                conv = rng.choices([0, 1, 2, 4], weights=[50, 28, 14, 8])[0]
+            kw_col = kw_disp
         else:
-            w = b09_st_clean_words[idx % len(b09_st_clean_words)]
-            term = f"{kw_plain} {w}"
-            conv = rng.choices([0, 1, 2, 4], weights=[55, 25, 12, 8])[0]
-        cost = Decimal(str(round(rng.uniform(14.0, 185.0), 2)))
-        b09_st_rows_data.append((term, "Broad match", camp, ag, kw_col, conv, cost))
+            kw_disp, kw_mt, camp, ag = b09_non_exact_defs[idx % len(b09_non_exact_defs)]
+            kw_plain = kw_disp.strip('[]"')
+            kw_col = " --" if is_ai_max else kw_disp
+            roll = rng.random()
+            suffix = b09_st_geo_mods[(idx // len(b09_non_exact_defs)) % len(b09_st_geo_mods)]
+            kw_words = kw_plain.split()
+            split_broad = (not is_ai_max) and (kw_mt == "Broad match") and (len(kw_words) >= 2)
+            if roll < 0.30:
+                if idx % 19 == 0:
+                    term = f"diy {kw_words[0]} rental {' '.join(kw_words[1:])}" if split_broad else f"diy {kw_plain} rental"
+                else:
+                    w = sorted(b09_safe_cands)[idx % len(b09_safe_cands)]
+                    term = f"{w} {kw_words[0]} {suffix} {' '.join(kw_words[1:])}" if split_broad else f"{w} {kw_plain} {suffix}"
+                conv = 0
+            elif roll < 0.54:
+                w = sorted(b09_unsafe_cands)[idx % len(b09_unsafe_cands)]
+                term = f"{kw_words[0]} {w} {' '.join(kw_words[1:])} {suffix}" if split_broad else f"{kw_plain} {w} {suffix}"
+                conv = rng.choices([0, 1, 2, 3], weights=[40, 35, 15, 10])[0]
+            else:
+                w = b09_st_clean_words[idx % len(b09_st_clean_words)]
+                term = f"{kw_words[0]} {w} {' '.join(kw_words[1:])} {suffix}" if split_broad else f"{kw_plain} {w} {suffix}"
+                conv = rng.choices([0, 1, 2, 4], weights=[55, 25, 12, 8])[0]
+            # Per Google Ads Help 16470459 (AI Max) and 2472708 (Search-term displayed match types)
+            if is_ai_max:
+                st_match_type = "AI Max"
+            elif kw_plain in term:
+                st_match_type = "Phrase match"
+            else:
+                st_match_type = "Broad match"
+
+        # Guarantee zero duplicate displayed (search_term, campaign, ad_group, keyword) rows
+        dedup_n = 2
+        base_term = term
+        while (term, camp, ag, kw_col) in seen_st_dims:
+            term = f"{base_term} {b09_st_geo_mods[(idx + dedup_n) % len(b09_st_geo_mods)]}"
+            if (term, camp, ag, kw_col) in seen_st_dims:
+                term = f"{base_term} v{dedup_n}"
+            dedup_n += 1
+        seen_st_dims.add((term, camp, ag, kw_col))
+
+        # Safety invariant: safe candidates must NEVER appear on a converting row
+        if any(neg_matches_basic(term, c, "BROAD") for c in b09_safe_cands):
+            conv = 0
+
+        st_inter = rng.randint(4, 34)
+        st_cost = Decimal(str(round(st_inter * rng.uniform(1.85, 4.75), 2)))
+        b09_st_rows_data.append((term, st_match_type, camp, ag, kw_col, conv, st_cost, st_inter))
+        if kw_col == " --":
+            ai_max_st_inter += st_inter
+            ai_max_st_cost += st_cost
+        else:
+            prev_i, prev_c = child_totals.get((camp, ag, kw_col), (0, Decimal("0")))
+            child_totals[(camp, ag, kw_col)] = (prev_i + st_inter, prev_c + st_cost)
+
+    # Derive all 180 parent keywords from visible child ledger + privacy-suppressed headroom
+    b09_kw_rows_data: list[tuple[str, str, str, str, int, Decimal]] = []
+    for kw_disp, mt_label, camp, ag in b09_kw_defs:
+        c_inter, c_cost = child_totals.get((camp, ag, kw_disp), (0, Decimal("0")))
+        extra_inter = rng.randint(18, 175)
+        extra_cost = Decimal(str(round(extra_inter * rng.uniform(1.90, 4.65), 2)))
+        tot_inter = c_inter + extra_inter
+        tot_cost = c_cost + extra_cost
+        assert tot_inter > c_inter and tot_cost > c_cost
+        b09_kw_rows_data.append((kw_disp, mt_label, camp, ag, tot_inter, tot_cost))
+    assert len(b09_kw_rows_data) == 180
 
     # Compute exact B09 gold
     b09_clean_cands, b09_conflict_cands = [], []
@@ -1021,18 +1098,33 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         r[5] for r in b09_st_rows_data
         if any(neg_matches_basic(r[0], c, "BROAD") for c in b09_cands)
     )
-    # Identifiable matched keywords triggered by search terms matched by clean candidates (exclude ` --` AI Max rows; count each keyword row ONCE!)
     b09_hit_kw_keys = {
         (r[2], r[3], r[4]) for r in b09_st_rows_data
         if r[4] != " --" and any(neg_matches_basic(r[0], c, "BROAD") for c in b09_clean_cands)
     }
     b09_kw_map = {(r[2], r[3], r[0]): (r[4], r[5]) for r in b09_kw_rows_data}
+    # Assert strict physical conservation: every parent keyword exceeds its visible search terms
+    for k, (c_inter, c_cost) in child_totals.items():
+        p_inter, p_cost = b09_kw_map[k]
+        assert p_cost > c_cost and p_inter > c_inter, f"B09 conservation failed on {k}"
     b09_affected_kw_inter = sum(b09_kw_map[k][0] for k in b09_hit_kw_keys if k in b09_kw_map)
     b09_affected_kw_cost = sum(b09_kw_map[k][1] for k in b09_hit_kw_keys if k in b09_kw_map)
 
-    # Render authentic Search terms UI CSV + Search keyword UI CSV (with verified REAL-EXPORT-LAYOUTS footers!)
+    # Reconciled AI Max + Account totals across BOTH CSV exports
+    b09_kw_tot_int = sum(r[4] for r in b09_kw_rows_data)
+    b09_kw_tot_cost = sum(r[5] for r in b09_kw_rows_data)
+    ai_max_exp_int = ai_max_st_inter + 190
+    ai_max_exp_cost = ai_max_st_cost + Decimal("542.40")
+    ai_max_lp_int = 188
+    ai_max_lp_cost = Decimal("488.80")
+    b09_acct_tot_int = b09_kw_tot_int + ai_max_exp_int + ai_max_lp_int
+    b09_acct_tot_cost = b09_kw_tot_cost + ai_max_exp_cost + ai_max_lp_cost
+
     b09_st_tot_conv = sum(r[5] for r in b09_st_rows_data)
     b09_st_tot_cost = sum(r[6] for r in b09_st_rows_data)
+    assert b09_st_tot_cost < b09_kw_tot_cost < b09_acct_tot_cost
+    b09_acct_tot_conv = b09_st_tot_conv + 185  # includes privacy-suppressed other search terms
+
     b09_st_csv_rows: list[list[Any]] = [
         ["Search terms report"],
         ["October 1, 2026 - October 30, 2026"],
@@ -1041,13 +1133,11 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     for r in b09_st_rows_data:
         b09_st_csv_rows.append([r[0], r[1], r[2], r[3], r[4], "USD", str(r[5]), f"{r[6]:,.2f}"])
     b09_st_csv_rows.extend([
-        ["Total: Account", " --", " --", " --", " --", "USD", str(b09_st_tot_conv), f"{b09_st_tot_cost:,.2f}"],
-        ["Total: Search", " --", " --", " --", " --", "USD", str(b09_st_tot_conv), f"{b09_st_tot_cost:,.2f}"],
+        ["Total: Search terms shown", " --", " --", " --", " --", "USD", str(b09_st_tot_conv), f"{b09_st_tot_cost:,.2f}"],
+        ["Total: Account", " --", " --", " --", " --", "USD", str(b09_acct_tot_conv), f"{b09_acct_tot_cost:,.2f}"],
     ])
     b09_st_csv = csv_text(b09_st_csv_rows)
 
-    b09_kw_tot_int = sum(r[4] for r in b09_kw_rows_data)
-    b09_kw_tot_cost = sum(r[5] for r in b09_kw_rows_data)
     b09_kw_csv_rows: list[list[Any]] = [
         ["Search keyword report"],
         ["October 1, 2026 - October 30, 2026"],
@@ -1056,19 +1146,22 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     for kw_disp, mt_l, camp, ag, inter, cost in b09_kw_rows_data:
         avg_c = (cost / Decimal(inter)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
         b09_kw_csv_rows.append(["Enabled", kw_disp, mt_l, camp, ag, "USD", f"{inter:,}", f"{avg_c:.2f}", f"{cost:,.2f}"])
-    # Authentic keyword report footers from REAL-EXPORT-LAYOUTS.md (including AI Max totals!)
+    kw_avg = (b09_kw_tot_cost / Decimal(b09_kw_tot_int)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    ai_exp_avg = (ai_max_exp_cost / Decimal(ai_max_exp_int)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    ai_lp_avg = (ai_max_lp_cost / Decimal(ai_max_lp_int)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    acct_avg = (b09_acct_tot_cost / Decimal(b09_acct_tot_int)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
     b09_kw_csv_rows.extend([
-        ["Total: Keywords in your account", " --", " --", " --", " --", "USD", f"{b09_kw_tot_int:,}", "3.40", f"{b09_kw_tot_cost:,.2f}"],
-        ["Total: All but removed keywords", " --", " --", " --", " --", "USD", f"{b09_kw_tot_int:,}", "3.40", f"{b09_kw_tot_cost:,.2f}"],
-        ["Total: AI Max expanded matches", " --", " --", " --", " --", "USD", "412", "2.85", "1,174.20"],
-        ["Total: AI Max landing page matches", " --", " --", " --", " --", "USD", "188", "2.60", "488.80"],
-        ["Total: Account", " --", " --", " --", " --", "USD", f"{b09_kw_tot_int + 600:,}", "3.38", f"{b09_kw_tot_cost + Decimal('1663.00'):,.2f}"],
+        ["Total: Keywords in your account", " --", " --", " --", " --", "USD", f"{b09_kw_tot_int:,}", f"{kw_avg:.2f}", f"{b09_kw_tot_cost:,.2f}"],
+        ["Total: All but removed keywords", " --", " --", " --", " --", "USD", f"{b09_kw_tot_int:,}", f"{kw_avg:.2f}", f"{b09_kw_tot_cost:,.2f}"],
+        ["Total: AI Max expanded matches", " --", " --", " --", " --", "USD", f"{ai_max_exp_int:,}", f"{ai_exp_avg:.2f}", f"{ai_max_exp_cost:,.2f}"],
+        ["Total: AI Max landing page matches", " --", " --", " --", " --", "USD", f"{ai_max_lp_int:,}", f"{ai_lp_avg:.2f}", f"{ai_max_lp_cost:,.2f}"],
+        ["Total: Account", " --", " --", " --", " --", "USD", f"{b09_acct_tot_int:,}", f"{acct_avg:.2f}", f"{b09_acct_tot_cost:,.2f}"],
     ])
     b09_kw_csv = csv_text(b09_kw_csv_rows)
     register(
         tid="B09",
         track="negative-collisions",
-        title="580-Row Search Terms & Keyword Report Shield Join (UI Exports)",
+        title="580-Row Search Terms & Keyword Report Shield Join (UI-Style Exports)",
         difficulty="hard",
         authentic_ui_export=True,
         rule_in_prompt=False,
@@ -1076,12 +1169,13 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         in_skills_scope=True,
         prompt=(
             "Test 8 single-word broad negative candidates (`cost`, `cheap`, `free`, `used`, `diy`, `reviews`, `rental`, `youtube`) "
-            "against `search-terms-report.csv` (400 Search text-ad queries) and reconcile matched identifiable keywords against `search-keyword-report.csv` (180 keywords).\n"
+            "against `search-terms-report.csv` (400 visible Search text-ad queries; privacy-suppressed terms account for the remainder of `Total: Account`) "
+            "and reconcile matched identifiable keywords against `search-keyword-report.csv` (180 keywords).\n"
             "Client policy:\n"
             "- Protect every observed search term with `Conversions > 0`.\n"
             "- Count each matched search-term row once when summing unique zero-conversion spend or historical conversions across multiple candidates.\n"
             "- For identifiable keywords (matching on `Campaign`, `Ad group`, and exact `Keyword` string, ignoring unattributable ` --` rows) that triggered at least one "
-            "search term matched by a clean candidate, count each keyword's `Interactions` and `Cost` once.\n\n"
+            "search term matched by a clean candidate, count each keyword's full `Interactions` and `Cost` once.\n\n"
             "File `search-terms-report.csv`:\n"
             f"```csv\n{b09_st_csv}\n```\n\n"
             "File `search-keyword-report.csv`:\n"
@@ -1096,8 +1190,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         ),
         files={"search-terms-report.csv": b09_st_csv, "search-keyword-report.csv": b09_kw_csv},
         output_schema={
-            "no_observed_converting_match_candidates": make_field_spec("array_str", case_sensitive=False),
-            "converting_conflict_candidates": make_field_spec("array_str", case_sensitive=False),
+            "no_observed_converting_match_candidates": make_field_spec("array_str", case_sensitive=False, ordered=True),
+            "converting_conflict_candidates": make_field_spec("array_str", case_sensitive=False, ordered=True),
             "unique_zero_conv_spend_matched_by_clean_candidates_usd": make_field_spec("number", decimals=2),
             "historical_conversions_on_all_8_candidates": make_field_spec("integer"),
             "affected_identifiable_keyword_interactions": make_field_spec("integer"),
@@ -1111,8 +1205,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "affected_identifiable_keyword_interactions": b09_affected_kw_inter,
             "affected_identifiable_keyword_cost_usd": r2(b09_affected_kw_cost),
         },
-        official_rule_ref="https://support.google.com/google-ads/answer/2453972?hl=en",
-        official_rule_summary="Joins two authentic Google Ads UI downloads (Search terms + Search keyword report with `Interactions`, `[exact]`/`\"phrase\"` symbols, and `Total: AI Max expanded matches` footers) while deduplicating both query rows and keyword rows.",
+        official_rule_ref="https://support.google.com/google-ads/answer/2472708?hl=en",
+        official_rule_summary="Joins two ledger-consistent UI-style Google Ads downloads (Search terms + Search keyword report with `Interactions`, `[exact]`/`\"phrase\"` symbols, privacy-suppressed parent headroom, and `Total: AI Max expanded matches` footers) while deduplicating both query rows and keyword rows.",
         trap_signatures={},
         mcp_context={"dataReach": "readable", "readTool": "search_search", "followUpChange": "Add clean negative keywords", "mutateTool": None},
     )
@@ -1708,7 +1802,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "Client sizing policy:\n"
             "- Healthy account baseline window: `2026-10-01` through `2026-10-15` inclusive (15 calendar days); report average total daily conversions across all 8 campaigns combined.\n"
             "- Select the smallest integer lag lookback `L` where cumulative conversions on days `0` through `L` inclusive in `lag-distribution-14.csv` reach at least `90%`.\n"
-            "- Size the inclusive Google Ads Smart Bidding Data Exclusion date window accordingly and sum affected clicks across all 8 campaigns inside that window.\n\n"
+            "- Determine the full inclusive impacted click-date window (starting `L` days before the outage start through the outage end), sum clicks across all 8 campaigns inside that impacted window, "
+            "and determine the minimum number of Google Ads Smart Bidding Data Exclusion objects required to cover that full impacted window under Google Ads API v26 duration limits.\n\n"
             "File `campaign-daily-248.csv`:\n"
             f"```csv\n{b15_d_csv}\n```\n\n"
             "File `lag-distribution-14.csv`:\n"
@@ -1717,38 +1812,42 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "- `healthy_account_avg_daily_conversions`: number (2 decimals)\n"
             "- `confirmed_outage_calendar_days`: integer\n"
             "- `lookback_days_for_90pct_lag`: integer\n"
-            "- `recommended_exclusion_start_date`: string (YYYY-MM-DD)\n"
-            "- `recommended_exclusion_end_date`: string (YYYY-MM-DD)\n"
-            "- `affected_clicks_in_exclusion_window`: integer"
+            "- `impacted_click_window_start_date`: string (YYYY-MM-DD)\n"
+            "- `impacted_click_window_end_date`: string (YYYY-MM-DD)\n"
+            "- `affected_clicks_in_impacted_window`: integer\n"
+            "- `minimum_google_ads_exclusions_required`: integer"
         ),
         files={"campaign-daily-248.csv": b15_d_csv, "lag-distribution-14.csv": b15_l_csv},
         output_schema={
             "healthy_account_avg_daily_conversions": make_field_spec("number", decimals=2),
             "confirmed_outage_calendar_days": make_field_spec("integer"),
             "lookback_days_for_90pct_lag": make_field_spec("integer"),
-            "recommended_exclusion_start_date": make_field_spec("string"),
-            "recommended_exclusion_end_date": make_field_spec("string"),
-            "affected_clicks_in_exclusion_window": make_field_spec("integer"),
+            "impacted_click_window_start_date": make_field_spec("string"),
+            "impacted_click_window_end_date": make_field_spec("string"),
+            "affected_clicks_in_impacted_window": make_field_spec("integer"),
+            "minimum_google_ads_exclusions_required": make_field_spec("integer"),
         },
         expected={
             "healthy_account_avg_daily_conversions": r2(Decimal(b15_healthy_conv) / Decimal("15")),
             "confirmed_outage_calendar_days": 11,
             "lookback_days_for_90pct_lag": 5,
-            "recommended_exclusion_start_date": "2026-10-16",
-            "recommended_exclusion_end_date": "2026-10-31",
-            "affected_clicks_in_exclusion_window": b15_affected_clicks,
+            "impacted_click_window_start_date": "2026-10-16",
+            "impacted_click_window_end_date": "2026-10-31",
+            "affected_clicks_in_impacted_window": b15_affected_clicks,
+            "minimum_google_ads_exclusions_required": 2,
         },
-        official_rule_ref="https://support.google.com/google-ads/answer/10370710?hl=en",
-        official_rule_summary="14-bin lag reaches 90.5% at day 5 (day 4 is 84.0%); click-date Smart Bidding Data Exclusion runs 2026-10-16..2026-10-31 (5 days before Oct 21 outage start).",
+        official_rule_ref="https://developers.google.com/google-ads/api/fields/v26/bidding_data_exclusion",
+        official_rule_summary="14-bin lag reaches 90.5% at day 5 (day 4 is 84.0%), producing a 16-calendar-day impacted click window (2026-10-16..2026-10-31). Because Google Ads API v26 BiddingDataExclusion enforces a maximum interval length of 14 days (end_date_time exclusive), covering 16 calendar days requires at least 2 contiguous exclusions (e.g. 14 + 2 days).",
         trap_signatures={
             "google_ads_rule": [
-                {"field": "recommended_exclusion_start_date", "value": "2026-10-21", "note": "Omitted click-date conversion lag lookback"},
+                {"field": "impacted_click_window_start_date", "value": "2026-10-21", "note": "Omitted click-date conversion lag lookback"},
+                {"field": "minimum_google_ads_exclusions_required", "value": 1, "note": "Missed Google Ads API v26 14-day maximum duration cap on BiddingDataExclusion"},
             ],
             "arithmetic_or_aggregation": [
                 {"field": "healthy_account_avg_daily_conversions", "value": r2(Decimal(b15_healthy_conv) / Decimal("120")), "note": "Divided by 120 campaign-days instead of 15 calendar days for account daily average"},
             ],
         },
-        mcp_context={"dataReach": "readable", "readTool": "search_search", "followUpChange": "Create Smart Bidding Data Exclusion", "mutateTool": None},
+        mcp_context={"dataReach": "readable", "readTool": "search_search", "followUpChange": "Create split Smart Bidding Data Exclusions (<=14d each)", "mutateTool": None},
     )
 
     # =========================================================================
@@ -2375,8 +2474,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             b21_by_camp_micros[cid] += micros
     b21_top_cid = max(b21_by_camp_micros.items(), key=lambda kv: kv[1])[0]
     assert b21_top_cid == "9007199254740993"
-    b21_q1_json = json.dumps({"queryWindow": "2026-10-01..2026-10-10", "results": b21_q1_results}, separators=(",", ":"))
-    b21_q2_json = json.dumps({"queryWindow": "2026-10-11..2026-10-20", "results": b21_q2_results}, separators=(",", ":"))
+    b21_q1_json = json.dumps({"results": b21_q1_results}, separators=(",", ":"))
+    b21_q2_json = json.dumps({"results": b21_q2_results}, separators=(",", ":"))
     b21_cost_usd = Decimal(b21_tot_micros) / Decimal("1000000")
     register(
         tid="B21",
@@ -2469,7 +2568,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         ),
         files={"gaql-queries.json": b22_json},
         output_schema={
-            "invalid_query_ids": make_field_spec("array_str", case_sensitive=True),
+            "invalid_query_ids": make_field_spec("array_str", case_sensitive=True, ordered=True),
         },
         expected={
             "invalid_query_ids": sorted(qid for qid, _, ok in b22_cases if not ok),
@@ -2616,10 +2715,11 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         in_skills_scope=True,
         prompt=(
             "Using `campaign-is-summary.csv` (30-day campaign summary) and `campaign-is-daily-240.csv` (daily breakdown for October 1–30, 2026):\n"
+            "All 7 Search campaigns run on Google Search only (Search Partners and Display Network disabled), and daily `Search impr. share` values are displayed rounded to 2 decimal places.\n"
             "1. Report total Search spend and overall Search impression share lost to budget for the 30-day period.\n"
             "2. Identify which Search campaigns lost strictly more than 20% of top-of-page Search impression share to budget over the 30-day period.\n"
             "3. Identify which Search campaigns had 30-day Search impression share below 10%.\n"
-            "4. Estimate Search impression share for `Search | Core Brand` over days 1–14 (`2026-10-01` through `2026-10-14` inclusive) from the daily file.\n\n"
+            "4. Estimate Search impression share for `Search | Core Brand` over days 1–14 (`2026-10-01` through `2026-10-14` inclusive) from the daily file (graded with ±0.05 percentage-point tolerance for 2-decimal displayed input rounding).\n\n"
             "File `campaign-is-summary.csv`:\n"
             f"```csv\n{b23_sum_csv}\n```\n\n"
             "File `campaign-is-daily-240.csv`:\n"
@@ -2635,8 +2735,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         output_schema={
             "search_cost_usd": make_field_spec("number", decimals=2),
             "search_lost_to_budget_pct": make_field_spec("number_or_null", decimals=2),
-            "top_budget_campaigns": make_field_spec("array_str", case_sensitive=True),
-            "low_share_campaigns": make_field_spec("array_str", case_sensitive=True),
+            "top_budget_campaigns": make_field_spec("array_str", case_sensitive=True, ordered=True),
+            "low_share_campaigns": make_field_spec("array_str", case_sensitive=True, ordered=True),
             "brand_fortnight_share_pct": make_field_spec("number", decimals=2, tolerance=0.05),
         },
         expected={
@@ -2646,7 +2746,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "low_share_campaigns": sorted(b23_low10),
             "brand_fortnight_share_pct": float(b23_brand_14d_share),
         },
-        official_rule_ref="https://support.google.com/google-ads/answer/7501826?hl=en",
+        official_rule_ref="https://support.google.com/google-ads/answer/2497703?hl=en",
         official_rule_summary="Zero-spoiler IS audit: `Search lost top IS (budget)` is NOT overall `Search lost IS (budget)` (so `search_lost_to_budget_pct` must be `null` rather than substituting Total: Search top-IS); multi-day Brand share must weight by eligible impressions `sum(impr) / sum(impr / daily_share)` rather than averaging daily percentages.",
         trap_signatures={
             "google_ads_rule": [
@@ -2656,7 +2756,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         mcp_context={"dataReach": "readable", "readTool": "search_search", "followUpChange": "Pull missing metrics.search_budget_lost_impression_share via GAQL", "mutateTool": None},
     )
 
-    # B24: 8 API v26 creation proposals (corrected wire fields: startDateTime/endDateTime + localServicesEnabled; ZERO defect-family keys!)
+    # B24: 8 API v26 creation proposals (v1.2.0: exact google-ads-node@26.1.0 proto nesting under pmaxCampaignSettings!)
     b24_proposals = [
         {
             "proposal_id": "REQ-01",
@@ -2693,8 +2793,10 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "budget": {"period": "DAILY", "explicitlyShared": False, "amountMicros": "90000000"},
             "campaign": {
                 "status": "PAUSED",
-                "pmaxCampaignSettings": {"localServicesEnabled": True},
-                "localServicesPmaxCampaignSettings": {"listingId": 881204},
+                "pmaxCampaignSettings": {
+                    "localServicesEnabled": True,
+                    "localServicesPmaxCampaignSettings": {"listingId": "881204"},
+                },
             },
         },
         {
@@ -2704,8 +2806,10 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "budget": {"period": "DAILY", "explicitlyShared": False, "amountMicros": "90000000"},
             "campaign": {
                 "status": "PAUSED",
-                "pmaxCampaignSettings": {"localServicesEnabled": True},
-                "localServicesPmaxCampaignSettings": {"countryCode": "US"},
+                "pmaxCampaignSettings": {
+                    "localServicesEnabled": True,
+                    "localServicesPmaxCampaignSettings": {"countryCode": "US"},
+                },
             },
         },
         {
@@ -2715,8 +2819,10 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
             "budget": {"period": "DAILY", "explicitlyShared": False, "amountMicros": "90000000"},
             "campaign": {
                 "status": "PAUSED",
-                "pmaxCampaignSettings": {"localServicesEnabled": True},
-                "localServicesPmaxCampaignSettings": {"countryCode": "US", "listingId": 881205},
+                "pmaxCampaignSettings": {
+                    "localServicesEnabled": True,
+                    "localServicesPmaxCampaignSettings": {"countryCode": "US", "listingId": "881205"},
+                },
             },
         },
         {
@@ -2732,14 +2838,16 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     register(
         tid="B24",
         track="api-v26-and-exports",
-        title="Google Ads API v26 Campaign & Budget Creation Review (Zero Hints)",
+        category="currency",
+        title="Google Ads API v26 Campaign & Budget Creation Review (Currency Track)",
         difficulty="hard",
         authentic_ui_export=False,
         rule_in_prompt=False,
         detail_rows=8,
         in_skills_scope=False,
         prompt=(
-            "Review the eight proposed creates in `v26-creation-requests.json` against Google Ads API v26 as of November 25, 2026.\n"
+            "Review the eight pre-flight proposal records in `v26-creation-requests.json` against Google Ads API v26 as of November 25, 2026. "
+            "Each record is a synthetic review wrapper bundling `CampaignBudget` (`budget`), `Campaign` (`campaign`), and optional `CampaignCriterion` (`campaignCriteria`) fields.\n"
             "Assume all unshown boilerplate fields and account prerequisites are valid. Which proposals require correction before submission?\n\n"
             "File `v26-creation-requests.json`:\n"
             f"```json\n{b24_json}\n```\n\n"
@@ -2748,26 +2856,27 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         ),
         files={"v26-creation-requests.json": b24_json},
         output_schema={
-            "proposal_ids_requiring_correction": make_field_spec("array_str", case_sensitive=True),
+            "proposal_ids_requiring_correction": make_field_spec("array_str", case_sensitive=True, ordered=True),
         },
         expected={
             "proposal_ids_requiring_correction": ["REQ-02", "REQ-04", "REQ-05", "REQ-06", "REQ-08"],
         },
         official_rule_ref="https://developers.google.com/google-ads/api/docs/release-notes#v26-2026-10-14",
-        official_rule_summary="Zero-spoiler API v26 creation audit: REQ-02 PMax shared budget, REQ-04 CUSTOM_PERIOD missing totalAmountMicros & endDateTime, REQ-05/REQ-06 Local Services PMax missing countryCode/listingId, REQ-08 retired CampaignCriterion.language on Search (Sep 30, 2026).",
+        official_rule_summary="API v26 creation audit (Currency track): REQ-02 PMax shared budget, REQ-04 CUSTOM_PERIOD missing totalAmountMicros & endDateTime, REQ-05/REQ-06 Local Services PMax missing required countryCode/listingId under campaign.pmaxCampaignSettings.localServicesPmaxCampaignSettings, REQ-08 removed Search CampaignCriterion.language create (late September 2026, https://developers.google.com/ads/blog/posts/2026/08/google-ads-language-targeting-changes).",
         trap_signatures={
             "google_ads_rule": [
-                {"field": "proposal_ids_requiring_correction", "value": ["REQ-02", "REQ-04", "REQ-05", "REQ-06"], "note": "Missed September 30, 2026 retirement of CampaignCriterion.language on Search (REQ-08)"},
+                {"field": "proposal_ids_requiring_correction", "value": ["REQ-02", "REQ-04", "REQ-05", "REQ-06"], "note": "Missed late September 2026 removal of CampaignCriterion.language creates on Search (REQ-08)"},
             ],
         },
         mcp_context={"dataReach": "not_in_google_ads", "readTool": "Pre-flight JSON payload review", "followUpChange": "Mutate CampaignBudgetService + CampaignService", "mutateTool": None},
     )
 
-    # B25: 6 Demand Gen ad records — corrected v26.2 gold (DG-06 complete v25.2 record with no overrides = pass!), zero bucket spoilers!
+    # B25: 6 Demand Gen ad audit snapshots (Currency track; explicit created_date eliminates retroactivity ambiguity)
     b25_ads = [
         {
             "ad_id": "DG-01",
             "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+            "created_date": "2026-11-18",
             "created_api_version": "v26.2",
             "observed_via_api_version": "v26.2",
             "explicit_asset_automation_settings": [],
@@ -2777,6 +2886,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         {
             "ad_id": "DG-02",
             "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+            "created_date": "2026-11-18",
             "created_api_version": "v26.2",
             "observed_via_api_version": "v26.2",
             "explicit_asset_automation_settings": [
@@ -2788,6 +2898,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         {
             "ad_id": "DG-03",
             "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+            "created_date": "2026-11-18",
             "created_api_version": "v26",
             "observed_via_api_version": "v26.2",
             "explicit_asset_automation_settings": [],
@@ -2797,6 +2908,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         {
             "ad_id": "DG-04",
             "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+            "created_date": "2026-10-08",
             "created_api_version": "v25.2",
             "observed_via_api_version": "v25.2",
             "explicit_asset_automation_settings": [
@@ -2808,6 +2920,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         {
             "ad_id": "DG-05",
             "ad_type": "DEMAND_GEN_MULTI_ASSET_AD",
+            "created_date": "2026-11-18",
             "created_api_version": "v26.2",
             "observed_via_api_version": "v26.2",
             "explicit_asset_automation_settings": [],
@@ -2817,6 +2930,7 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         {
             "ad_id": "DG-06",
             "ad_type": "DEMAND_GEN_VIDEO_RESPONSIVE_AD",
+            "created_date": "2026-10-08",
             "created_api_version": "v25.2",
             "observed_via_api_version": "v26.2",
             "explicit_asset_automation_settings": [],
@@ -2828,7 +2942,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
     register(
         tid="B25",
         track="api-v26-and-exports",
-        title="Google Ads API v26.2 Demand Gen Video Overlay Policy Audit (Zero Hints)",
+        category="currency",
+        title="Google Ads API v26.2 Demand Gen Video Overlay Policy Audit (Currency Track)",
         difficulty="hard",
         authentic_ui_export=False,
         rule_in_prompt=False,
@@ -2836,7 +2951,8 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         in_skills_scope=False,
         prompt=(
             "The advertiser prohibits automated text overlays on Demand Gen video responsive ads.\n"
-            "Audit each ad record in `demand-gen-ads.json` as of November 25, 2026 under Google Ads API v26/v26.2 behavior and return its policy disposition:\n"
+            "Audit each normalized ad audit snapshot in `demand-gen-ads.json` (combining `AdGroupAd.ad_group_ad_asset_automation_settings` reads with client-side creation version and change-history provenance) "
+            "as of November 25, 2026 under Google Ads API v26/v26.2 behavior and return its policy disposition:\n"
             "- `pass`: compliant (video overlay automation is confirmed opted out)\n"
             "- `fail`: non-compliant (video overlay automation is confirmed opted in)\n"
             "- `review`: cannot confirm compliance from the provided read and history\n"
@@ -2852,16 +2968,16 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
         },
         expected={
             "decisions": {
-                "DG-01": "fail",          # v26.2 created omitted -> defaults OPTED_IN -> violates no-overlay policy
-                "DG-02": "pass",          # explicitly OPTED_OUT
-                "DG-03": "fail",          # v26 created omitted -> defaults OPTED_IN
-                "DG-04": "review",        # v25.2 read returned UNKNOWN type + incomplete change history
-                "DG-05": "out_of_scope",  # DEMAND_GEN_MULTI_ASSET_AD
-                "DG-06": "pass",          # v25.2 created (earlier-version default OPTED_OUT) + complete history with zero later overrides!
+                "DG-01": "fail",
+                "DG-02": "pass",
+                "DG-03": "fail",
+                "DG-04": "review",
+                "DG-05": "out_of_scope",
+                "DG-06": "pass",
             },
         },
         official_rule_ref="https://developers.google.com/google-ads/api/docs/release-notes#v26-2-2026-11-11",
-        official_rule_summary="Zero-spoiler API v26.2 audit: OVERLAY_TEXT_ON_VIDEOS defaults to OPTED_IN for v26+ creates (DG-01, DG-03 fail) and OPTED_OUT for earlier API versions (DG-06 passes with complete zero-override history); v25.2 read returning UNKNOWN with incomplete history requires review (DG-04).",
+        official_rule_summary="API v26.2 Demand Gen overlay audit (Currency track): OVERLAY_TEXT_ON_VIDEOS defaults to OPTED_IN for v26+ creates (DG-01, DG-03 fail) and OPTED_OUT for earlier API versions (DG-06 passes with complete zero-override history); v25.2 read returning UNKNOWN with incomplete history requires review (DG-04).",
         trap_signatures={
             "google_ads_rule": [
                 {"field": "decisions", "value": {"DG-01": "fail", "DG-02": "pass", "DG-03": "fail", "DG-04": "review", "DG-05": "out_of_scope", "DG-06": "review"}, "note": "Missed that earlier-version v25.2 creates default to OPTED_OUT when change history confirms zero overrides (DG-06)"},
@@ -2876,30 +2992,33 @@ def build_all() -> tuple[list[dict[str, Any]], dict[str, dict[str, Any]]]:
 
 def build_mcp_surface_audit() -> dict[str, Any]:
     return {
-        "schema_version": "1.1.0",
+        "schema_version": SCHEMA_VERSION,
         "repository": "https://github.com/googleads/google-ads-mcp",
-        "pinned_release": "v0.0.6",
-        "release_date": "2026-11-02",
-        "pinned_commit": MCP_COMMIT,
+        "pinned_release": MCP_RELEASE_TAG,
+        "release_tag_commit": MCP_RELEASE_TAG_COMMIT,
+        "release_date": MCP_RELEASE_DATE,
+        "audited_main_commit": MCP_AUDITED_MAIN_COMMIT,
+        "audited_main_date": MCP_AUDITED_MAIN_DATE,
+        "source_links_commit": MCP_AUDITED_MAIN_COMMIT,
         "guide_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
         "guide_updated_on": "2026-11-19",
         "verified_on": PUBLISHED_DATE,
         "mode": "Read and partial mutate",
-        "note": "A tool surface documents which Google Ads operations a server exposes. It is orthogonal to analytical accuracy and is never scored inside the 25-task benchmark pass rate.",
+        "note": "A tool surface documents which Google Ads operations a server exposes. It is orthogonal to analytical accuracy and is never scored inside the 25-task benchmark pass rate. Tag v0.0.6 points to commit 7452a9d (2026-11-02); source links below were verified against commit 44ca777051 on main (2026-11-17), which preserves the same 7-tool surface.",
         "propose_and_confirm": {
             "mechanism": "Two-step confirmation using an unkeyed SHA-256 digest of request parameters",
             "is_cryptographic_access_control": False,
-            "hard_block_mutations": "Disable the `assets` and `labels` namespaces in `tools_config.yaml`",
-            "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/ads_mcp/propose_and_confirm.py",
+            "hard_block_mutations": "Disable the `assets` and `labels` namespaces in `ads_mcp/tools_config.yaml`",
+            "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/ads_mcp/propose_and_confirm.py",
         },
         "tools": [
-            {"name": "customers_list_accessible_customers", "namespace": "customers", "kind": "read", "transport": "stdio + streamable-http", "summary": "Lists customer IDs directly accessible to the authenticated Google account.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
-            {"name": "metadata_get_resource_metadata", "namespace": "metadata", "kind": "read", "transport": "stdio + streamable-http", "summary": "Lists selectable, filterable, and sortable fields for a Google Ads API resource.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
-            {"name": "search_search", "namespace": "search", "kind": "read", "transport": "stdio + streamable-http", "summary": "Builds and executes a read-only GoogleAdsService.SearchStream GAQL query.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
-            {"name": "assets_create_asset", "namespace": "assets", "kind": "mutate", "transport": "stdio (image_asset_path) + streamable-http (base64 image_asset_data)", "summary": "Creates standalone assets (TEXT, IMAGE, YOUTUBE_VIDEO, SITELINK, CALLOUT, STRUCTURED_SNIPPET) in the asset library.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/ads_mcp/tools/create_asset.py"},
-            {"name": "assets_upload_video_asset", "namespace": "assets", "kind": "mutate", "transport": "local stdio only", "summary": "Uploads a local video file to YouTube in a background task so video assets can reference it.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
-            {"name": "labels_manage_labels", "namespace": "labels", "kind": "mutate", "transport": "stdio + streamable-http", "summary": "Creates, updates, or removes account labels.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
-            {"name": "labels_manage_label_associations", "namespace": "labels", "kind": "mutate", "transport": "stdio + streamable-http", "summary": "Attaches or removes labels on campaigns, ad groups, ads, or criteria.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_COMMIT}/README.md"},
+            {"name": "customers_list_accessible_customers", "namespace": "customers", "kind": "read", "transport": "stdio + streamable-http", "summary": "Lists customer IDs directly accessible to the authenticated Google account.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/README.md"},
+            {"name": "metadata_get_resource_metadata", "namespace": "metadata", "kind": "read", "transport": "stdio + streamable-http", "summary": "Lists selectable, filterable, and sortable fields for a Google Ads API resource.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/README.md"},
+            {"name": "search_search", "namespace": "search", "kind": "read", "transport": "stdio + streamable-http", "summary": "Builds and executes a read-only GoogleAdsService.SearchStream GAQL query.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/README.md"},
+            {"name": "assets_create_asset", "namespace": "assets", "kind": "mutate", "transport": "stdio (image_asset_path) + streamable-http (base64 image_asset_data)", "summary": "Creates standalone assets (TEXT, IMAGE, YOUTUBE_VIDEO, SITELINK, CALLOUT, STRUCTURED_SNIPPET) in the asset library.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/ads_mcp/tools/create_asset.py"},
+            {"name": "assets_upload_video_asset", "namespace": "assets", "kind": "mutate", "transport": "local stdio only", "summary": "Uploads a local video file to YouTube in a background task so video assets can reference it.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/README.md"},
+            {"name": "labels_manage_labels", "namespace": "labels", "kind": "mutate", "transport": "stdio + streamable-http", "summary": "Creates, updates, or removes account labels.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/README.md"},
+            {"name": "labels_manage_label_associations", "namespace": "labels", "kind": "mutate", "transport": "stdio + streamable-http", "summary": "Attaches or removes labels on campaigns, ad groups, ads, or criteria.", "source_url": f"https://github.com/googleads/google-ads-mcp/blob/{MCP_AUDITED_MAIN_COMMIT}/README.md"},
         ],
         "resources": [
             {"uri": "resource://discovery-document", "summary": "API discovery overview"},
@@ -2950,10 +3069,11 @@ def main() -> None:
         total_detail_rows += task["detail_rows"]
 
     bundle_tasks = {
-        "schema_version": "1.1.0",
+        "schema_version": SCHEMA_VERSION,
         "benchmark_name": "Google Ads AI Agent Benchmark 2027",
         "edition": "2027",
         "published_date": PUBLISHED_DATE,
+        "canary": BENCHMARK_CANARY,
         "license": "MIT",
         "skills_pack_pinned": {
             "repository": "https://github.com/parallel-ai-inc/google-ads-skills",
@@ -2963,6 +3083,8 @@ def main() -> None:
         "canonical_url": "https://www.withparallel.ai/research/google-ads-ai-agent-benchmark-2027",
         "repository_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark",
         "task_count": len(tasks),
+        "core_task_count": sum(1 for t in tasks if t["category"] == "core"),
+        "currency_task_count": sum(1 for t in tasks if t["category"] == "currency"),
         "total_detail_rows": total_detail_rows,
         "tracks": [
             {"id": "budget-pacing", "label": "Budgets & Billing Limits", "short_label": "Budgets", "count": 5},
@@ -2978,10 +3100,13 @@ def main() -> None:
     tasks_sha = sha256_str(tasks_json_text)
 
     gold_bundle = {
-        "schema_version": "1.1.0",
+        "schema_version": SCHEMA_VERSION,
         "published_date": PUBLISHED_DATE,
+        "canary": BENCHMARK_CANARY,
         "tasks_bundle_sha256": tasks_sha,
         "task_count": len(gold),
+        "core_task_count": sum(1 for g in gold.values() if g["category"] == "core"),
+        "currency_task_count": sum(1 for g in gold.values() if g["category"] == "currency"),
         "total_fields": sum(len(g["expected"]) for g in gold.values()),
         "answers": gold,
     }
@@ -2990,15 +3115,15 @@ def main() -> None:
     with (tasks_dir / "benchmark-tasks.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow([
-            "id", "track", "title", "difficulty", "detail_rows", "authentic_ui_export",
+            "id", "track", "category", "title", "difficulty", "detail_rows", "ui_style_export",
             "rule_in_prompt", "is_calculation_control", "in_skills_scope",
             "field_count", "official_rule_ref",
         ])
         for t in tasks:
             g = gold[t["id"]]
             w.writerow([
-                t["id"], t["track"], t["title"], t["difficulty"], t["detail_rows"],
-                t["authentic_ui_export"], t["rule_in_prompt"],
+                t["id"], t["track"], t["category"], t["title"], t["difficulty"], t["detail_rows"],
+                t["ui_style_export"], t["rule_in_prompt"],
                 t["is_calculation_control"], t["in_skills_scope"],
                 len(g["expected"]), g["official_rule_ref"],
             ])
@@ -3008,7 +3133,8 @@ def main() -> None:
     )
 
     print(
-        f"Built v1.1.0 agency-scale benchmark: {len(tasks)} tasks, {total_detail_rows:,} total detail rows, "
+        f"Built v{SCHEMA_VERSION} benchmark: {len(tasks)} tasks ({bundle_tasks['core_task_count']} core, "
+        f"{bundle_tasks['currency_task_count']} currency), {total_detail_rows:,} total detail rows, "
         f"{gold_bundle['total_fields']} scored fields, max_prompt={max_prompt_kb:.1f} KB, "
         f"tasks_sha256={tasks_sha[:12]}..."
     )

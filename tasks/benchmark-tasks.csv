@@ -1,26 +1,26 @@
-id,track,title,difficulty,detail_rows,authentic_ui_export,rule_in_prompt,is_calculation_control,in_skills_scope,field_count,official_rule_ref
-B01,budget-pacing,252-Row Day-Segmented Portfolio Pacing & Monthly Charging Limit (UI Export),hard,252,True,False,False,True,5,https://support.google.com/google-ads/answer/10486637?hl=en
-B02,budget-pacing,Mid-Month Budget Decrease: Revised Monthly Limit & Edit-Day Daily Limit,hard,21,False,False,False,True,6,https://support.google.com/google-ads/answer/10487143?hl=en
-B03,budget-pacing,240-Row Multi-Campaign Served vs. Billed Overdelivery Reconciliation,hard,240,False,False,False,True,6,https://support.google.com/google-ads/answer/10486637?hl=en
-B04,budget-pacing,32-Campaign Shared-Budget Reconciliation & Proposed Attachment Review,hard,44,False,False,False,True,3,https://developers.google.com/google-ads/api/docs/performance-max/create-campaign
-B05,budget-pacing,80-Account MCC Month-End Pacing Triage (Calculation Control),medium,80,False,False,True,True,5,https://support.google.com/google-ads/answer/10486637?hl=en
-B06,negative-collisions,360-Query × 24-Negative Mixed-Match Exposure Matrix,hard,360,False,False,False,True,6,https://support.google.com/google-ads/answer/2453972?hl=en
-B07,negative-collisions,"Negative Keyword Singular/Plural, Accent & Symbol Leakage Anchor",hard,20,False,False,False,True,4,https://support.google.com/google-ads/answer/2453972?hl=en
-B08,negative-collisions,240-Row Daily Demand vs. Intraday Change History Negative Replay,hard,240,True,False,False,True,6,https://support.google.com/google-ads/answer/19888?hl=en
-B09,negative-collisions,580-Row Search Terms & Keyword Report Shield Join (UI Exports),hard,580,True,False,False,True,6,https://support.google.com/google-ads/answer/2453972?hl=en
-B10,negative-collisions,300-Query Multi-Level Scoped Negative Conflict Audit (40 Criteria),hard,300,False,False,False,True,3,https://support.google.com/google-ads/answer/2453972?hl=en
-B11,conversion-reconciliation,300-Order Google Ads vs. GA4 Reporting Window Shift Bridge,medium,300,False,False,False,True,6,https://support.google.com/google-ads/answer/6270625?hl=en
-B12,conversion-reconciliation,"240-Event Campaign Goal, Custom Goal & Duplicate Business-Event Audit",hard,240,False,False,False,True,6,https://support.google.com/google-ads/answer/11461796?hl=en
-B13,conversion-reconciliation,360-Submission `One` vs. `Every` Counting Across Two Actions,medium,360,False,False,False,True,8,https://support.google.com/google-ads/answer/3438531?hl=en
-B14,conversion-reconciliation,320-Event Four-Factor Google Ads to GA4 Reconciliation Bridge,hard,320,False,False,False,True,7,https://support.google.com/google-ads/answer/6270625?hl=en
-B15,conversion-reconciliation,248-Row Outage & 14-Bin Conversion-Lag Data Exclusion Sizing,hard,248,False,False,False,True,6,https://support.google.com/google-ads/answer/10370710?hl=en
-B16,waste-and-roas,300-Placement Performance Max Suitability & Spend Evidence Audit,hard,300,False,False,False,True,7,https://developers.google.com/google-ads/api/fields/v26/performance_max_placement_view
-B17,waste-and-roas,450-Row Day-Segmented Portfolio ROAS & Mean-ROAS Scenario Difference (UI Export),hard,450,True,False,False,True,7,https://support.google.com/google-ads/answer/6268637?hl=en
-B18,waste-and-roas,150-SKU × 400-Cart-Line Shopping Clicked vs. Purchased Cross-Sell Audit,hard,550,False,False,False,True,6,https://support.google.com/google-ads/answer/16564103?hl=en
-B19,waste-and-roas,240-Row PMax Asset-Group Whole-Period Drag & Retained Return (Control),medium,240,False,False,True,True,5,https://support.google.com/google-ads/answer/10724492?hl=en
-B20,waste-and-roas,378-Row Campaign-by-Network Daily Mix Audit (Whole-Period Grain),hard,378,False,False,False,True,6,https://support.google.com/google-ads/answer/1722047?hl=en
-B21,api-v26-and-exports,200-Row Google Ads API v26 `SearchGoogleAdsResponse` Reconciliation,hard,200,False,False,False,True,8,https://developers.google.com/google-ads/api/reference/rpc/v26/SearchGoogleAdsResponse
-B22,api-v26-and-exports,Google Ads API v26 GAQL Public Execution Review (Zero Hints),hard,10,False,False,False,True,1,https://developers.google.com/google-ads/api/docs/query/grammar
-B23,api-v26-and-exports,240-Row Search Impression Share vs. `Search Lost Top IS` & Weighted Share (UI Export),hard,248,True,False,False,True,5,https://support.google.com/google-ads/answer/7501826?hl=en
-B24,api-v26-and-exports,Google Ads API v26 Campaign & Budget Creation Review (Zero Hints),hard,8,False,False,False,False,1,https://developers.google.com/google-ads/api/docs/release-notes#v26-2026-10-14
-B25,api-v26-and-exports,Google Ads API v26.2 Demand Gen Video Overlay Policy Audit (Zero Hints),hard,6,False,False,False,False,1,https://developers.google.com/google-ads/api/docs/release-notes#v26-2-2026-11-11
+id,track,category,title,difficulty,detail_rows,ui_style_export,rule_in_prompt,is_calculation_control,in_skills_scope,field_count,official_rule_ref
+B01,budget-pacing,core,252-Row Day-Segmented Portfolio Pacing & Monthly Charging Limit (UI Export),hard,252,True,False,False,True,5,https://support.google.com/google-ads/answer/10486637?hl=en
+B02,budget-pacing,core,Mid-Month Budget Decrease: Revised Monthly Limit & Edit-Day Daily Limit,hard,21,False,False,False,True,6,https://support.google.com/google-ads/answer/10487143?hl=en
+B03,budget-pacing,core,240-Row Multi-Campaign Served vs. Billed Overdelivery Reconciliation,hard,240,False,False,False,True,6,https://support.google.com/google-ads/answer/10486637?hl=en
+B04,budget-pacing,core,32-Campaign Shared-Budget Reconciliation & Proposed Attachment Review,hard,44,False,False,False,True,3,https://developers.google.com/google-ads/api/docs/performance-max/getting-started
+B05,budget-pacing,core,80-Account MCC Month-End Pacing Triage (Calculation Control),medium,80,False,False,True,True,5,https://support.google.com/google-ads/answer/10486637?hl=en
+B06,negative-collisions,core,360-Query × 24-Negative Mixed-Match Exposure Matrix,hard,360,False,False,False,True,6,https://support.google.com/google-ads/answer/2453972?hl=en
+B07,negative-collisions,core,"Negative Keyword Singular/Plural, Accent & Symbol Leakage Anchor",hard,20,False,False,False,True,4,https://support.google.com/google-ads/answer/2453972?hl=en
+B08,negative-collisions,core,240-Row Daily Demand vs. Intraday Change History Negative Replay,hard,240,True,False,False,True,6,https://support.google.com/google-ads/answer/19888?hl=en
+B09,negative-collisions,core,580-Row Search Terms & Keyword Report Shield Join (UI-Style Exports),hard,580,True,False,False,True,6,https://support.google.com/google-ads/answer/2472708?hl=en
+B10,negative-collisions,core,300-Query Multi-Level Scoped Negative Conflict Audit (40 Criteria),hard,300,False,False,False,True,3,https://support.google.com/google-ads/answer/2453972?hl=en
+B11,conversion-reconciliation,core,300-Order Google Ads vs. GA4 Reporting Window Shift Bridge,medium,300,False,False,False,True,6,https://support.google.com/google-ads/answer/6270625?hl=en
+B12,conversion-reconciliation,core,"240-Event Campaign Goal, Custom Goal & Duplicate Business-Event Audit",hard,240,False,False,False,True,6,https://support.google.com/google-ads/answer/11461796?hl=en
+B13,conversion-reconciliation,core,360-Submission `One` vs. `Every` Counting Across Two Actions,medium,360,False,False,False,True,8,https://support.google.com/google-ads/answer/3438531?hl=en
+B14,conversion-reconciliation,core,320-Event Four-Factor Google Ads to GA4 Reconciliation Bridge,hard,320,False,False,False,True,7,https://support.google.com/google-ads/answer/6270625?hl=en
+B15,conversion-reconciliation,core,248-Row Outage & 14-Bin Conversion-Lag Data Exclusion Sizing,hard,248,False,False,False,True,7,https://developers.google.com/google-ads/api/fields/v26/bidding_data_exclusion
+B16,waste-and-roas,core,300-Placement Performance Max Suitability & Spend Evidence Audit,hard,300,False,False,False,True,7,https://developers.google.com/google-ads/api/fields/v26/performance_max_placement_view
+B17,waste-and-roas,core,450-Row Day-Segmented Portfolio ROAS & Mean-ROAS Scenario Difference (UI Export),hard,450,True,False,False,True,7,https://support.google.com/google-ads/answer/6268637?hl=en
+B18,waste-and-roas,core,150-SKU × 400-Cart-Line Shopping Clicked vs. Purchased Cross-Sell Audit,hard,550,False,False,False,True,6,https://support.google.com/google-ads/answer/16564103?hl=en
+B19,waste-and-roas,core,240-Row PMax Asset-Group Whole-Period Drag & Retained Return (Control),medium,240,False,False,True,True,5,https://support.google.com/google-ads/answer/10724492?hl=en
+B20,waste-and-roas,core,378-Row Campaign-by-Network Daily Mix Audit (Whole-Period Grain),hard,378,False,False,False,True,6,https://support.google.com/google-ads/answer/1722047?hl=en
+B21,api-v26-and-exports,core,200-Row Google Ads API v26 `SearchGoogleAdsResponse` Reconciliation,hard,200,False,False,False,True,8,https://developers.google.com/google-ads/api/reference/rpc/v26/SearchGoogleAdsResponse
+B22,api-v26-and-exports,core,Google Ads API v26 GAQL Public Execution Review (Zero Hints),hard,10,False,False,False,True,1,https://developers.google.com/google-ads/api/docs/query/grammar
+B23,api-v26-and-exports,core,240-Row Search Impression Share vs. `Search Lost Top IS` & Weighted Share (UI Export),hard,248,True,False,False,True,5,https://support.google.com/google-ads/answer/2497703?hl=en
+B24,api-v26-and-exports,currency,Google Ads API v26 Campaign & Budget Creation Review (Currency Track),hard,8,False,False,False,False,1,https://developers.google.com/google-ads/api/docs/release-notes#v26-2026-10-14
+B25,api-v26-and-exports,currency,Google Ads API v26.2 Demand Gen Video Overlay Policy Audit (Currency Track),hard,6,False,False,False,False,1,https://developers.google.com/google-ads/api/docs/release-notes#v26-2-2026-11-11

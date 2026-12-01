@@ -1,0 +1,46 @@
+[project]
+name = "adsbench"
+version = "1.2.0"
+description = "AdsBench (v1.2.0) — The Open Benchmark for Google Ads AI Agents by Parallel AI: 25 agency-scale tasks (23 Core + 2 API v26/v26.2 Currency, 5,995 rows, 131 typed fields) with strict zero-tolerance Decimal grading."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Parallel AI Research", email = "research@withparallel.ai" },
+]
+keywords = [
+    "adsbench",
+    "google-ads",
+    "paid-search",
+    "ppc",
+    "performance-marketing",
+    "benchmark",
+    "agent-evaluation",
+    "verifiers",
+    "rl",
+]
+tags = [
+    "adsbench",
+    "google-ads",
+    "marketing",
+    "analytics",
+    "data-analysis",
+    "json",
+    "sandbox",
+    "single-agent",
+    "v1",
+]
+dependencies = [
+    "verifiers>=0.4.1",
+]
+
+[project.urls]
+Homepage = "https://www.withparallel.ai/research/google-ads-ai-agent-benchmark-2027"
+Repository = "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["adsbench"]

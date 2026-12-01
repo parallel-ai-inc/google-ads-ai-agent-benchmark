@@ -1,10 +1,11 @@
 {
   "id": "B18",
   "track": "waste-and-roas",
+  "category": "core",
   "title": "150-SKU \u00d7 400-Cart-Line Shopping Clicked vs. Purchased Cross-Sell Audit",
   "difficulty": "hard",
   "detail_rows": 550,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

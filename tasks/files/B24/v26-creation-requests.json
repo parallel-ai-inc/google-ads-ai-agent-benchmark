@@ -66,10 +66,10 @@
     "campaign": {
       "status": "PAUSED",
       "pmaxCampaignSettings": {
-        "localServicesEnabled": true
-      },
-      "localServicesPmaxCampaignSettings": {
-        "listingId": 881204
+        "localServicesEnabled": true,
+        "localServicesPmaxCampaignSettings": {
+          "listingId": "881204"
+        }
       }
     }
   },
@@ -85,10 +85,10 @@
     "campaign": {
       "status": "PAUSED",
       "pmaxCampaignSettings": {
-        "localServicesEnabled": true
-      },
-      "localServicesPmaxCampaignSettings": {
-        "countryCode": "US"
+        "localServicesEnabled": true,
+        "localServicesPmaxCampaignSettings": {
+          "countryCode": "US"
+        }
       }
     }
   },
@@ -104,11 +104,11 @@
     "campaign": {
       "status": "PAUSED",
       "pmaxCampaignSettings": {
-        "localServicesEnabled": true
-      },
-      "localServicesPmaxCampaignSettings": {
-        "countryCode": "US",
-        "listingId": 881205
+        "localServicesEnabled": true,
+        "localServicesPmaxCampaignSettings": {
+          "countryCode": "US",
+          "listingId": "881205"
+        }
       }
     }
   },

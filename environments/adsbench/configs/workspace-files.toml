@@ -1,0 +1,20 @@
+# AdsBench (v1.2.0) — Generic Coding Agent Evaluation Config
+# Isolated Python/Bash sandbox with CSV/JSON inputs pre-staged under ./inputs/
+# and offline container network policy (allow=[]).
+#
+# Local dry-run check:
+#   vf-run adsbench @ configs/workspace-files.toml --dry-run
+
+num_rollouts = 3
+
+[env.taskset]
+id = "adsbench"
+mode = "workspace_files"
+enforce_offline = true
+
+[env.taskset.task]
+scoring_mode = "strict"
+strip_thinking_tags = false
+
+[env.agent.harness]
+id = "bash"

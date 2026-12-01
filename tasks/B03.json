@@ -1,10 +1,11 @@
 {
   "id": "B03",
   "track": "budget-pacing",
+  "category": "core",
   "title": "240-Row Multi-Campaign Served vs. Billed Overdelivery Reconciliation",
   "difficulty": "hard",
   "detail_rows": 240,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

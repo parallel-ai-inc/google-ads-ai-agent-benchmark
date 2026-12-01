@@ -1,10 +1,11 @@
 {
   "id": "B22",
   "track": "api-v26-and-exports",
+  "category": "core",
   "title": "Google Ads API v26 GAQL Public Execution Review (Zero Hints)",
   "difficulty": "hard",
   "detail_rows": 10,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,
@@ -18,7 +19,8 @@
   "output_schema": {
     "invalid_query_ids": {
       "type": "array_str",
-      "case_sensitive": true
+      "case_sensitive": true,
+      "ordered": true
     }
   }
 }

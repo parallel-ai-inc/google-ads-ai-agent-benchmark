@@ -1,10 +1,11 @@
 {
   "id": "B11",
   "track": "conversion-reconciliation",
+  "category": "core",
   "title": "300-Order Google Ads vs. GA4 Reporting Window Shift Bridge",
   "difficulty": "medium",
   "detail_rows": 300,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

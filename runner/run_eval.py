@@ -1,30 +1,25 @@
 #!/usr/bin/env python3
 """
-Crash-Safe, Atomically Checkpointed Evaluation Runner for the
-Parallel AI 25-Task Google Ads AI Agent Benchmark (v1.0.0).
+Crash-Safe, Atomically Checkpointed Local Evaluation Runner for the
+Parallel AI 25-Task Google Ads AI Agent Benchmark (v1.2.0).
 
-Executes the preregistered 3-Condition Controlled Evaluation Matrix (200 real attempts):
-  C1 (Chat-Only, Zero Tools Used — 4 frontier models x 25 = 100 attempts):
-    - claude-opus-5-5-c1     (Claude Opus 5.5, effort=high, --tools "")
-    - gpt-6-2-astra-c1       (GPT-6.2 Astra, effort=high, Codex C1 verified 0 tool calls)
-    - claude-sonnet-5-5-c1   (Claude Sonnet 5.5, effort=high, --tools "")
-    - gemini-4-neon-c1       (Gemini 4 Neon, effort=high, Antigravity C1 verified 0 tool calls)
+Supports local 3-Condition Evaluation runs:
+  C1 (Chat-Only, Zero Tools Used)
+  C2 (Generic Coding Agent, Isolated Python 3, Zero Domain Skills)
+  C3 (Coding Agent + Pinned Public Google Ads Skills Pack)
 
-  C2 (Generic Coding Agent, Isolated Python 3, Zero Domain Skills — 2 flagships x 25 = 50 attempts):
-    - claude-opus-5-5-c2     (Claude Opus 5.5, effort=high, Bash/Read in isolated ./inputs/ dir)
-    - gpt-6-2-astra-c2       (GPT-6.2 Astra, effort=high, Codex workspace-write in isolated ./inputs/ dir)
-
-  C3 (Coding Agent + Pinned Public Google Ads Skills Pack — SAME 2 flagships x 25 = 50 attempts):
-    - claude-opus-5-5-c3     (Claude Opus 5.5, effort=high, C2 + read-only ./google-ads-skills/)
-    - gpt-6-2-astra-c3       (GPT-6.2 Astra, effort=high, C2 + read-only ./google-ads-skills/)
+For single-harness, multi-trial Hosted Evaluations across open-weights and frontier models,
+use the packaged Prime Intellect verifiers v1 environment under:
+  environments/adsbench/
 
 Isolation guarantees:
-- Every attempt runs in a fresh isolated directory under /tmp/bench-workspaces/<system_id>/<task_id>/
+- Every attempt runs in a fresh isolated directory under /tmp/bench-workspaces-v1/<system_id>/<task_id>/
   (completely outside any git repo so zero AGENTS.md / repo instructions / gold answers exist).
 - C2 contains ONLY ./inputs/<files>.
 - C3 contains ONLY ./inputs/<files> + read-only copy of pinned parallel-ai-inc/google-ads-skills@05e2eb783504.
 - Every attempt is atomically checkpointed immediately to results/checkpoints/<system_id>/<task_id>.json
-  so interrupted runs resume missing attempts only (never silently substituting a second answer!).
+  with `tasks_bundle_sha256` and `attempt_number`; resuming re-runs missing or failed/timed-out attempts
+  (incrementing `attempt_number`) and never overwrites a completed `status == "ok"` attempt.
 """
 
 from __future__ import annotations
@@ -162,9 +157,56 @@ SYSTEMS: dict[str, dict[str, Any]] = {
 }
 
 
-def prepare_workspace(system_id: str, condition: str, task: dict[str, Any]) -> Path:
+def _verify_pinned_skills_repo(skills_commit: str) -> None:
+    if not SKILLS_REF.exists() or not (SKILLS_REF / ".git").exists():
+        raise RuntimeError(
+            f"Missing pinned git repository for google-ads-skills at {SKILLS_REF} (expected commit {skills_commit})"
+        )
+    rev = subprocess.run(
+        ["git", "-C", str(SKILLS_REF), "rev-parse", "HEAD"],
+        text=True,
+        capture_output=True,
+        check=True,
+    ).stdout.strip()
+    if rev != skills_commit:
+        raise RuntimeError(
+            f"Skills pack commit mismatch at {SKILLS_REF}: expected {skills_commit}, got {rev}"
+        )
+    dirty = subprocess.run(
+        ["git", "-C", str(SKILLS_REF), "status", "--porcelain"],
+        text=True,
+        capture_output=True,
+        check=True,
+    ).stdout.strip()
+    if dirty:
+        raise RuntimeError(f"Skills pack working tree at {SKILLS_REF} is dirty; refusing C3 run")
+
+
+def _chmod_readonly_tree(root: Path) -> None:
+    for dirpath, dirnames, filenames in os.walk(root):
+        for fn in filenames:
+            p = Path(dirpath) / fn
+            p.chmod(p.stat().st_mode & ~0o222)
+    for dirpath, _, _ in os.walk(root, topdown=False):
+        p = Path(dirpath)
+        p.chmod(p.stat().st_mode & ~0o222)
+
+
+def _chmod_writable_tree(root: Path) -> None:
+    if not root.exists():
+        return
+    for dirpath, _, filenames in os.walk(root):
+        p = Path(dirpath)
+        p.chmod(p.stat().st_mode | 0o700)
+        for fn in filenames:
+            fp = Path(dirpath) / fn
+            fp.chmod(fp.stat().st_mode | 0o600)
+
+
+def prepare_workspace(system_id: str, condition: str, task: dict[str, Any], skills_commit: str | None = None) -> Path:
     ws = WORK_ROOT / system_id / task["id"]
     if ws.exists():
+        _chmod_writable_tree(ws)
         shutil.rmtree(ws)
     inputs_dir = ws / "inputs"
     inputs_dir.mkdir(parents=True, exist_ok=True)
@@ -172,14 +214,16 @@ def prepare_workspace(system_id: str, condition: str, task: dict[str, Any]) -> P
         (inputs_dir / fname).write_text(content + "\n", encoding="utf-8")
 
     if condition == "C3":
-        if not SKILLS_REF.exists():
-            raise RuntimeError(f"Missing pinned skills reference directory at {SKILLS_REF}")
+        if not skills_commit:
+            raise RuntimeError("C3 requires pinned skills_commit")
+        _verify_pinned_skills_repo(skills_commit)
         dst = ws / "google-ads-skills"
         shutil.copytree(
             SKILLS_REF,
             dst,
             ignore=shutil.ignore_patterns(".git", "__pycache__", "examples", "dev/samples", "dev/tests"),
         )
+        _chmod_readonly_tree(dst)
     return ws
 
 
@@ -484,18 +528,20 @@ def eval_one_task(
     skills_commit: str,
 ) -> dict[str, Any]:
     ckpt = ckpt_dir / f"{task['id']}.json"
+    expected_skills = skills_commit if cfg["condition"] == "C3" else None
+    prior_attempts = 0
     if ckpt.exists():
         cached = json.loads(ckpt.read_text(encoding="utf-8"))
         if (
-            cached.get("status") == "ok"
-            and cached.get("raw_output")
-            and cached.get("tasks_bundle_sha256") == tasks_sha
+            cached.get("tasks_bundle_sha256") == tasks_sha
             and cached.get("system_id") == system_id
-            and cached.get("skills_commit") == (skills_commit if cfg["condition"] == "C3" else None)
+            and cached.get("skills_commit") == expected_skills
         ):
-            return cached
+            prior_attempts = int(cached.get("attempt_number", 1))
+            if cached.get("status") == "ok" and cached.get("raw_output"):
+                return cached
 
-    ws = prepare_workspace(system_id, cfg["condition"], task)
+    ws = prepare_workspace(system_id, cfg["condition"], task, skills_commit=expected_skills)
     prompt = build_prompt_for_condition(cfg["condition"], task)
     harness = cfg["cli_harness"]
     if harness == "claude-cli":
@@ -519,7 +565,8 @@ def eval_one_task(
         "system_id": system_id,
         "task_id": task["id"],
         "tasks_bundle_sha256": tasks_sha,
-        "skills_commit": skills_commit if cfg["condition"] == "C3" else None,
+        "skills_commit": expected_skills,
+        "attempt_number": prior_attempts + 1,
         "status": res["status"],
         "raw_output": res["raw_output"],
         "latency_ms": res["latency_ms"],
@@ -538,6 +585,7 @@ def eval_one_task(
 
     # Clean up temp workspace immediately after checkpointing
     if ws.exists():
+        _chmod_writable_tree(ws)
         shutil.rmtree(ws, ignore_errors=True)
 
     return record
@@ -546,6 +594,7 @@ def eval_one_task(
 def run_system(tasks_bundle: dict[str, Any], tasks_sha: str, system_id: str, task_filter: set[str] | None) -> Path:
     cfg = SYSTEMS[system_id]
     skills_commit = tasks_bundle["skills_pack_pinned"]["commit"]
+    expected_skills = skills_commit if cfg["condition"] == "C3" else None
     ckpt_dir = ROOT / "results" / "checkpoints" / system_id
     ckpt_dir.mkdir(parents=True, exist_ok=True)
     tasks = [t for t in tasks_bundle["tasks"] if not task_filter or t["id"] in task_filter]
@@ -571,12 +620,20 @@ def run_system(tasks_bundle: dict[str, Any], tasks_sha: str, system_id: str, tas
                 flush=True,
             )
 
-    # Assemble full ordered run file if all 25 checkpoints exist
+    # Assemble ONLY checkpoints matching the exact current tasks_bundle_sha256, system_id, and skills_commit
     all_responses = []
     for t in tasks_bundle["tasks"]:
         ckpt = ckpt_dir / f"{t['id']}.json"
-        if ckpt.exists():
-            all_responses.append(json.loads(ckpt.read_text(encoding="utf-8")))
+        if not ckpt.exists():
+            continue
+        cached = json.loads(ckpt.read_text(encoding="utf-8"))
+        if (
+            cached.get("tasks_bundle_sha256") != tasks_sha
+            or cached.get("system_id") != system_id
+            or cached.get("skills_commit") != expected_skills
+        ):
+            continue
+        all_responses.append(cached)
 
     payload = {
         "schema_version": tasks_bundle["schema_version"],

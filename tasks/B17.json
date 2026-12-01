@@ -1,10 +1,11 @@
 {
   "id": "B17",
   "track": "waste-and-roas",
+  "category": "core",
   "title": "450-Row Day-Segmented Portfolio ROAS & Mean-ROAS Scenario Difference (UI Export)",
   "difficulty": "hard",
   "detail_rows": 450,
-  "authentic_ui_export": true,
+  "ui_style_export": true,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

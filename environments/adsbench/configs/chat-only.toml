@@ -1,0 +1,23 @@
+# AdsBench (v1.2.0) — Zero-Tool Chat-Only Evaluation Config
+# Explicitly pins the `null` harness and `max_turns = 1` so no bash/file tools
+# are exposed and the model solves strictly from inline prompt payloads.
+#
+# Local dry-run check:
+#   vf-run adsbench @ configs/chat-only.toml --dry-run
+
+num_rollouts = 3
+
+[env.taskset]
+id = "adsbench"
+mode = "chat_only"
+enforce_offline = true
+
+[env.taskset.task]
+scoring_mode = "strict"
+strip_thinking_tags = false
+
+[env.agent]
+max_turns = 1
+
+[env.agent.harness]
+id = "null"

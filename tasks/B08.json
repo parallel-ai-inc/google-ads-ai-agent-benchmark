@@ -1,10 +1,11 @@
 {
   "id": "B08",
   "track": "negative-collisions",
+  "category": "core",
   "title": "240-Row Daily Demand vs. Intraday Change History Negative Replay",
   "difficulty": "hard",
   "detail_rows": 240,
-  "authentic_ui_export": true,
+  "ui_style_export": true,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

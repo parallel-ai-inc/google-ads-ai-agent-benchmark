@@ -1,10 +1,11 @@
 {
   "id": "B16",
   "track": "waste-and-roas",
+  "category": "core",
   "title": "300-Placement Performance Max Suitability & Spend Evidence Audit",
   "difficulty": "hard",
   "detail_rows": 300,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

@@ -1,10 +1,11 @@
 {
   "id": "B10",
   "track": "negative-collisions",
+  "category": "core",
   "title": "300-Query Multi-Level Scoped Negative Conflict Audit (40 Criteria)",
   "difficulty": "hard",
   "detail_rows": 300,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

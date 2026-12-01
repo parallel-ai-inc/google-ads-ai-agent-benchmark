@@ -1,114 +1,228 @@
 #!/usr/bin/env python3
-"""Adversarial unit tests for grader/grade.py and benchmark data contracts."""
+"""Adversarial unit tests for the v1.2.0 AdsBench / Google Ads AI Agent Benchmark grader and invariants."""
 
 from __future__ import annotations
 
 import json
 import sys
+import tempfile
+import time
 import unittest
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "grader"))
+import grade  # noqa: E402
 
-from grader.grade import compare_field, extract_unique_recoverable_object, grade_attempt  # noqa: E402
 
-
-class TestStrictGrader(unittest.TestCase):
-    def setUp(self) -> None:
-        self.tasks = json.loads((ROOT / "tasks" / "benchmark-v1.json").read_text())
-        self.gold = json.loads((ROOT / "answers" / "gold-v1.json").read_text())
-        self.task_by_id = {t["id"]: t for t in self.tasks["tasks"]}
+class TestStrictGraderV12(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.tasks = json.loads((ROOT / "tasks" / "benchmark-v1.json").read_text(encoding="utf-8"))
+        cls.gold = json.loads((ROOT / "answers" / "gold-v1.json").read_text(encoding="utf-8"), parse_float=Decimal)
+        cls.task_by_id = {t["id"]: t for t in cls.tasks["tasks"]}
 
     def test_exact_gold_passes_all_25_strict(self) -> None:
         for tid, task in self.task_by_id.items():
-            g = self.gold["answers"][tid]
-            raw = json.dumps(g["expected"])
-            res = grade_attempt(task, g, raw)
-            self.assertTrue(res["passed_strict"], f"{tid} failed: {res}")
-            self.assertTrue(res["passed_recoverable"])
-            self.assertIsNone(res["failure_mode"])
+            g_entry = self.gold["answers"][tid]
+            raw = json.dumps(grade._json_safe(g_entry["expected"]))
+            rep = grade.grade_attempt(task, g_entry, raw)
+            self.assertTrue(rep["passed_strict"], f"{tid} failed strict: {rep}")
+            self.assertTrue(rep["passed_recoverable"], f"{tid} failed recoverable: {rep}")
+            self.assertEqual(rep["fields_passed"], rep["fields_total"])
+            self.assertIsNone(rep["failure_mode"])
+            self.assertIsNone(rep["failure_classification_source"])
 
-    def test_rejects_extra_keys(self) -> None:
-        task = self.task_by_id["B05"]
-        g = self.gold["answers"]["B05"]
-        obj = dict(g["expected"])
-        obj["notes"] = "extra key should fail"
-        res = grade_attempt(task, g, json.dumps(obj))
-        self.assertFalse(res["passed_strict"])
-        self.assertFalse(res["passed_recoverable"])
-        self.assertEqual(res["failure_mode"], "output_contract")
+    def test_rejects_off_grid_decimal_rounding_hack(self) -> None:
+        task = self.task_by_id["B01"]
+        g_entry = self.gold["answers"]["B01"]
+        bad = dict(grade._json_safe(g_entry["expected"]))
+        bad["total_mtd_spend_usd"] = 29363.364
+        rep = grade.grade_attempt(task, g_entry, json.dumps(bad))
+        self.assertFalse(rep["passed_strict"])
+        self.assertFalse(rep["passed_recoverable"])
 
-    def test_rejects_duplicate_json_keys(self) -> None:
-        raw = '{"a": 1, "a": 2}'
-        obj, err, _ = extract_unique_recoverable_object(raw)
-        self.assertIsNone(obj)
-        self.assertIn("duplicate_json_key", err or "")
+    def test_handles_extreme_exponents_fast_without_crash_or_hang(self) -> None:
+        # Must fail fast (<0.2s) with zero InvalidOperation, Overflow, or int() CPU hang
+        b01 = self.task_by_id["B01"]
+        g01 = self.gold["answers"]["B01"]
+        b23 = self.task_by_id["B23"]
+        g23 = self.gold["answers"]["B23"]
 
-    def test_rejects_ambiguous_multiple_fences(self) -> None:
-        raw = '```json\n{"a": 1}\n```\n```json\n{"a": 2}\n```'
-        obj, err, _ = extract_unique_recoverable_object(raw)
-        self.assertIsNone(obj)
-        self.assertEqual(err, "multiple_json_objects_ambiguous")
+        for num_literal in ("1e30", "1e1000000", "1e999999999", "-1e999999999", "0e999999999"):
+            t0 = time.monotonic()
+            raw_b01 = json.dumps(grade._json_safe(g01["expected"])).replace(
+                str(g01["expected"]["total_mtd_spend_usd"]), num_literal, 1
+            )
+            rep01 = grade.grade_attempt(b01, g01, raw_b01)
+            self.assertFalse(rep01["passed_recoverable"])
+            self.assertLess(time.monotonic() - t0, 0.2)
 
-    def test_rejects_two_cent_drift_and_wrong_pct_scale(self) -> None:
-        ok_2cent, _ = compare_field("x_usd", 100.00, 100.02, {"type": "number", "decimals": 2})
-        self.assertFalse(ok_2cent, "2-cent drift must FAIL")
-        ok_pct, _ = compare_field("share_pct", 14.5, 0.145, {"type": "number", "decimals": 1})
-        self.assertFalse(ok_pct, "0.145 instead of 14.5% must FAIL")
-        ok_pct_drift, _ = compare_field("share_pct", 14.5, 14.6, {"type": "number", "decimals": 1})
-        self.assertFalse(ok_pct_drift, "0.10 percentage point drift must FAIL")
+            t1 = time.monotonic()
+            raw_b23 = json.dumps(grade._json_safe(g23["expected"])).replace(
+                str(g23["expected"]["brand_fortnight_share_pct"]), num_literal, 1
+            )
+            rep23 = grade.grade_attempt(b23, g23, raw_b23)
+            self.assertFalse(rep23["passed_recoverable"])
+            self.assertLess(time.monotonic() - t1, 0.2)
 
-    def test_rejects_string_money_and_bool_as_int(self) -> None:
-        ok_str, _ = compare_field("x_usd", 42.50, "$42.50", {"type": "number", "decimals": 2})
-        self.assertFalse(ok_str)
-        ok_bool, _ = compare_field("cnt", 1, True, {"type": "integer"})
-        self.assertFalse(ok_bool)
+    def test_enforces_sorted_order_on_sorted_arrays(self) -> None:
+        task = self.task_by_id["B24"]
+        g_entry = self.gold["answers"]["B24"]
+        reversed_payload = {
+            "proposal_ids_requiring_correction": list(reversed(g_entry["expected"]["proposal_ids_requiring_correction"]))
+        }
+        rep = grade.grade_attempt(task, g_entry, json.dumps(reversed_payload))
+        self.assertFalse(rep["passed_recoverable"])
 
-    def test_case_sensitive_ids_and_duplicate_array_items_rejected(self) -> None:
-        ok_case, _ = compare_field("ids", ["ACC-02"], ["acc-02"], {"type": "array_str", "case_sensitive": True})
-        self.assertFalse(ok_case)
-        ok_dup, _ = compare_field("ids", ["ACC-02"], ["ACC-02", "ACC-02"], {"type": "array_str", "case_sensitive": True})
-        self.assertFalse(ok_dup)
+    def test_rejects_whitespace_padded_exact_strings_and_enums(self) -> None:
+        b21 = self.task_by_id["B21"]
+        g21 = self.gold["answers"]["B21"]
+        padded = dict(grade._json_safe(g21["expected"]))
+        padded["highest_cost_campaign_id"] = f" {padded['highest_cost_campaign_id']} "
+        self.assertFalse(grade.grade_attempt(b21, g21, json.dumps(padded))["passed_recoverable"])
 
-    def test_null_vs_zero_distinction(self) -> None:
-        ok_null, _ = compare_field("spend", None, 0, {"type": "number_or_null", "decimals": 2})
-        self.assertFalse(ok_null)
-        ok_exact_null, _ = compare_field("spend", None, None, {"type": "number_or_null", "decimals": 2})
-        self.assertTrue(ok_exact_null)
+        b25 = self.task_by_id["B25"]
+        g25 = self.gold["answers"]["B25"]
+        padded_enum = {"decisions": dict(g25["expected"]["decisions"])}
+        padded_enum["decisions"]["DG-01"] = " fail "
+        self.assertFalse(grade.grade_attempt(b25, g25, json.dumps(padded_enum))["passed_recoverable"])
 
     def test_fenced_json_fails_strict_but_passes_recoverable(self) -> None:
-        task = self.task_by_id["B05"]
-        g = self.gold["answers"]["B05"]
-        raw = "Here is the JSON:\n```json\n" + json.dumps(g["expected"]) + "\n```"
-        res = grade_attempt(task, g, raw)
-        self.assertFalse(res["passed_strict"])
-        self.assertTrue(res["passed_recoverable"])
-
-    def test_trap_signature_classifies_export_layout_and_google_ads_rule(self) -> None:
-        # B01 18x daily budget repeated-across-days trap
         task = self.task_by_id["B01"]
-        g = self.gold["answers"]["B01"]
-        bad = dict(g["expected"])
-        bad["total_monthly_charging_limit_usd"] = round(bad["total_monthly_charging_limit_usd"] * 18, 2)
-        res = grade_attempt(task, g, json.dumps(bad))
-        self.assertEqual(res["failure_mode"], "export_layout")
+        g_entry = self.gold["answers"]["B01"]
+        raw = f"Here is the answer:\n```json\n{json.dumps(grade._json_safe(g_entry['expected']))}\n```"
+        rep = grade.grade_attempt(task, g_entry, raw)
+        self.assertFalse(rep["passed_strict"])
+        self.assertTrue(rep["passed_recoverable"])
+        self.assertEqual(rep["failure_mode"], "output_contract")
+        self.assertEqual(rep["failure_classification_source"], "schema_or_parse")
 
-        # B02 edit-day daily limit trap ($190 instead of $270)
-        task2 = self.task_by_id["B02"]
-        g2 = self.gold["answers"]["B02"]
-        bad2 = dict(g2["expected"])
-        bad2["edit_day_daily_spending_limit_usd"] = 190.00
-        res2 = grade_attempt(task2, g2, json.dumps(bad2))
-        self.assertEqual(res2["failure_mode"], "google_ads_rule")
+    def test_rejects_ambiguous_fence_plus_prose_object(self) -> None:
+        task = self.task_by_id["B01"]
+        g_entry = self.gold["answers"]["B01"]
+        raw = (
+            'Draft {"wrong": 1}\n'
+            f"```json\n{json.dumps(grade._json_safe(g_entry['expected']))}\n```"
+        )
+        rep = grade.grade_attempt(task, g_entry, raw)
+        self.assertFalse(rep["passed_recoverable"])
+        self.assertEqual(rep["failure_mode"], "output_contract")
 
-        # B25 dict_enum rejects wrong disposition on DG-06
-        task25 = self.task_by_id["B25"]
-        g25 = self.gold["answers"]["B25"]
-        bad25 = {"decisions": dict(g25["expected"]["decisions"], **{"DG-06": "review"})}
-        res25 = grade_attempt(task25, g25, json.dumps(bad25))
-        self.assertFalse(res25["passed_recoverable"])
-        self.assertEqual(res25["failure_mode"], "google_ads_rule")
+    def test_rejects_duplicate_json_keys(self) -> None:
+        task = self.task_by_id["B01"]
+        g_entry = self.gold["answers"]["B01"]
+        raw = '{"total_monthly_charging_limit_usd": 47880.0, "total_monthly_charging_limit_usd": 47880.0}'
+        rep = grade.grade_attempt(task, g_entry, raw)
+        self.assertFalse(rep["passed_recoverable"])
+        self.assertEqual(rep["failure_mode"], "output_contract")
+
+    def test_rejects_extra_keys_and_string_money_and_bool_as_int(self) -> None:
+        task = self.task_by_id["B01"]
+        g_entry = self.gold["answers"]["B01"]
+        extra = dict(grade._json_safe(g_entry["expected"]))
+        extra["bonus"] = 1
+        self.assertFalse(grade.grade_attempt(task, g_entry, json.dumps(extra))["passed_recoverable"])
+
+        bad = dict(grade._json_safe(g_entry["expected"]))
+        bad["total_mtd_spend_usd"] = "$29,363.36"
+        bad["over_plan_campaign_count"] = True
+        self.assertFalse(grade.grade_attempt(task, g_entry, json.dumps(bad))["passed_recoverable"])
+
+    def test_null_vs_zero_distinction_and_exact_b23_tolerance(self) -> None:
+        task = self.task_by_id["B23"]
+        g_entry = self.gold["answers"]["B23"]
+        zero = dict(grade._json_safe(g_entry["expected"]))
+        zero["search_lost_to_budget_pct"] = 0.0
+        self.assertFalse(grade.grade_attempt(task, g_entry, json.dumps(zero))["passed_recoverable"])
+
+        within_tol = dict(grade._json_safe(g_entry["expected"]))
+        within_tol["brand_fortnight_share_pct"] = round(float(g_entry["expected"]["brand_fortnight_share_pct"]) + 0.05, 2)
+        self.assertTrue(grade.grade_attempt(task, g_entry, json.dumps(within_tol))["passed_strict"])
+
+        # Just outside ±0.05 even past 28-digit Decimal subtraction precision
+        for bad_val in ("78.2500000000005", "78.2500000000000000000000000000001", "78.1499999999999999999999999999999"):
+            outside_tiny = json.dumps(grade._json_safe(g_entry["expected"])).replace(
+                str(g_entry["expected"]["brand_fortnight_share_pct"]), bad_val, 1
+            )
+            self.assertFalse(grade.grade_attempt(task, g_entry, outside_tiny)["passed_recoverable"], f"{bad_val} passed!")
+
+    def test_trap_signature_vs_heuristic_fallback_provenance(self) -> None:
+        b15 = self.task_by_id["B15"]
+        g15 = self.gold["answers"]["B15"]
+        trap_payload = dict(grade._json_safe(g15["expected"]))
+        trap_payload["minimum_google_ads_exclusions_required"] = 1
+        rep_sig = grade.grade_attempt(b15, g15, json.dumps(trap_payload))
+        self.assertEqual(rep_sig["failure_mode"], "google_ads_rule")
+        self.assertEqual(rep_sig["failure_classification_source"], "trap_signature")
+
+        b24 = self.task_by_id["B24"]
+        g24 = self.gold["answers"]["B24"]
+        rep_fb = grade.grade_attempt(b24, g24, json.dumps({"proposal_ids_requiring_correction": ["REQ-01"]}))
+        self.assertEqual(rep_fb["failure_mode"], "google_ads_rule")
+        self.assertEqual(rep_fb["failure_classification_source"], "heuristic_fallback")
+
+    def test_verify_blocks_mixed_version_response_hashes(self) -> None:
+        current_sha = self.gold["tasks_bundle_sha256"]
+        fake_run = {
+            "system_id": "smuggle-test",
+            "condition": "C1",
+            "condition_label": "Chat only",
+            "label": "Smuggle Test",
+            "provider": "Test",
+            "model_id": "test/model",
+            "evaluated_at": "2026-11-30T00:00:00Z",
+            "tasks_bundle_sha256": current_sha,
+            "responses": [
+                {
+                    "task_id": "B01",
+                    "tasks_bundle_sha256": "0" * 64,
+                    "status": "ok",
+                    "raw_output": json.dumps(grade._json_safe(self.gold["answers"]["B01"]["expected"])),
+                    "tool_calls_count": 0,
+                }
+            ],
+        }
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "smuggle.run.json"
+            p.write_text(json.dumps(fake_run), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "per-response tasks_bundle_sha256 mismatch"):
+                grade.grade_run_file(self.tasks, self.gold, p, verify_hashes=True)
+
+    def test_multi_trial_paired_comparison_is_order_invariant(self) -> None:
+        def _fake_sys(sid: str, cond: str, passed_count: int) -> dict:
+            tasks_list = [
+                {"task_id": f"B{i:02d}", "passed_recoverable": i <= passed_count}
+                for i in range(1, 26)
+            ]
+            return {
+                "system_id": sid,
+                "model_id": "test/model",
+                "condition": cond,
+                "tasks_passed_recoverable": passed_count,
+                "tasks": tasks_list,
+            }
+
+        runs = [
+            _fake_sys("m-c1-t1", "C1", 25),
+            _fake_sys("m-c1-t2", "C1", 0),
+            _fake_sys("m-c2-t1", "C2", 0),
+            _fake_sys("m-c2-t2", "C2", 25),
+        ]
+        p_fwd = grade.compute_paired_comparisons(runs)
+        p_rev = grade.compute_paired_comparisons(list(reversed(runs)))
+        self.assertEqual(p_fwd, p_rev)
+        self.assertEqual(p_fwd[0]["net_task_delta"], 0.0)
+        self.assertEqual(p_fwd[0]["baseline_trials"], 2)
+        self.assertEqual(p_fwd[0]["treatment_trials"], 2)
+
+    def test_core_vs_currency_categories(self) -> None:
+        cats = [t["category"] for t in self.tasks["tasks"]]
+        self.assertEqual(cats.count("core"), 23)
+        self.assertEqual(cats.count("currency"), 2)
+        self.assertEqual(self.task_by_id["B24"]["category"], "currency")
+        self.assertEqual(self.task_by_id["B25"]["category"], "currency")
 
 
 if __name__ == "__main__":

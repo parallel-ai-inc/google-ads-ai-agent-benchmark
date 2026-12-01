@@ -1,10 +1,11 @@
 {
   "id": "B19",
   "track": "waste-and-roas",
+  "category": "core",
   "title": "240-Row PMax Asset-Group Whole-Period Drag & Retained Return (Control)",
   "difficulty": "medium",
   "detail_rows": 240,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": true,
   "in_skills_scope": true,

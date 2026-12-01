@@ -1,10 +1,11 @@
 {
   "id": "B13",
   "track": "conversion-reconciliation",
+  "category": "core",
   "title": "360-Submission `One` vs. `Every` Counting Across Two Actions",
   "difficulty": "medium",
   "detail_rows": 360,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,

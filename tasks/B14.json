@@ -1,10 +1,11 @@
 {
   "id": "B14",
   "track": "conversion-reconciliation",
+  "category": "core",
   "title": "320-Event Four-Factor Google Ads to GA4 Reconciliation Bridge",
   "difficulty": "hard",
   "detail_rows": 320,
-  "authentic_ui_export": false,
+  "ui_style_export": false,
   "rule_in_prompt": false,
   "is_calculation_control": false,
   "in_skills_scope": true,
