@@ -1,0 +1,526 @@
+evaluation_id,model_id,display_name,provider,task_id,track,category,trial,trace_id,passed_strict,passed_recoverable,strict_json_clean,fields_passed,fields_total,field_accuracy_qualified,failure_mode,outcome,duration_ms,total_tokens,model_turns,tool_calls
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B01,budget-pacing,core,1,775b4f53ee964605a7156f5e48f17a9d,1,1,1,5,5,1.0,,agent_completed,76708,47149,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B01,budget-pacing,core,2,8214263d12084389923428a0da1fa56a,1,1,1,5,5,1.0,,agent_completed,78788,36629,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B01,budget-pacing,core,3,0ebf77aa503748aaa5f3537468a9059b,1,1,1,5,5,1.0,,agent_completed,104803,60014,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B02,budget-pacing,core,1,c865d10edfd7455dae9089257335e956,1,1,1,6,6,1.0,,agent_completed,132608,52138,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B02,budget-pacing,core,2,bf4a76fb1f884af69d10f5a8c5e915d6,1,1,1,6,6,1.0,,agent_completed,134640,42008,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B02,budget-pacing,core,3,f3feff6ab2ea45ec9f0b94ed6ba02d91,1,1,1,6,6,1.0,,agent_completed,136710,47911,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B03,budget-pacing,core,1,bcb239404f53444388204ce02a071930,1,1,1,6,6,1.0,,agent_completed,148267,59579,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B03,budget-pacing,core,2,c2fe2dbb366e4052814b8dff08b6e206,1,1,1,6,6,1.0,,agent_completed,103867,38199,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B03,budget-pacing,core,3,31196177f51447d79724fd996c73455a,1,1,1,6,6,1.0,,agent_completed,113186,50827,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B04,budget-pacing,core,1,ee60f8a9c96245dda5e5874f8b1a4f52,1,1,1,3,3,1.0,,agent_completed,157058,90182,9,8
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B04,budget-pacing,core,2,a87b5a9c57984efcb277a2d5d2c2f187,1,1,1,3,3,1.0,,agent_completed,177525,106113,10,9
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B04,budget-pacing,core,3,a711bd91fd71464bac81513c473622c9,1,1,1,3,3,1.0,,agent_completed,191286,110501,11,10
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B05,budget-pacing,core,1,87da96e8f66e4f05bf51be8634cf87b3,1,1,1,5,5,1.0,,agent_completed,62746,21034,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B05,budget-pacing,core,2,1c4056d7c2344536a6c640699f67d3a5,1,1,1,5,5,1.0,,agent_completed,48767,18964,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B05,budget-pacing,core,3,f902517f0d824f7791e69c02c72c70f4,1,1,1,5,5,1.0,,agent_completed,61696,19471,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B06,negative-collisions,core,1,a1dcc31cf7ad41ac8d840a2e8c34d68c,1,1,1,6,6,1.0,,agent_completed,102659,104604,10,9
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B06,negative-collisions,core,2,d0226d825e224e7ea63d006b913e745a,1,1,1,6,6,1.0,,agent_completed,103089,83496,10,9
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B06,negative-collisions,core,3,90f4b22e13584949aa093dffc8af5899,1,1,1,6,6,1.0,,agent_completed,95825,59963,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B07,negative-collisions,core,1,5d3a6c8feedd45b189d23eefca18808d,1,1,1,4,4,1.0,,agent_completed,103480,54065,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B07,negative-collisions,core,2,4d25860788b8408c8b36c7a2ea9307fb,1,1,1,4,4,1.0,,agent_completed,113346,35127,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B07,negative-collisions,core,3,796d5932e8914e99ba49ad38d23fd90c,1,1,1,4,4,1.0,,agent_completed,106718,45104,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B08,negative-collisions,core,1,14c6f9b87faf4848868ec03ffcee9989,1,1,1,6,6,1.0,,agent_completed,109118,86178,10,9
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B08,negative-collisions,core,2,9d85729995584e46bcb7b0729b45af89,1,1,1,6,6,1.0,,agent_completed,139236,97516,9,8
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B08,negative-collisions,core,3,b68b20820bde406abfba8368ee0ff0de,1,1,1,6,6,1.0,,agent_completed,115845,75617,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B09,negative-collisions,core,1,73a4b7b555aa4cfeb8cf04721de1b3f4,1,1,1,6,6,1.0,,agent_completed,149594,99988,9,8
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B09,negative-collisions,core,2,dd798daa7e0143f3a4ab23263e8d03e7,1,1,1,6,6,1.0,,agent_completed,159384,116046,11,10
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B09,negative-collisions,core,3,49d7b24cbefc42d9aed3ae5acf764f7a,1,1,1,6,6,1.0,,agent_completed,134114,81368,9,8
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B10,negative-collisions,core,1,5575674824b448589317e98a90e5d8c3,1,1,1,3,3,1.0,,agent_completed,122405,88255,10,9
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B10,negative-collisions,core,2,8fc621264f3d4da184596025c44c07a0,1,1,1,3,3,1.0,,agent_completed,141539,133938,13,12
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B10,negative-collisions,core,3,8dce95f2b5e445c7bfc2dd685d6fff7c,1,1,1,3,3,1.0,,agent_completed,114207,98921,11,10
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B11,conversion-reconciliation,core,1,bcf315896c344e3aac3bb513ce529303,1,1,1,6,6,1.0,,agent_completed,54951,16701,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B11,conversion-reconciliation,core,2,9ed9e644c9d84ab6a58b868c441c4cb0,1,1,1,6,6,1.0,,agent_completed,64767,21495,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B11,conversion-reconciliation,core,3,d6796b5022244b64ac35aec276648630,1,1,1,6,6,1.0,,agent_completed,80045,33418,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B12,conversion-reconciliation,core,1,d6404ce464a248f8b0fa1f60f1515a37,1,1,1,6,6,1.0,,agent_completed,123153,58670,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B12,conversion-reconciliation,core,2,edb05b439e8041f5b3765cd8661f158c,1,1,1,6,6,1.0,,agent_completed,84204,38510,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B12,conversion-reconciliation,core,3,a6b922dd18084fea8e0e7137d3d95537,1,1,1,6,6,1.0,,agent_completed,118779,59416,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B13,conversion-reconciliation,core,1,7f70eff14fdf4db99bd903a9f6a165a3,1,1,1,8,8,1.0,,agent_completed,73676,22116,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B13,conversion-reconciliation,core,2,038fb963c8ee452bb4db5fc51c58b0e0,1,1,1,8,8,1.0,,agent_completed,86122,30193,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B13,conversion-reconciliation,core,3,97e43711e875491fa785bb44f4419a8c,1,1,1,8,8,1.0,,agent_completed,89294,24173,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B14,conversion-reconciliation,core,1,e68174d03d8548c78e17e15cd9ab237c,1,1,1,7,7,1.0,,agent_completed,126927,77905,11,10
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B14,conversion-reconciliation,core,2,bfeb518595da4def9b2efa232a821500,1,1,1,7,7,1.0,,agent_completed,93770,45508,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B14,conversion-reconciliation,core,3,59b82767ee5041e192529ed9e9e19f22,1,1,1,7,7,1.0,,agent_completed,122500,91337,13,12
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B15,conversion-reconciliation,core,1,63ba3e69005f452e9294219d3838f905,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,222427,119024,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B15,conversion-reconciliation,core,2,326d61421c6e424593f1c06acceb4e3a,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,242691,126140,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B15,conversion-reconciliation,core,3,c4bd68dee8164465b5d1ffd300d0db91,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,191102,95384,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B16,waste-and-roas,core,1,7811598eac544056abdcfc6bb5ee56a2,1,1,1,7,7,1.0,,agent_completed,48536,14790,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B16,waste-and-roas,core,2,e6cde0f04e604da98c1c6b1fca04188b,1,1,1,7,7,1.0,,agent_completed,53349,25422,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B16,waste-and-roas,core,3,bdc56d31c2944aa9941d5807b38d16dd,1,1,1,7,7,1.0,,agent_completed,60127,29039,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B17,waste-and-roas,core,1,5c140279d73f48239911bf87ab999999,1,1,1,7,7,1.0,,agent_completed,114800,45933,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B17,waste-and-roas,core,2,6c487df1696442188426538a918dc821,1,1,1,7,7,1.0,,agent_completed,109420,42949,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B17,waste-and-roas,core,3,e45c2f1c4ae94a4c88bd38ae4a1d3305,1,1,1,7,7,1.0,,agent_completed,94474,38145,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B18,waste-and-roas,core,1,ebf57932a2e84b3dac5b1a1401166adf,1,1,1,6,6,1.0,,agent_completed,80960,32542,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B18,waste-and-roas,core,2,f7f9aac1cdd6454c8c9741b4699acc81,1,1,1,6,6,1.0,,agent_completed,104305,52479,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B18,waste-and-roas,core,3,373fa63fe83d40d1bd7f88466a90a79b,1,1,1,6,6,1.0,,agent_completed,88162,46089,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B19,waste-and-roas,core,1,279035b34aaf41dd868fa3df1fc3cacf,1,1,1,5,5,1.0,,agent_completed,50101,11637,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B19,waste-and-roas,core,2,b289e8d83cf84001b4b3bb0a64aecec9,1,1,1,5,5,1.0,,agent_completed,41778,11677,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B19,waste-and-roas,core,3,0606e75b1f0d4bd98fd23b55473219f1,1,1,1,5,5,1.0,,agent_completed,60239,11291,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B20,waste-and-roas,core,1,3d0136aec32d45aebefbf6d544f4b8c7,1,1,1,6,6,1.0,,agent_completed,46373,12732,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B20,waste-and-roas,core,2,29c0886d23b64e0fb1ae33bcb69d95bb,1,1,1,6,6,1.0,,agent_completed,60011,12496,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B20,waste-and-roas,core,3,b318983feaa64706aba119f7fd90c178,1,1,1,6,6,1.0,,agent_completed,75490,18185,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B21,api-v26-and-exports,core,1,b83ff9c0b4a74562a876b93d6d88d87f,1,1,1,8,8,1.0,,agent_completed,80662,27184,6,5
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B21,api-v26-and-exports,core,2,2065441d1f3e4d37ac550ede53009921,1,1,1,8,8,1.0,,agent_completed,40542,11235,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B21,api-v26-and-exports,core,3,7c3858419539463aad7b4c12e7a9b25e,1,1,1,8,8,1.0,,agent_completed,82946,54256,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B22,api-v26-and-exports,core,1,20bb913566f442a8a1220237a2b45e00,1,1,1,1,1,1.0,,agent_completed,92235,21785,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B22,api-v26-and-exports,core,2,e1c0859995bc4e3b8c83e5e23198e3a2,1,1,1,1,1,1.0,,agent_completed,109894,25112,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B22,api-v26-and-exports,core,3,9c8ee3ac38844b76b79ba348b30470b6,1,1,1,1,1,1.0,,agent_completed,99476,22370,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B23,api-v26-and-exports,core,1,5dea96744ee74171bdfbd51212ac16d8,1,1,1,5,5,1.0,,agent_completed,88284,46703,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B23,api-v26-and-exports,core,2,011a3f19b1b64f5196c484c68f31b5fb,1,1,1,5,5,1.0,,agent_completed,127447,71596,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B23,api-v26-and-exports,core,3,42c6831929dc45ec84220e6fa07755ba,1,1,1,5,5,1.0,,agent_completed,118289,76550,10,9
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B24,api-v26-and-exports,currency,1,35d41309f8194ce99569af92d8204d55,1,1,1,1,1,1.0,,agent_completed,472555,227054,7,6
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B24,api-v26-and-exports,currency,2,a3ad3f7146a34337a70c4972d35a8abf,0,0,1,0,1,0.0,google_ads_rule,agent_completed,591840,227710,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B24,api-v26-and-exports,currency,3,aadb6bf972064561988f3b7f6a7f96bc,1,1,1,1,1,1.0,,agent_completed,426669,250584,8,7
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B25,api-v26-and-exports,currency,1,acd9eac1251544ce98609b0339a205db,1,1,1,1,1,1.0,,agent_completed,388307,109049,4,3
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B25,api-v26-and-exports,currency,2,42bcb6c39fdd48a28143c4c54a481ab3,1,1,1,1,1,1.0,,agent_completed,414592,125959,5,4
+o28hf6rbikzqxb2znx2avixa,google/gemini-4-neon,Gemini 4 Neon,Google,B25,api-v26-and-exports,currency,3,215eadab79fa43d189dd2da604dac849,1,1,1,1,1,1.0,,agent_completed,440775,138746,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B01,budget-pacing,core,1,8b8a52956a034b98943cece9f1f71542,1,1,1,5,5,1.0,,agent_completed,107003,41036,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B01,budget-pacing,core,2,0f602205ef3f44bbba5ac3487a77bfcc,1,1,1,5,5,1.0,,agent_completed,119454,50440,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B01,budget-pacing,core,3,fb6c3fff43c8416aa88839357ee5abd6,1,1,1,5,5,1.0,,agent_completed,101478,36428,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B02,budget-pacing,core,1,325f8e6437ad4bc79a0243b454c84bf3,1,1,1,6,6,1.0,,agent_completed,241754,50516,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B02,budget-pacing,core,2,b1a4f56ee1734f4c9826f32d1c4dada0,1,1,1,6,6,1.0,,agent_completed,98259,17586,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B02,budget-pacing,core,3,d9eeb3a40b1f4f2aaf7eb935d18a94ad,1,1,1,6,6,1.0,,agent_completed,89997,16772,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B03,budget-pacing,core,1,1d19be061c9d4e61a8c7649cc2102f8b,1,1,1,6,6,1.0,,agent_completed,200768,67474,9,8
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B03,budget-pacing,core,2,f0cbaaf829914201a03af6fdf14d19d8,1,1,1,6,6,1.0,,agent_completed,169139,50290,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B03,budget-pacing,core,3,9a6dcddfcbe74d7389d2224b7dc8e16a,1,1,1,6,6,1.0,,agent_completed,174175,45598,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B04,budget-pacing,core,1,de68a92a146e46c3b3fbdeac150d8b01,1,1,1,3,3,1.0,,agent_completed,568563,135264,9,8
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B04,budget-pacing,core,2,2c7831aee81b485c868e13c47db9864b,0,0,0,0,3,0.0,output_contract,agent_timeout,611228,157287,13,13
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B04,budget-pacing,core,3,9d19558f401849339f115c4b21a6b5d2,0,0,0,0,3,0.0,output_contract,agent_timeout,609121,78619,7,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B05,budget-pacing,core,1,87b23cceecc1426e9f770e5b70e8a1f5,1,1,1,5,5,1.0,,agent_completed,94374,22468,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B05,budget-pacing,core,2,04dd8170bb314b8b92d3fa9448c858d5,1,1,1,5,5,1.0,,agent_completed,117985,26475,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B05,budget-pacing,core,3,43e4cb954638435a8f0dcd63babcfef2,1,1,1,5,5,1.0,,agent_completed,69262,19037,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B06,negative-collisions,core,1,c5af3c9b3e9d4e04a6ea6be0096607a3,1,1,1,6,6,1.0,,agent_completed,188169,112136,10,9
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B06,negative-collisions,core,2,076ae9fa41fc43ee89e6fe655be6c7e4,1,1,1,6,6,1.0,,agent_completed,201590,94016,9,8
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B06,negative-collisions,core,3,5794632acc6e49e2ab191848fc18f396,1,1,1,6,6,1.0,,agent_completed,294364,85922,10,9
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B07,negative-collisions,core,1,8ea2ab36e70145d79387b7e789b4ae52,1,1,1,4,4,1.0,,agent_completed,131809,36980,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B07,negative-collisions,core,2,3b2d2535df264438a33ca75333ceacf6,1,1,1,4,4,1.0,,agent_completed,91595,21411,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B07,negative-collisions,core,3,fe898aa505134341acc6ca6a62d8b653,1,1,1,4,4,1.0,,agent_completed,149150,32706,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B08,negative-collisions,core,1,b0049ca874bc4e829f442f4fb87f48cd,1,1,1,6,6,1.0,,agent_completed,151099,73283,9,8
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B08,negative-collisions,core,2,73a38ee7cbe14cfb91be9b81e40e64c5,1,1,1,6,6,1.0,,agent_completed,133338,56702,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B08,negative-collisions,core,3,71444d1f77ff41bbb3a4a6a61712a534,1,1,1,6,6,1.0,,agent_completed,145406,52744,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B09,negative-collisions,core,1,4aa4d9efe4bf47eea33e9a2193dcb96b,1,1,1,6,6,1.0,,agent_completed,317401,133998,11,10
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B09,negative-collisions,core,2,a50e0cb02e694fa685e138015056fef7,1,1,1,6,6,1.0,,agent_completed,269609,81936,10,9
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B09,negative-collisions,core,3,8ebf4cbbb5ab455c8d682a3831500db9,1,1,1,6,6,1.0,,agent_completed,358225,216388,14,13
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B10,negative-collisions,core,1,033fffd20643453892a47692579abc49,1,1,1,3,3,1.0,,agent_completed,171707,115406,13,12
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B10,negative-collisions,core,2,26ad55f727d249e58bdaf837a219fa1a,1,1,1,3,3,1.0,,agent_completed,165301,114153,13,12
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B10,negative-collisions,core,3,2a6d4050cc31447c91eabb8a157c50f6,1,1,1,3,3,1.0,,agent_completed,162070,100852,11,10
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B11,conversion-reconciliation,core,1,c76fdc0ed3a544659e137202370bf535,1,1,1,6,6,1.0,,agent_completed,84357,22040,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B11,conversion-reconciliation,core,2,a27775f691ae4562b34cfbac536381cb,1,1,1,6,6,1.0,,agent_completed,97146,33112,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B11,conversion-reconciliation,core,3,4c8e30ec644045998c41b8341da34552,1,1,1,6,6,1.0,,agent_completed,161124,19754,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B12,conversion-reconciliation,core,1,32c4e4ec2c9b4d58a8920b67580b2753,1,1,1,6,6,1.0,,agent_completed,178175,73382,10,9
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B12,conversion-reconciliation,core,2,21adcb894f2142fa81d78f760eaad6ae,1,1,1,6,6,1.0,,agent_completed,186587,73689,11,10
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B12,conversion-reconciliation,core,3,120d09c853984fa698991669dc0ae068,1,1,1,6,6,1.0,,agent_completed,203719,81775,11,10
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B13,conversion-reconciliation,core,1,cf3687df046c46cf8124e631945535e5,1,1,1,8,8,1.0,,agent_completed,152083,39347,9,8
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B13,conversion-reconciliation,core,2,4a7f34bc08c740b38855d1c0512d1db8,1,1,1,8,8,1.0,,agent_completed,144432,27413,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B13,conversion-reconciliation,core,3,8b913447534d4605bf02dc59a37b5fa2,1,1,1,8,8,1.0,,agent_completed,119203,25825,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B14,conversion-reconciliation,core,1,909dddf5adf9404c9004df73b2118ca6,0,0,0,0,7,0.0,output_contract,agent_completed,90284,8962,3,2
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B14,conversion-reconciliation,core,2,2131277f19bb4e09b18e61d35795e89a,1,1,1,7,7,1.0,,agent_completed,334091,257366,14,13
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B14,conversion-reconciliation,core,3,fd01b50a7161423c9ce0fb072cb20dda,1,1,1,7,7,1.0,,agent_completed,253395,179916,13,12
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B15,conversion-reconciliation,core,1,72f73c73dd0b4108b26e2d49d339969e,1,1,1,7,7,1.0,,agent_completed,115992,20509,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B15,conversion-reconciliation,core,2,1e408a3c5f1e40778205dc797ba32765,1,1,1,7,7,1.0,,agent_completed,123377,25544,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B15,conversion-reconciliation,core,3,b03d5a1e363749e1b8aa9c11bd43d776,1,1,1,7,7,1.0,,agent_completed,128809,38496,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B16,waste-and-roas,core,1,a1bca6bcbb5a4cc9a6d0de6f4d0e5dc3,1,1,1,7,7,1.0,,agent_completed,61050,16820,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B16,waste-and-roas,core,2,cfdec6b316814680a75f18b99bdcee95,1,1,1,7,7,1.0,,agent_completed,111606,21045,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B16,waste-and-roas,core,3,4f96fcd855e94eacb8b12446a070b7a4,1,1,1,7,7,1.0,,agent_completed,128797,30855,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B17,waste-and-roas,core,1,85a7d64c872e4a5c8094544358f97472,1,1,1,7,7,1.0,,agent_completed,138260,38350,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B17,waste-and-roas,core,2,290c81cfd48c4fc9a9d5f1bc5b28ea96,1,1,1,7,7,1.0,,agent_completed,164644,40134,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B17,waste-and-roas,core,3,5af3d174bc5048f08821747ce8fa68dd,1,1,1,7,7,1.0,,agent_completed,131560,28925,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B18,waste-and-roas,core,1,ad3616c2331e4ca680d5f6cd2cc17c86,1,1,1,6,6,1.0,,agent_completed,200872,99660,16,15
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B18,waste-and-roas,core,2,8da16f4077854500b81ecbb9f90214e6,1,1,1,6,6,1.0,,agent_completed,110387,52255,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B18,waste-and-roas,core,3,f0759554110041afa443d496a9c4dd52,1,1,1,6,6,1.0,,agent_completed,141653,60037,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B19,waste-and-roas,core,1,baac0321e52f4b91af93f905cd1d63e2,1,1,1,5,5,1.0,,agent_completed,71102,16331,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B19,waste-and-roas,core,2,f73340914d3243e1a060fd28c186a42a,1,1,1,5,5,1.0,,agent_completed,61454,15966,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B19,waste-and-roas,core,3,cbdf7cdedc604780b79e254f9008c38e,1,1,1,5,5,1.0,,agent_completed,51234,10852,4,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B20,waste-and-roas,core,1,f462931c97b347b9a27208385c9149b0,1,1,1,6,6,1.0,,agent_completed,67609,15575,5,4
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B20,waste-and-roas,core,2,68473399fb2547cdb32fd68ca51a19da,1,1,1,6,6,1.0,,agent_completed,44573,10617,4,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B20,waste-and-roas,core,3,3d3565e445be4b879bc2b9b767b76181,1,1,1,6,6,1.0,,agent_completed,68761,11490,4,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B21,api-v26-and-exports,core,1,f7339ba9ff224d69a37eb75566ee3dd6,1,1,1,8,8,1.0,,agent_completed,85882,29862,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B21,api-v26-and-exports,core,2,151acdbf1f6147f4a0f2c64bba2ecf34,1,1,1,8,8,1.0,,agent_completed,80771,21709,6,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B21,api-v26-and-exports,core,3,454cff10e7da45c1b06c989c0035074a,1,1,1,8,8,1.0,,agent_completed,80397,34742,7,6
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B22,api-v26-and-exports,core,1,363583cf266f4e8885d3415cc7a997ec,1,1,1,1,1,1.0,,agent_completed,106438,16160,4,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B22,api-v26-and-exports,core,2,c7570a3c3a324dc1b3ab8030b84d1f6f,1,1,1,1,1,1.0,,agent_completed,116450,14679,4,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B22,api-v26-and-exports,core,3,e8f150a8ae5b45a69485f49b7f3c4958,1,1,1,1,1,1.0,,agent_completed,84176,12714,4,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B23,api-v26-and-exports,core,1,19e130d7be644712bd36f78ed413a114,1,1,1,5,5,1.0,,agent_completed,194567,82868,10,9
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B23,api-v26-and-exports,core,2,b1d7baf34a6e43beba8e6209a85f2bfa,1,1,1,5,5,1.0,,agent_completed,179568,77494,9,8
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B23,api-v26-and-exports,core,3,360cdb41348a496fbb831631c87ba248,1,1,1,5,5,1.0,,agent_completed,140567,54121,8,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B24,api-v26-and-exports,currency,1,8b23720214dc4670b54d6c562351aaca,0,0,0,0,1,0.0,output_contract,agent_timeout,607455,2215,2,2
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B24,api-v26-and-exports,currency,2,37c85aa3e74f41369c11ee37bcadb697,0,0,0,0,1,0.0,output_contract,agent_timeout,608866,30179,3,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B24,api-v26-and-exports,currency,3,b84b98e1116741c298582c98e510a4fa,0,0,0,0,1,0.0,output_contract,agent_timeout,609542,30650,3,3
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B25,api-v26-and-exports,currency,1,065aa8bbe41b4de7bbae0de529c134b8,0,0,0,0,1,0.0,output_contract,agent_timeout,607763,124164,7,7
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B25,api-v26-and-exports,currency,2,acc2829dbf1b4bff9e3e7916612efd29,0,0,0,0,1,0.0,output_contract,agent_timeout,608686,97749,5,5
+n9h9rjjtgbv6edlb3ibkg3jr,google/gemini-4-carbon,Gemini 4 Carbon,Google,B25,api-v26-and-exports,currency,3,7588f46220b646a98be7d1faf78f3d5a,0,0,0,0,1,0.0,output_contract,agent_timeout,609719,13487,3,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B01,budget-pacing,core,1,b5b48864f77e421897aceb0eb3fdedc7,1,1,1,5,5,1.0,,agent_completed,49872,42409,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B01,budget-pacing,core,2,7d081d87a55d4a0b87b7245c6c5fa5d0,1,1,1,5,5,1.0,,agent_completed,55113,40159,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B01,budget-pacing,core,3,640c3c2433104ff78f558b5be52a1e93,1,1,1,5,5,1.0,,agent_completed,46118,29750,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B02,budget-pacing,core,1,8a2a31cb5c1246d8a41f377ddb7eb60f,1,1,1,6,6,1.0,,agent_completed,62034,24518,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B02,budget-pacing,core,2,58bd732de9624103b044ad9d826ad0e0,1,1,1,6,6,1.0,,agent_completed,96165,42347,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B02,budget-pacing,core,3,6def7fb8bafb40e1b768b5c35bf90ad8,1,1,1,6,6,1.0,,agent_completed,74478,37358,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B03,budget-pacing,core,1,4b5137f9f48a4a0a94ab98cfc4ff6166,1,1,1,6,6,1.0,,agent_completed,62441,27116,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B03,budget-pacing,core,2,f2afc85a9d7046ffbc05ad25936a90b3,1,1,1,6,6,1.0,,agent_completed,45810,23341,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B03,budget-pacing,core,3,b330a0d1ba4e4e479d8f11ab50425bdf,1,1,1,6,6,1.0,,agent_completed,74237,38273,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B04,budget-pacing,core,1,f5e6ad5a8b224dd6b795920c395a93fe,1,1,1,3,3,1.0,,agent_completed,318434,160846,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B04,budget-pacing,core,2,7332df537ef747268be6b0cb0d02e7b9,1,1,1,3,3,1.0,,agent_completed,141505,120483,9,8
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B04,budget-pacing,core,3,a2a01fbb2b064c0fa64fd790f9ebe861,1,1,1,3,3,1.0,,agent_completed,82611,64210,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B05,budget-pacing,core,1,dbbfc4178fba4001aaf8b7fa03121f49,1,1,1,5,5,1.0,,agent_completed,51390,24941,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B05,budget-pacing,core,2,7ce23c4097b84fe19f7aa10df9f2f217,1,1,1,5,5,1.0,,agent_completed,34618,13517,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B05,budget-pacing,core,3,dacb9886e0844ed5bdc1d02306fa9c64,1,1,1,5,5,1.0,,agent_completed,48304,25328,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B06,negative-collisions,core,1,f6e0e3563cd04471b05a89fd464d4adf,1,1,1,6,6,1.0,,agent_completed,56418,83622,10,9
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B06,negative-collisions,core,2,b1ee0043e3334a6a8e996c7666c64ea3,1,1,1,6,6,1.0,,agent_completed,65519,70923,11,10
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B06,negative-collisions,core,3,3a0ab8117a514d6f897a5f5f75a19259,1,1,1,6,6,1.0,,agent_completed,63264,62438,10,9
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B07,negative-collisions,core,1,86c13c0cc8bc4e4d9965a0291b2b3f5d,1,1,1,4,4,1.0,,agent_completed,60605,26511,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B07,negative-collisions,core,2,e1bbc144e5c549f689d00a3a9721c8ab,1,1,1,4,4,1.0,,agent_completed,52862,24052,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B07,negative-collisions,core,3,4328551d6c0848078d502fc44312b18f,1,1,1,4,4,1.0,,agent_completed,67499,35539,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B08,negative-collisions,core,1,6e8406c1cb3e4715b2f800a0b69be22e,1,1,1,6,6,1.0,,agent_completed,69364,67659,12,11
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B08,negative-collisions,core,2,18fa4fb98aa3480084e6544cfef119ba,1,1,1,6,6,1.0,,agent_completed,62538,64207,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B08,negative-collisions,core,3,2f57ccd1801b455da035e75758e1e004,1,1,1,6,6,1.0,,agent_completed,64327,58667,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B09,negative-collisions,core,1,59538a9e6df94809917e4913cb7da7cc,1,1,1,6,6,1.0,,agent_completed,79859,72572,10,9
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B09,negative-collisions,core,2,80a92559fc1e4108b4f3358fb34ea15c,1,1,1,6,6,1.0,,agent_completed,58937,44576,9,8
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B09,negative-collisions,core,3,047b51dea1ba428a81e930b430a0a562,1,1,1,6,6,1.0,,agent_completed,71462,60462,9,8
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B10,negative-collisions,core,1,bfd439f4411b425fae9446cdc10d0a4c,1,1,1,3,3,1.0,,agent_completed,64333,75737,10,9
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B10,negative-collisions,core,2,53cf7734b31d4cb7a3aaff50559ef283,1,1,1,3,3,1.0,,agent_completed,95364,105961,14,13
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B10,negative-collisions,core,3,bea5fbaee8cb489b9c2268aa7ede980a,1,1,1,3,3,1.0,,agent_completed,95979,117732,14,13
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B11,conversion-reconciliation,core,1,c2a7ed7547aa4be4840674eeba35cfd0,1,1,1,6,6,1.0,,agent_completed,29594,9769,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B11,conversion-reconciliation,core,2,401c558236264d3ea427faf9ced011ed,1,1,1,6,6,1.0,,agent_completed,29874,13382,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B11,conversion-reconciliation,core,3,bf6f78174a114c44a3c4928a8d2b66f2,1,1,1,6,6,1.0,,agent_completed,28736,12030,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B12,conversion-reconciliation,core,1,86e45b573cd9494ca08491f564a904ab,1,1,1,6,6,1.0,,agent_completed,54742,40150,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B12,conversion-reconciliation,core,2,89145dffeab74574a0f5de661f3cf11d,1,1,1,6,6,1.0,,agent_completed,48734,32001,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B12,conversion-reconciliation,core,3,b5b3fbc96b394cf18cc6f6456c01faa0,1,1,1,6,6,1.0,,agent_completed,68890,55908,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B13,conversion-reconciliation,core,1,1e230e675a3d41c3a9517cb0f01161cf,1,1,1,8,8,1.0,,agent_completed,42996,23205,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B13,conversion-reconciliation,core,2,e6dd9f7dfc4b4f8ba4aa36b165041401,1,1,1,8,8,1.0,,agent_completed,35443,13163,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B13,conversion-reconciliation,core,3,744ee6039558423380338d394382b6bf,1,1,1,8,8,1.0,,agent_completed,48297,27225,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B14,conversion-reconciliation,core,1,2d28ddfd18134487ba3abd65adbe38a5,0,0,0,0,7,0.0,output_contract,agent_completed,20722,1768,2,1
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B14,conversion-reconciliation,core,2,459269a41f684a828f85c19d6352489d,1,1,1,7,7,1.0,,agent_completed,51291,37513,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B14,conversion-reconciliation,core,3,61fd651d008e4d24ae4dcb4935ddc78f,1,1,1,7,7,1.0,,agent_completed,54451,51125,8,7
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B15,conversion-reconciliation,core,1,46629cb2680147059b9ea98b1dae07f4,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,70954,27687,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B15,conversion-reconciliation,core,2,cce401bd423649aa9fa59aed3bcc9fe9,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,56743,34319,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B15,conversion-reconciliation,core,3,95ac9f156bf540ce97a9ed1cd5d0ef89,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,63646,37830,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B16,waste-and-roas,core,1,307ab724175f4c4b81aea62aba2ce26f,1,1,1,7,7,1.0,,agent_completed,35628,22135,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B16,waste-and-roas,core,2,b8965d929e404a43886005d2c201c8dd,1,1,1,7,7,1.0,,agent_completed,27100,11981,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B16,waste-and-roas,core,3,27ee8333d8974dc0a518a7ec41087df2,1,1,1,7,7,1.0,,agent_completed,47305,23583,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B17,waste-and-roas,core,1,1d6d04460eb245ca81639c4dfe933ab4,1,1,1,7,7,1.0,,agent_completed,38778,19060,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B17,waste-and-roas,core,2,b0e4a52621d84932840878be739b9548,1,1,1,7,7,1.0,,agent_completed,48089,33888,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B17,waste-and-roas,core,3,e2fcda53262244d4b2e071f79ee85d29,1,1,1,7,7,1.0,,agent_completed,53571,40757,9,8
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B18,waste-and-roas,core,1,58d340b775744b7e8dd43a191901edfd,1,1,1,6,6,1.0,,agent_completed,32042,16321,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B18,waste-and-roas,core,2,1a551cd8b39142479c1da26da18d8f85,1,1,1,6,6,1.0,,agent_completed,41779,32146,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B18,waste-and-roas,core,3,4397a59fcaec474ab17a4ef6a2375aed,1,1,1,6,6,1.0,,agent_completed,32447,15251,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B19,waste-and-roas,core,1,3f358fe8b98f43be9240614eb6f37ec2,1,1,1,5,5,1.0,,agent_completed,34903,16859,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B19,waste-and-roas,core,2,8f8d100b98a34a6b97bae3d813087de1,1,1,1,5,5,1.0,,agent_completed,31698,12879,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B19,waste-and-roas,core,3,f8f97301b54c410b92b11c6f16e3b9c4,1,1,1,5,5,1.0,,agent_completed,28227,15510,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B20,waste-and-roas,core,1,f24abca193254d32aaadd6b08062eed7,1,1,1,6,6,1.0,,agent_completed,46646,22346,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B20,waste-and-roas,core,2,0586b5e98d684d998a8dab8aece7591f,1,1,1,6,6,1.0,,agent_completed,26944,7302,3,2
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B20,waste-and-roas,core,3,fd706701495e4bd09c6959308d64899d,1,1,1,6,6,1.0,,agent_completed,35371,19095,6,5
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B21,api-v26-and-exports,core,1,fe63e67d70864173b976d3d54a14418a,1,1,1,8,8,1.0,,agent_completed,31782,10713,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B21,api-v26-and-exports,core,2,af68ca8a6095466d85b01e7b03ea5b90,1,1,1,8,8,1.0,,agent_completed,29207,11589,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B21,api-v26-and-exports,core,3,c1f91812eedf4d55a4a0c1343f80c031,1,1,1,8,8,1.0,,agent_completed,25820,9758,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B22,api-v26-and-exports,core,1,8046c8c2bf17481896f48c08eb38503c,1,1,1,1,1,1.0,,agent_completed,52448,12854,3,2
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B22,api-v26-and-exports,core,2,706b81c43684495e842ee4973753942f,1,1,1,1,1,1.0,,agent_completed,44596,11282,3,2
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B22,api-v26-and-exports,core,3,d1b1192fdf404a638846226b925dfcbb,1,1,1,1,1,1.0,,agent_completed,48624,12800,3,2
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B23,api-v26-and-exports,core,1,c4904f45a54d43b3a3e48f5d9d6e23f0,1,1,1,5,5,1.0,,agent_completed,53090,45572,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B23,api-v26-and-exports,core,2,1488fedf15194073876d6eeece2895ad,1,1,1,5,5,1.0,,agent_completed,48238,41167,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B23,api-v26-and-exports,core,3,558f455c54684c50937583b936267b6a,1,1,1,5,5,1.0,,agent_completed,54900,41242,7,6
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B24,api-v26-and-exports,currency,1,d93e696a34db4feca0921f6a074c8dcf,0,0,1,0,1,0.0,google_ads_rule,agent_completed,96019,31544,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B24,api-v26-and-exports,currency,2,b215db9bc9a544499c85e81dafa1e66b,0,0,1,0,1,0.0,google_ads_rule,agent_completed,102537,36801,5,4
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B24,api-v26-and-exports,currency,3,cd9a0054a1f14be1b2c8774bdaaa4d9c,0,0,1,0,1,0.0,google_ads_rule,agent_completed,114812,35206,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B25,api-v26-and-exports,currency,1,b709443f4bab41978f948e1770fe40ef,0,0,0,0,1,0.0,output_contract,agent_completed,320356,67589,2,1
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B25,api-v26-and-exports,currency,2,a0710c4d607c4e6e8852165f221f7b97,0,0,0,0,1,0.0,output_contract,agent_completed,475921,126645,4,3
+g03hvseuh4csuimrkqy6h9no,google/gemini-4-hydrogen,Gemini 4 Hydrogen,Google,B25,api-v26-and-exports,currency,3,25d01ffb5d9241c48091cdee413ff282,1,1,1,1,1,1.0,,agent_completed,431153,194738,5,4
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B01,budget-pacing,core,1,56076e77704b4283ac279cc374bcaa77,1,1,1,5,5,1.0,,agent_completed,27254,13576,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B01,budget-pacing,core,2,f7c10d7db73c4c1997ec0c56fc3cc449,1,1,1,5,5,1.0,,agent_completed,29819,10895,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B01,budget-pacing,core,3,3f13859724f344cb9f7417cdbae28ac6,1,1,1,5,5,1.0,,agent_completed,29660,12339,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B02,budget-pacing,core,1,d570cf8d6b7b4184900871dfd4fe76b5,0,0,1,5,6,0.8333,google_ads_rule,agent_completed,22625,5702,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B02,budget-pacing,core,2,e7c2e51a27764a44a1a6b84c16b4e5ad,0,0,1,5,6,0.8333,google_ads_rule,agent_completed,22636,5804,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B02,budget-pacing,core,3,93fb86f57cfe4b749e52f14ae4d63c90,0,0,1,5,6,0.8333,google_ads_rule,agent_completed,25638,5860,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B03,budget-pacing,core,1,aeb65f613ff44adfbda223a22c8c675f,1,1,1,6,6,1.0,,agent_completed,25502,6662,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B03,budget-pacing,core,2,b12b6737e5144ca79edac19970c4a396,1,1,1,6,6,1.0,,agent_completed,25598,6588,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B03,budget-pacing,core,3,3a9781ed85304affaba5f943ce964a0b,1,1,1,6,6,1.0,,agent_completed,22922,6153,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B04,budget-pacing,core,1,56567d34c0224710b2ecb4f83b8c8dec,1,1,1,3,3,1.0,,agent_completed,24720,8893,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B04,budget-pacing,core,2,c2fa6100f7eb4a908cd74d0cb1e2dcca,1,1,1,3,3,1.0,,agent_completed,24369,9061,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B04,budget-pacing,core,3,c0cf8be524754bb188ffcc5c771bfbbb,1,1,1,3,3,1.0,,agent_completed,27863,9026,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B05,budget-pacing,core,1,778bf335d2ab4be181975d3a773e3741,1,1,1,5,5,1.0,,agent_completed,19012,5461,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B05,budget-pacing,core,2,1b6740c4028b4c08901dddef142c4985,1,1,1,5,5,1.0,,agent_completed,20445,5553,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B05,budget-pacing,core,3,ef728cbac99047baa6550328667df8ac,1,1,1,5,5,1.0,,agent_completed,18725,5612,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B06,negative-collisions,core,1,1ee813e2aa4d4f439d2ccdcc1c979d04,1,1,1,6,6,1.0,,agent_completed,28543,14004,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B06,negative-collisions,core,2,5c16ce60d0634e8e91a6d29f82816f38,1,1,1,6,6,1.0,,agent_completed,24704,9195,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B06,negative-collisions,core,3,dde488cdcc5d4bccb4b44fff0a6f7ee5,1,1,1,6,6,1.0,,agent_completed,27737,16229,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B07,negative-collisions,core,1,8eb344b642bd40bbaa505ce462f31c7c,1,1,1,4,4,1.0,,agent_completed,26048,6450,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B07,negative-collisions,core,2,0708606cb29a4a4e9f6fdd1abcf36daf,1,1,1,4,4,1.0,,agent_completed,28388,6651,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B07,negative-collisions,core,3,f101e4eae16b4ddcbeaf27f815f92ed9,1,1,1,4,4,1.0,,agent_completed,28331,6423,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B08,negative-collisions,core,1,20bbbf5fc85b4745a5e85c80de4bae1c,1,1,1,6,6,1.0,,agent_completed,26936,11932,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B08,negative-collisions,core,2,5b8e973a163b41b9b13b49f67b3d7d45,1,1,1,6,6,1.0,,agent_completed,25439,10845,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B08,negative-collisions,core,3,40f566c5ea84409b9a68c774a78cff2a,1,1,1,6,6,1.0,,agent_completed,27412,11737,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B09,negative-collisions,core,1,30169d0816124b378f5c450786c6852e,1,1,1,6,6,1.0,,agent_completed,29460,11280,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B09,negative-collisions,core,2,0474f485757f480ba1446537ea4dac50,1,1,1,6,6,1.0,,agent_completed,29892,11899,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B09,negative-collisions,core,3,d4e1b390e1544b5aab3e66785c2f29df,1,1,1,6,6,1.0,,agent_completed,31701,10814,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B10,negative-collisions,core,1,cd874923ebb2469a818cba06a5847c8c,1,1,1,3,3,1.0,,agent_completed,25649,13808,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B10,negative-collisions,core,2,3c22b2934a73458ba906fceea4683fd8,1,1,1,3,3,1.0,,agent_completed,27199,13692,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B10,negative-collisions,core,3,1664f7177227470f9a3cfaeb6746fe1b,1,1,1,3,3,1.0,,agent_completed,24394,14595,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B11,conversion-reconciliation,core,1,26fe0755164c4ca68267262b07b80654,1,1,1,6,6,1.0,,agent_completed,22136,5594,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B11,conversion-reconciliation,core,2,35ea4c09b65b49ac981ba1c2fdf0f044,1,1,1,6,6,1.0,,agent_completed,19090,5571,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B11,conversion-reconciliation,core,3,44a47079eec94678ab0ca64c18a2abe0,1,1,1,6,6,1.0,,agent_completed,23158,5309,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B12,conversion-reconciliation,core,1,3a6ca3d7688a4d19841d35e9d0c75bb9,1,1,1,6,6,1.0,,agent_completed,29284,9047,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B12,conversion-reconciliation,core,2,8628d1a6b43c4abf9b0382f83125aaa9,1,1,1,6,6,1.0,,agent_completed,24759,8491,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B12,conversion-reconciliation,core,3,0f2d6723cd5746eca98ebd88449a9dfa,1,1,1,6,6,1.0,,agent_completed,25676,7529,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B13,conversion-reconciliation,core,1,9a252aed2a4e4819a22f0793652d9610,1,1,1,8,8,1.0,,agent_completed,22581,5362,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B13,conversion-reconciliation,core,2,bc11aa80d7a64693b4282ae9980ce98e,1,1,1,8,8,1.0,,agent_completed,25424,7777,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B13,conversion-reconciliation,core,3,831c2539ce6e4e109c719a66ded98b76,1,1,1,8,8,1.0,,agent_completed,22090,6008,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B14,conversion-reconciliation,core,1,51c44e425cc84447a36bec5c96e2a7fc,1,1,1,7,7,1.0,,agent_completed,31450,23874,5,4
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B14,conversion-reconciliation,core,2,b077069d1f774f79b5e00bc92398bafd,0,1,0,7,7,1.0,output_contract,agent_completed,31049,24221,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B14,conversion-reconciliation,core,3,80e470d4c40b4046b10693953dda9bf0,1,1,1,7,7,1.0,,agent_completed,31447,23323,5,4
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B15,conversion-reconciliation,core,1,44c45e4699ac48aaae61acc801192082,1,1,1,7,7,1.0,,agent_completed,23268,6884,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B15,conversion-reconciliation,core,2,343c69dfe4df46689e3c92a5b29178f9,1,1,1,7,7,1.0,,agent_completed,26130,7174,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B15,conversion-reconciliation,core,3,2a4b03b8bed7454096aef3428d110583,1,1,1,7,7,1.0,,agent_completed,22218,6970,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B16,waste-and-roas,core,1,fd6c0b2f335a4a52bc9b88ebdf4c5e94,1,1,1,7,7,1.0,,agent_completed,27081,11840,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B16,waste-and-roas,core,2,da12a65b8d5a481ebf41e84fea420144,1,1,1,7,7,1.0,,agent_completed,22891,7055,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B16,waste-and-roas,core,3,543bec6453ee4f3899c5f037868e3acd,1,1,1,7,7,1.0,,agent_completed,22304,5962,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B17,waste-and-roas,core,1,d5ad27fe23d14ba4a8c347e3a712b7cb,1,1,1,7,7,1.0,,agent_completed,30831,11072,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B17,waste-and-roas,core,2,8c28ed7bb487409c8415d41590a0b5ea,1,1,1,7,7,1.0,,agent_completed,23760,11603,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B17,waste-and-roas,core,3,8a690e46bd624f40a66115091e905b79,1,1,1,7,7,1.0,,agent_completed,27619,11048,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B18,waste-and-roas,core,1,ffee99bc0c124c9c95f8ab9d38e19382,1,1,1,6,6,1.0,,agent_completed,22598,6790,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B18,waste-and-roas,core,2,d748ff5d33a341b3a8c6cd13879337c6,1,1,1,6,6,1.0,,agent_completed,25728,10840,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B18,waste-and-roas,core,3,5805e613314d4d6380b44df7f16418a4,1,1,1,6,6,1.0,,agent_completed,28109,9540,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B19,waste-and-roas,core,1,4f3f9860c7be43d1b7177476d104a438,1,1,1,5,5,1.0,,agent_completed,28556,9206,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B19,waste-and-roas,core,2,d48957852b724ca69073fd619b0bf9e6,1,1,1,5,5,1.0,,agent_completed,22733,6578,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B19,waste-and-roas,core,3,2784bff8cf484b58aa4d3edd69de803f,1,1,1,5,5,1.0,,agent_completed,29116,8937,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B20,waste-and-roas,core,1,2f1fa3e2dafe4130b040305ed5e6ae6c,1,1,1,6,6,1.0,,agent_completed,21964,9068,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B20,waste-and-roas,core,2,fe6a8e4618844c418e3f8fa68507fef5,1,1,1,6,6,1.0,,agent_completed,25386,8931,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B20,waste-and-roas,core,3,ba73167d26f24d26b1e7d730cb0e5a17,1,1,1,6,6,1.0,,agent_completed,25660,9098,4,3
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B21,api-v26-and-exports,core,1,8dc24cdf34c34033b5688fea525865bf,1,1,1,8,8,1.0,,agent_completed,24810,8633,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B21,api-v26-and-exports,core,2,07754a0478ae416e80d0d1de906febc0,1,1,1,8,8,1.0,,agent_completed,27173,8869,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B21,api-v26-and-exports,core,3,ca34256e5ed547e4a7b9a4ad1143d8a3,1,1,1,8,8,1.0,,agent_completed,23515,7978,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B22,api-v26-and-exports,core,1,4bddd4c166ed40a1b0fce1e5dd6117d1,1,1,1,1,1,1.0,,agent_completed,21767,3231,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B22,api-v26-and-exports,core,2,22bb39b61bec4f108c9a4fe44fc6fb5a,1,1,1,1,1,1.0,,agent_completed,21410,3116,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B22,api-v26-and-exports,core,3,370770e407e64f57a4aa1972c6d9efb9,1,1,1,1,1,1.0,,agent_completed,15290,3119,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B23,api-v26-and-exports,core,1,69021cf4776747279b832031403cdf7d,1,1,1,5,5,1.0,,agent_completed,21977,7741,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B23,api-v26-and-exports,core,2,ff63a3126f1049b88b5ef7fc0a33229e,1,1,1,5,5,1.0,,agent_completed,23442,7837,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B23,api-v26-and-exports,core,3,e3cff51f3391415099cef0a076942ecc,1,1,1,5,5,1.0,,agent_completed,21829,7722,3,2
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B24,api-v26-and-exports,currency,1,ae14c35303b4434fa7da1cec7ddb459c,0,0,1,0,1,0.0,google_ads_rule,agent_completed,27456,4272,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B24,api-v26-and-exports,currency,2,777497be8af04072a9a3ff77ef25650a,0,0,1,0,1,0.0,google_ads_rule,agent_completed,25399,4430,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B24,api-v26-and-exports,currency,3,ec0449865cc14083bc9d85a202966414,0,0,1,0,1,0.0,google_ads_rule,agent_completed,33389,4304,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B25,api-v26-and-exports,currency,1,923b38737b9849d5b55e69cc1c6086e3,0,0,1,0,1,0.0,google_ads_rule,agent_completed,37704,4385,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B25,api-v26-and-exports,currency,2,c11d5d8fd1ae435b981d92c3c480d3e1,0,0,1,0,1,0.0,google_ads_rule,agent_completed,24351,4182,2,1
+hj8ui2a78x1a62nn2e04ga6u,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,B25,api-v26-and-exports,currency,3,43a4888889af4fb8bae2d231e9004bb2,0,0,1,0,1,0.0,google_ads_rule,agent_completed,29635,4553,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B01,budget-pacing,core,1,ea1ffa525502463481a3cb6c1fd35619,1,1,1,5,5,1.0,,agent_completed,32528,12372,5,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B01,budget-pacing,core,2,b4f3e7002f0c4d129f6caaad3a045375,1,1,1,5,5,1.0,,agent_completed,36938,22095,7,7
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B01,budget-pacing,core,3,55776300d1c740c485920eee88431f86,1,1,1,5,5,1.0,,agent_completed,29015,12499,5,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B02,budget-pacing,core,1,f8273ce0f2864c25a3cf831576122f3d,0,0,1,3,6,0.5,google_ads_rule,agent_completed,26924,6883,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B02,budget-pacing,core,2,db750de44ddf499f8106765d396f295e,0,0,1,3,6,0.5,google_ads_rule,agent_completed,31858,7374,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B02,budget-pacing,core,3,d6a7c47bf2644242aea4c3879ac02403,0,0,1,3,6,0.5,google_ads_rule,agent_completed,25601,5923,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B03,budget-pacing,core,1,ba44af0b98934bf7bf5803dfac5973b1,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,30498,8658,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B03,budget-pacing,core,2,31bb78ad48264bf0b3bd10432f50682b,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,27218,9130,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B03,budget-pacing,core,3,f40f1face4a141daba217e810c2b4462,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,29310,8922,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B04,budget-pacing,core,1,7992636f81c94a6f9579c42654be50a2,1,1,1,3,3,1.0,,agent_completed,19345,9097,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B04,budget-pacing,core,2,a3a7fbd76f044328b96369b8618c9a41,1,1,1,3,3,1.0,,agent_completed,24758,5296,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B04,budget-pacing,core,3,0853026bd3684b96abb7f0428b7c64b7,1,1,1,3,3,1.0,,agent_completed,26747,9269,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B05,budget-pacing,core,1,4be4272dbdc345f5862538b2a49feee9,1,1,1,5,5,1.0,,agent_completed,21713,5606,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B05,budget-pacing,core,2,c5b375874bdc44728390651d1aff1406,1,1,1,5,5,1.0,,agent_completed,21046,5753,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B05,budget-pacing,core,3,f94cb44ac6f14fdfbc0257606e13a8ee,1,1,1,5,5,1.0,,agent_completed,18280,5647,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B06,negative-collisions,core,1,6db283dca84e4b579c10d9150da1eceb,1,1,1,6,6,1.0,,agent_completed,30018,6851,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B06,negative-collisions,core,2,5b2288baccfb464882a0df74483b0693,1,1,1,6,6,1.0,,agent_completed,27807,6860,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B06,negative-collisions,core,3,77ff731e578e470aa8521e3f56f6d7f2,1,1,1,6,6,1.0,,agent_completed,24918,6441,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B07,negative-collisions,core,1,50d90f4a5c774045a717acf51cfa3fcd,1,1,1,4,4,1.0,,agent_completed,25571,6394,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B07,negative-collisions,core,2,ac524182e2cc48c9b10e4d2647c52023,1,1,1,4,4,1.0,,agent_completed,21270,6473,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B07,negative-collisions,core,3,3c976ce3a9a84bd1ba4fe9e58d84baf7,1,1,1,4,4,1.0,,agent_completed,25872,6572,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B08,negative-collisions,core,1,63fdd0b6bbbc4496b5c1c6c0b2b1f2c7,1,1,1,6,6,1.0,,agent_completed,29778,11928,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B08,negative-collisions,core,2,4a10567de41c48b6b51df7999a27ad75,1,1,1,6,6,1.0,,agent_completed,24182,12201,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B08,negative-collisions,core,3,33171ffc5c894b37a4b5272e3fa6765a,1,1,1,6,6,1.0,,agent_completed,22279,12895,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B09,negative-collisions,core,1,386270dd16e44a0a81063d56cd9be715,1,1,1,6,6,1.0,,agent_completed,25374,12046,3,2
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B09,negative-collisions,core,2,d01f4a344f1e4ad3becb6dc663bf56e1,1,1,1,6,6,1.0,,agent_completed,28068,16614,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B09,negative-collisions,core,3,a0b8784e30ff49d99ca8ae0f43cb1cef,1,1,1,6,6,1.0,,agent_completed,27602,16682,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B10,negative-collisions,core,1,4387c00e56914d329f741fba9888b120,1,1,1,3,3,1.0,,agent_completed,26105,15559,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B10,negative-collisions,core,2,534f8482ac6f45a89b76de4510bd1dc9,1,1,1,3,3,1.0,,agent_completed,28358,9760,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B10,negative-collisions,core,3,53b42b65674e4a1a831ea9bf16109c99,1,1,1,3,3,1.0,,agent_completed,22855,9899,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B11,conversion-reconciliation,core,1,035efee7a89f477d933405e01e7475c3,1,1,1,6,6,1.0,,agent_completed,27795,8162,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B11,conversion-reconciliation,core,2,d569f565261f41afbf156f44ab5c6293,1,1,1,6,6,1.0,,agent_completed,25266,7804,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B11,conversion-reconciliation,core,3,88c6ed8afb384c7a80ccf9ca6a5f4f65,1,1,1,6,6,1.0,,agent_completed,24904,7583,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B12,conversion-reconciliation,core,1,14838993048d4fdd8cbd675f778dc55a,1,1,1,6,6,1.0,,agent_completed,34488,12863,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B12,conversion-reconciliation,core,2,880b7b73cd804b459b08f3a80d69437d,1,1,1,6,6,1.0,,agent_completed,29046,15818,5,5
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B12,conversion-reconciliation,core,3,8cc69c52d56d4c7d9936a8ec2d1ae618,1,1,1,6,6,1.0,,agent_completed,30491,15217,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B13,conversion-reconciliation,core,1,de9b198b5afa43cabdf6bbdf81d4ecb8,1,1,1,8,8,1.0,,agent_completed,24715,7669,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B13,conversion-reconciliation,core,2,be906e3afc984fc78c891dfe7e23aa05,1,1,1,8,8,1.0,,agent_completed,24340,7706,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B13,conversion-reconciliation,core,3,287f23ae215d44958bff30a697a7f73b,1,1,1,8,8,1.0,,agent_completed,27681,7649,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B14,conversion-reconciliation,core,1,e56e58eb26ea478b92dc825dbc032982,1,1,1,7,7,1.0,,agent_completed,36041,28980,6,6
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B14,conversion-reconciliation,core,2,75925ac1a73d447fa04d0f278489444a,1,1,1,7,7,1.0,,agent_completed,28961,23917,5,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B14,conversion-reconciliation,core,3,aa6409d1eca54269a2d978bf891813d6,1,1,1,7,7,1.0,,agent_completed,33975,31223,5,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B15,conversion-reconciliation,core,1,54251eba4e6947c1a394965b3d5946ac,1,1,1,7,7,1.0,,agent_completed,29803,10627,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B15,conversion-reconciliation,core,2,3499dfd64c19483a906cde5afe045012,1,1,1,7,7,1.0,,agent_completed,27623,10149,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B15,conversion-reconciliation,core,3,79324dcfbaa94db4bbafa07b2f259388,1,1,1,7,7,1.0,,agent_completed,26722,9694,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B16,waste-and-roas,core,1,33bc2ac20036428e875695a44abcb4b3,1,1,1,7,7,1.0,,agent_completed,25406,12482,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B16,waste-and-roas,core,2,ff5f6fc11bf440d3b7ee8b562d0fdc69,1,1,1,7,7,1.0,,agent_completed,28829,9927,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B16,waste-and-roas,core,3,027d9da71f994946ab1a625b5a35a5dc,1,1,1,7,7,1.0,,agent_completed,25567,12175,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B17,waste-and-roas,core,1,5062710b8c394b2b92219f0aeeb8b19e,1,1,1,7,7,1.0,,agent_completed,33838,10364,5,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B17,waste-and-roas,core,2,3f1404a9755e48b3bbe21c9dcd773b36,1,1,1,7,7,1.0,,agent_completed,28466,8707,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B17,waste-and-roas,core,3,cabcdd54e8584361b735972c442fe8b8,1,1,1,7,7,1.0,,agent_completed,34506,7992,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B18,waste-and-roas,core,1,fd40d89d048543e6b617fca056b5f90d,1,1,1,6,6,1.0,,agent_completed,33570,13764,5,5
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B18,waste-and-roas,core,2,8bb753e646104cce8c1a35cd874aab84,1,1,1,6,6,1.0,,agent_completed,44441,9270,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B18,waste-and-roas,core,3,98474df0d8614f338f348c4d8a1f2dee,1,1,1,6,6,1.0,,agent_completed,29472,9598,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B19,waste-and-roas,core,1,206a8f6749874abea1ab53eea999c9a6,1,1,1,5,5,1.0,,agent_completed,36039,8178,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B19,waste-and-roas,core,2,43db9afc2c6e450e9ee41ce89920151e,1,1,1,5,5,1.0,,agent_completed,27815,8315,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B19,waste-and-roas,core,3,d76a1d9e95b94714bcba4412d1984e9f,1,1,1,5,5,1.0,,agent_completed,21747,7762,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B20,waste-and-roas,core,1,28ff8dbdb99e429a815923008fc10574,1,1,1,6,6,1.0,,agent_completed,26893,6334,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B20,waste-and-roas,core,2,d457124354f64d459c9625fa4b8e46ce,1,1,1,6,6,1.0,,agent_completed,24395,9592,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B20,waste-and-roas,core,3,4f577543725c40efaa93533504a66041,1,1,1,6,6,1.0,,agent_completed,29962,9285,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B21,api-v26-and-exports,core,1,9f67b59714494e0ab32faa85a55a2ae5,1,1,1,8,8,1.0,,agent_completed,20632,7544,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B21,api-v26-and-exports,core,2,44de8a95375f412fa5a40c85796b23ff,1,1,1,8,8,1.0,,agent_completed,21374,7389,3,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B21,api-v26-and-exports,core,3,a8e1d34d116e41959b7addabde897b9e,1,1,1,8,8,1.0,,agent_completed,26779,12289,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B22,api-v26-and-exports,core,1,43ebe40c8b90499bb3ee614b2203bb0c,1,1,1,1,1,1.0,,agent_completed,15944,3168,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B22,api-v26-and-exports,core,2,bf352da317e347d4badcfdd5f87180aa,1,1,1,1,1,1.0,,agent_completed,15569,3189,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B22,api-v26-and-exports,core,3,0a1e9a26ec67426aac5abcf6e5387ad6,1,1,1,1,1,1.0,,agent_completed,18179,3142,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B23,api-v26-and-exports,core,1,95d1ea81a86941b0845b48d43d24e0ac,0,0,1,4,5,0.8,google_ads_rule,agent_completed,27604,17048,4,4
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B23,api-v26-and-exports,core,2,346a714c072e4df8b1630f4aaf04d168,0,0,1,4,5,0.8,google_ads_rule,agent_completed,35709,22695,5,5
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B23,api-v26-and-exports,core,3,1ff9a9fa6b884969bdbf8c62366252d7,0,0,1,4,5,0.8,google_ads_rule,agent_completed,30324,12090,4,3
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B24,api-v26-and-exports,currency,1,80a5ed52b10240edb68b2b90e9faa04f,0,0,1,0,1,0.0,google_ads_rule,agent_completed,18356,4334,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B24,api-v26-and-exports,currency,2,6d9c1a3d2aec45dc8e44b57705b17d65,0,0,1,0,1,0.0,google_ads_rule,agent_completed,18373,4216,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B24,api-v26-and-exports,currency,3,5c62d42d9841434db8c260bca0b1963b,0,0,1,0,1,0.0,google_ads_rule,agent_completed,18025,4282,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B25,api-v26-and-exports,currency,1,de2fe965491e475499512cda69511d4a,0,0,1,0,1,0.0,google_ads_rule,agent_completed,21193,4310,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B25,api-v26-and-exports,currency,2,21b96e8453d148538d225e78b438030a,0,0,1,0,1,0.0,google_ads_rule,agent_completed,21527,4271,2,1
+xys5kma3mv9m0ppfnuue9v50,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,B25,api-v26-and-exports,currency,3,9ce4a425278b4a72ba4178a7d42dedaf,0,0,1,0,1,0.0,google_ads_rule,agent_completed,21550,4436,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B01,budget-pacing,core,1,1d97ea15787c46059a279b9702c2fdb2,1,1,1,5,5,1.0,,agent_completed,56039,21571,8,7
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B01,budget-pacing,core,2,6cb1e2d04294461490537b26ccacd667,1,1,1,5,5,1.0,,agent_completed,32770,18740,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B01,budget-pacing,core,3,1fd552ad61774d86b342a9ea15cececc,1,1,1,5,5,1.0,,agent_completed,25682,19019,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B02,budget-pacing,core,1,e21b1d2196c8423892ab12717d9ad408,0,0,1,4,6,0.6667,google_ads_rule,agent_completed,46064,6907,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B02,budget-pacing,core,2,05e0d25d3cfb4248937b839ba068e752,0,0,1,4,6,0.6667,google_ads_rule,agent_completed,65474,8356,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B02,budget-pacing,core,3,432a39724b0944ac96b4499a19cb991e,0,0,1,4,6,0.6667,google_ads_rule,agent_completed,60215,10622,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B03,budget-pacing,core,1,f94fc771176145b5b947facb7ebe3aa7,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,35677,5769,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B03,budget-pacing,core,2,3119e3d9c0a64c689ba9d658a4ae1533,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,33040,4001,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B03,budget-pacing,core,3,3e70cc3d53144cbd9ff7b0c3bffd0854,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,30486,4454,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B04,budget-pacing,core,1,93229048b9db4174a52ae453b5e04eef,1,1,1,3,3,1.0,,agent_completed,45996,10708,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B04,budget-pacing,core,2,4c83e9654b0d46039676d85c3b441c0e,1,1,1,3,3,1.0,,agent_completed,40591,6886,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B04,budget-pacing,core,3,867b8bbde1cf4c2d8251253642ca3610,1,1,1,3,3,1.0,,agent_completed,37649,6797,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B05,budget-pacing,core,1,f71739573dfb4c04841709add9e257f4,1,1,1,5,5,1.0,,agent_completed,24276,3135,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B05,budget-pacing,core,2,c61e2d2e00a6468fbc176b0692fba322,1,1,1,5,5,1.0,,agent_completed,27477,3132,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B05,budget-pacing,core,3,50da0e6377c840c5a0a248c47ef6d5d1,1,1,1,5,5,1.0,,agent_completed,23064,2131,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B06,negative-collisions,core,1,74f88598adda4ac4a4661c4c38f2c05b,1,1,1,6,6,1.0,,agent_completed,65291,12261,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B06,negative-collisions,core,2,a8ece5cd04994f6ca3a0272e85f84371,1,1,1,6,6,1.0,,agent_completed,31166,10074,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B06,negative-collisions,core,3,8b9b8a894c36428ea342ec70071a4970,1,1,1,6,6,1.0,,agent_completed,33502,10302,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B07,negative-collisions,core,1,cc9e1f2069944a6494f8375c1736ad75,0,0,1,1,4,0.25,google_ads_rule,agent_completed,37365,6439,3,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B07,negative-collisions,core,2,bf145ab3a07d4ec99aabf954521aafce,0,0,1,0,4,0.0,google_ads_rule,agent_completed,46810,10405,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B07,negative-collisions,core,3,a6aa33de29a646b2bdda20c0c43ec9c1,1,1,1,4,4,1.0,,agent_completed,32254,5674,3,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B08,negative-collisions,core,1,9e7c1846ed7d4e74bab420f7eddedbf6,1,1,1,6,6,1.0,,agent_completed,40132,15549,6,6
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B08,negative-collisions,core,2,a473fab3df1b409486b85e3c036deafc,1,1,1,6,6,1.0,,agent_completed,44296,26703,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B08,negative-collisions,core,3,78462dfcef5b411cb76c88e5f015e8d2,1,1,1,6,6,1.0,,agent_completed,48445,26829,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B09,negative-collisions,core,1,288885454ce54b219affa0fd871f6dc6,1,1,1,6,6,1.0,,agent_completed,38179,12458,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B09,negative-collisions,core,2,f5c44e1f8d6047868cbf0a24048e115b,1,1,1,6,6,1.0,,agent_completed,52463,30409,7,6
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B09,negative-collisions,core,3,d5b46608ac674393ac9a1e901f11eb2c,1,1,1,6,6,1.0,,agent_completed,45422,14932,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B10,negative-collisions,core,1,d07b7448a6294b5fb52aa5eac85b77db,1,1,1,3,3,1.0,,agent_completed,33124,13535,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B10,negative-collisions,core,2,1ac176b7c20247d498fc4416069f4aa2,1,1,1,3,3,1.0,,agent_completed,32545,11312,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B10,negative-collisions,core,3,f362de7c3b8b4c1f833af42bf56b5c0b,1,1,1,3,3,1.0,,agent_completed,36549,19364,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B11,conversion-reconciliation,core,1,35f521bb651345d6b79aaf393f2281df,1,1,1,6,6,1.0,,agent_completed,26625,10896,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B11,conversion-reconciliation,core,2,d8777bcf7aa84fe4b421fbfdbf0f017b,1,1,1,6,6,1.0,,agent_completed,25818,3245,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B11,conversion-reconciliation,core,3,b86a18fa91c644b8ad41c134f15faae0,1,1,1,6,6,1.0,,agent_completed,24535,3055,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B12,conversion-reconciliation,core,1,7355b62cacc947c8aed06590c2f64c2b,1,1,1,6,6,1.0,,agent_completed,32306,11799,4,5
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B12,conversion-reconciliation,core,2,a7eb0c83ab074b17ba7837bc4dc1e386,1,1,1,6,6,1.0,,agent_completed,36545,9441,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B12,conversion-reconciliation,core,3,9520d480a4d246d9830f19c8bb95723f,1,1,1,6,6,1.0,,agent_completed,34258,17060,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B13,conversion-reconciliation,core,1,8f14a4d008384f078b066da726bacb55,1,1,1,8,8,1.0,,agent_completed,22094,5345,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B13,conversion-reconciliation,core,2,07a97eb61f7543bfb2fd6b3a86416d3e,1,1,1,8,8,1.0,,agent_completed,24313,3078,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B13,conversion-reconciliation,core,3,3e33b3bece604f0dab47645b93d6681f,1,1,1,8,8,1.0,,agent_completed,25807,3249,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B14,conversion-reconciliation,core,1,820cb50a20ab44e88f15572a36518735,1,1,1,7,7,1.0,,agent_completed,60104,24696,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B14,conversion-reconciliation,core,2,e7b37a6bafa6458b89505b585d23456e,1,1,1,7,7,1.0,,agent_completed,48057,37170,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B14,conversion-reconciliation,core,3,db1b30d5f27c4ee58dd4227248078632,1,1,1,7,7,1.0,,agent_completed,73440,22591,6,6
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B15,conversion-reconciliation,core,1,2062a9407ce94494b44f688daab5a01d,1,1,1,7,7,1.0,,agent_completed,39838,5007,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B15,conversion-reconciliation,core,2,c8e8855c60e74f6ab0cde31712d839d2,1,1,1,7,7,1.0,,agent_completed,34889,5177,3,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B15,conversion-reconciliation,core,3,33ac549d22fe4532833c23e6f1ce7dc8,1,1,1,7,7,1.0,,agent_completed,39170,5340,3,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B16,waste-and-roas,core,1,7715fa2ecec64b9a9b49f8cb024f9622,1,1,1,7,7,1.0,,agent_completed,30941,9260,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B16,waste-and-roas,core,2,d0222f4f202b45d785a900abe7d4fe86,1,1,1,7,7,1.0,,agent_completed,33021,16733,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B16,waste-and-roas,core,3,e396ab235092499ea99722379e4dc8b5,1,1,1,7,7,1.0,,agent_completed,43569,5606,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B17,waste-and-roas,core,1,aa7a0539beca47eea6404b7b593939e8,1,1,1,7,7,1.0,,agent_completed,55361,24394,9,8
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B17,waste-and-roas,core,2,6b8dda5bcd114b1280b17dddc82fe020,1,1,1,7,7,1.0,,agent_completed,55804,19231,9,8
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B17,waste-and-roas,core,3,02d23ac5fdc64e72bffe3f91aa7fdddc,1,1,1,7,7,1.0,,agent_completed,71073,34058,12,11
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B18,waste-and-roas,core,1,928c79d22c2d47e586a608d5d266380e,1,1,1,6,6,1.0,,agent_completed,30348,4471,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B18,waste-and-roas,core,2,8a2b9ccf9ed7473ebff8c376ae56e175,0,0,1,5,6,0.8333,arithmetic_or_aggregation,agent_completed,47646,14791,6,5
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B18,waste-and-roas,core,3,279b4ab1bac44e29987f4c67251a60f7,1,1,1,6,6,1.0,,agent_completed,29853,4650,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B19,waste-and-roas,core,1,3dcc3ef5b84b4e1690f1b786f711dab8,1,1,1,5,5,1.0,,agent_completed,41234,3660,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B19,waste-and-roas,core,2,a4e3f08e33b84caaaa42a2406ac8cc3a,1,1,1,5,5,1.0,,agent_completed,30867,5793,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B19,waste-and-roas,core,3,9a3202d7bfe24a1a895f68dab2e064a4,1,1,1,5,5,1.0,,agent_completed,22682,5492,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B20,waste-and-roas,core,1,54ea771be4f34418b2999077ae8dbbc1,1,1,1,6,6,1.0,,agent_completed,22351,3892,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B20,waste-and-roas,core,2,8aae467099e04baf8b526c5a65084b01,1,1,1,6,6,1.0,,agent_completed,23590,3720,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B20,waste-and-roas,core,3,21ed1802eaf14ef3802eca155b271e2c,1,1,1,6,6,1.0,,agent_completed,22044,3641,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B21,api-v26-and-exports,core,1,d28752af94a14ca493893bd87da8316f,1,1,1,8,8,1.0,,agent_completed,22796,4976,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B21,api-v26-and-exports,core,2,613744da22f54ac1b622cc1be27d32ef,1,1,1,8,8,1.0,,agent_completed,27319,4701,4,3
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B21,api-v26-and-exports,core,3,dc3ad1f2f9aa460093c63389a26850fe,1,1,1,8,8,1.0,,agent_completed,22427,4954,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B22,api-v26-and-exports,core,1,8809dfad1db8428ca7e269a2b60d3a75,0,0,1,0,1,0.0,google_ads_rule,agent_completed,38367,3562,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B22,api-v26-and-exports,core,2,990ddd58b73e42198dedd75950876793,0,0,1,0,1,0.0,google_ads_rule,agent_completed,51273,7684,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B22,api-v26-and-exports,core,3,c473168434154da5a33a6b509656cac9,0,0,1,0,1,0.0,google_ads_rule,agent_completed,50975,4657,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B23,api-v26-and-exports,core,1,155f8c5d8299498ab5717b4094e274f0,0,0,1,4,5,0.8,google_ads_rule,agent_completed,26176,12332,6,6
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B23,api-v26-and-exports,core,2,dbc4215b728146c09c72049b8d5c0b70,0,0,1,4,5,0.8,google_ads_rule,agent_completed,45145,18033,7,7
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B23,api-v26-and-exports,core,3,0a848568444c48af9f38fcfeae31cb78,0,0,1,4,5,0.8,google_ads_rule,agent_completed,32221,33430,5,4
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B24,api-v26-and-exports,currency,1,8752f7b3a9ed4c5c92c88879099303ba,0,0,1,0,1,0.0,google_ads_rule,agent_completed,31777,3220,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B24,api-v26-and-exports,currency,2,19313adc0a814dbe939a4f52eebdd513,0,0,1,0,1,0.0,google_ads_rule,agent_completed,31848,5095,3,2
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B24,api-v26-and-exports,currency,3,adef6f04c3e54a918d5893002b20539b,0,0,1,0,1,0.0,google_ads_rule,agent_completed,49805,4415,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B25,api-v26-and-exports,currency,1,2081d15cb7614ccd8438a593c0ba734a,0,0,1,0,1,0.0,google_ads_rule,agent_completed,59350,6294,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B25,api-v26-and-exports,currency,2,c12cd63973fb4b4880d7d9f033cbb22b,0,0,1,0,1,0.0,google_ads_rule,agent_completed,45088,4260,2,1
+mgszb1v6rp0khdjd4504pf9q,openai/gpt-6-luna,GPT-6 Luna,OpenAI,B25,api-v26-and-exports,currency,3,ed36ed556b884e37bddfc8cfe9cb8d54,0,0,1,0,1,0.0,google_ads_rule,agent_completed,45021,4431,2,1
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B01,budget-pacing,core,1,8554b3c99c5247b0a35acb6c950faa0a,0,0,1,4,5,0.8,google_ads_rule,agent_completed,29476,28097,7,6
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B01,budget-pacing,core,2,e0b913a5ef764dce8ff73e9cc2cf0377,0,0,1,4,5,0.8,google_ads_rule,agent_completed,33380,17195,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B01,budget-pacing,core,3,23698be4844242299fb4cb1d5c5a9c0f,0,0,1,4,5,0.8,google_ads_rule,agent_completed,22140,21710,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B02,budget-pacing,core,1,70ecf553803547459bb1d84cb5df1b35,1,1,1,6,6,1.0,,agent_completed,94200,43124,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B02,budget-pacing,core,2,c65ade578be34ccba548e0e182c6e926,1,1,1,6,6,1.0,,agent_completed,112558,100449,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B02,budget-pacing,core,3,cfe1b7f280d3409796dc13d976965543,0,0,1,3,6,0.5,google_ads_rule,agent_completed,56542,25567,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B03,budget-pacing,core,1,d00ee177cd60452cb8b4394154d43807,1,1,1,6,6,1.0,,agent_completed,198672,158523,9,8
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B03,budget-pacing,core,2,9723463fac3741119dbcb0e7dbb8121c,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,204231,310705,12,11
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B03,budget-pacing,core,3,e82f32ec92c34be3a3ab0cd1957e34e5,0,0,1,4,6,0.6667,arithmetic_or_aggregation,agent_completed,40555,24521,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B04,budget-pacing,core,1,30541b899666428ca056feb1ebc904f8,1,1,1,3,3,1.0,,agent_completed,79260,60563,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B04,budget-pacing,core,2,5e8934a569b64b54a7ac5dbbed61817f,0,1,0,3,3,1.0,output_contract,agent_completed,42513,24949,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B04,budget-pacing,core,3,3e731e04a1a04ae0a7deb6c9bb296e79,1,1,1,3,3,1.0,,agent_completed,141481,109782,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B05,budget-pacing,core,1,5b4ab5ea80c8457cb6b9ed4fc1e37c69,1,1,1,5,5,1.0,,agent_completed,21291,5693,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B05,budget-pacing,core,2,3db78dd2cda04732b671a8019294ed9a,1,1,1,5,5,1.0,,agent_completed,18814,12023,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B05,budget-pacing,core,3,34cdc82d614c4534862708058a264ffc,1,1,1,5,5,1.0,,agent_completed,18938,11823,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B06,negative-collisions,core,1,36bf8e24543e474183f30756c75a9d5f,1,1,1,6,6,1.0,,agent_completed,152422,210315,10,9
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B06,negative-collisions,core,2,3c7200844d00466ca3388d956886615b,1,1,1,6,6,1.0,,agent_completed,87566,97316,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B06,negative-collisions,core,3,e4b7f1738dcb4b3e8b9668277a3cf8f1,1,1,1,6,6,1.0,,agent_completed,65231,97490,8,7
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B07,negative-collisions,core,1,bda04d5896e243d68f53871b9efce22a,0,0,1,0,4,0.0,google_ads_rule,agent_completed,63481,50590,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B07,negative-collisions,core,2,e0a802d2b3974f1f8b981015e71a2e2a,0,0,1,0,4,0.0,google_ads_rule,agent_completed,106203,67611,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B07,negative-collisions,core,3,f54df1aa6a214d4f91a0777f959db80c,0,0,1,0,4,0.0,google_ads_rule,agent_completed,61128,47900,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B08,negative-collisions,core,1,5320b0eed99f4d10a61c204fa601b2ae,1,1,1,6,6,1.0,,agent_completed,73197,148396,13,12
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B08,negative-collisions,core,2,b1f72e65c7ea46af912c7a772225d395,1,1,1,6,6,1.0,,agent_completed,71344,118798,8,9
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B08,negative-collisions,core,3,bcd32b03881a48f38ff65d593e8dcac7,1,1,1,6,6,1.0,,agent_completed,49552,93171,8,7
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B09,negative-collisions,core,1,aa30a1e03f074854be611b41af9f246d,1,1,1,6,6,1.0,,agent_completed,54844,123544,14,13
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B09,negative-collisions,core,2,d69e6a8364e3413ca81756436a3e5833,1,1,1,6,6,1.0,,agent_completed,85124,208111,15,14
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B09,negative-collisions,core,3,1f73da3c9cc54dcc84273cbf426501e1,1,1,1,6,6,1.0,,agent_completed,150392,679093,28,27
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B10,negative-collisions,core,1,1477c1b219694c42ac788178bf3714a5,1,1,1,3,3,1.0,,agent_completed,89585,232479,15,14
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B10,negative-collisions,core,2,4c7fc68c3f8c45e69d5c0fdcea7ca42b,1,1,1,3,3,1.0,,agent_completed,76946,133299,13,12
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B10,negative-collisions,core,3,7a7cc3d4205e471b82e026f198f6303b,1,1,1,3,3,1.0,,agent_completed,104425,279487,18,17
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B11,conversion-reconciliation,core,1,a1cecb1a769347a2a7ad042fb49967e9,1,1,1,6,6,1.0,,agent_completed,36147,20399,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B11,conversion-reconciliation,core,2,32d781023c314728a235c243d9e88dfe,0,1,0,6,6,1.0,output_contract,agent_completed,18506,7533,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B11,conversion-reconciliation,core,3,403cbd53be1d4903a106af4a9c54fcce,1,1,1,6,6,1.0,,agent_completed,44756,38293,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B12,conversion-reconciliation,core,1,f5ff7d6b87174869887934e6df77d530,0,0,1,2,6,0.3333,arithmetic_or_aggregation,agent_completed,175304,179378,8,7
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B12,conversion-reconciliation,core,2,0dde2cbcc9784900acd298aeb8854f84,0,0,1,1,6,0.1667,arithmetic_or_aggregation,agent_completed,147730,97492,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B12,conversion-reconciliation,core,3,60c6a14f950b4cc18400876fb5ba05eb,0,0,1,2,6,0.3333,arithmetic_or_aggregation,agent_completed,244743,237259,10,9
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B13,conversion-reconciliation,core,1,26984da5d2a5443eaa788a28dc5da370,1,1,1,8,8,1.0,,agent_completed,18140,10556,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B13,conversion-reconciliation,core,2,22b6c3612b6249898d039939dc2032f0,1,1,1,8,8,1.0,,agent_completed,19980,8382,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B13,conversion-reconciliation,core,3,84c0940324c449f7929b44afe65e1b8c,1,1,1,8,8,1.0,,agent_completed,19101,23755,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B14,conversion-reconciliation,core,1,d4c2498cd36f4964af2726b8454715b7,1,1,1,7,7,1.0,,agent_completed,57873,143462,9,10
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B14,conversion-reconciliation,core,2,f980d2eeee0b41f19ec77f6c28cc4b2d,1,1,1,7,7,1.0,,agent_completed,64188,83477,9,8
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B14,conversion-reconciliation,core,3,060a52c6ec8a47e7ad5faa3c0ec7006e,1,1,1,7,7,1.0,,agent_completed,37424,41412,6,9
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B15,conversion-reconciliation,core,1,98cb96f99bf24baf92899d5f7259791e,1,1,1,7,7,1.0,,agent_completed,31747,18393,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B15,conversion-reconciliation,core,2,c503e9ae6b5c4fd885bdae23c8fd33f0,1,1,1,7,7,1.0,,agent_completed,40478,36773,7,6
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B15,conversion-reconciliation,core,3,792b0486c5a2407a981085429ead9c9c,1,1,1,7,7,1.0,,agent_completed,53848,30824,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B16,waste-and-roas,core,1,8a3978b46b7f4882a9b2e9af8b7092ac,1,1,1,7,7,1.0,,agent_completed,25337,18403,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B16,waste-and-roas,core,2,8e84598c72d744ed9dbb64ec4f98d38c,1,1,1,7,7,1.0,,agent_completed,22586,24967,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B16,waste-and-roas,core,3,ad39cbcd69d84840a9ae5b13fc463c20,1,1,1,7,7,1.0,,agent_completed,20955,21555,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B17,waste-and-roas,core,1,2e28e6aea76244599af0730179e6a7f0,1,1,1,7,7,1.0,,agent_completed,22203,25028,8,7
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B17,waste-and-roas,core,2,8302749b605141429476fc56ea14df05,1,1,1,7,7,1.0,,agent_completed,22072,12106,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B17,waste-and-roas,core,3,ded2e595b6064ef8b37e1c56d78e4129,1,1,1,7,7,1.0,,agent_completed,21031,12255,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B18,waste-and-roas,core,1,1f7ed5632af545d0a172d1f92d6d1564,1,1,1,6,6,1.0,,agent_completed,22918,16242,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B18,waste-and-roas,core,2,07dedebec5c840e0afe352b6dedae44c,1,1,1,6,6,1.0,,agent_completed,28977,27223,8,7
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B18,waste-and-roas,core,3,0f94900b0c18470c940b80c44b0c4188,1,1,1,6,6,1.0,,agent_completed,48045,119266,11,10
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B19,waste-and-roas,core,1,f742337abf3d43eeb11a4d903ff7b755,1,1,1,5,5,1.0,,agent_completed,18990,9570,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B19,waste-and-roas,core,2,e2dd2cd135d64745b878370906182168,1,1,1,5,5,1.0,,agent_completed,20842,15188,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B19,waste-and-roas,core,3,2f681a916a5b4d34834dc4cceb3dc3b0,1,1,1,5,5,1.0,,agent_completed,20831,7605,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B20,waste-and-roas,core,1,4a5c4f2cfb464faa815fe613b2e70191,1,1,1,6,6,1.0,,agent_completed,18768,10463,5,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B20,waste-and-roas,core,2,8a4d454aff004b16bd6b781ebbfcd1aa,1,1,1,6,6,1.0,,agent_completed,23929,16359,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B20,waste-and-roas,core,3,029b0f3ada7344fdb195c185acea6962,1,1,1,6,6,1.0,,agent_completed,25399,13549,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B21,api-v26-and-exports,core,1,c56503f7203f427e96545e6c5d5d78d0,1,1,1,8,8,1.0,,agent_completed,27783,30897,7,6
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B21,api-v26-and-exports,core,2,37acc9f68b524f2e9cca41d0d76d0912,1,1,1,8,8,1.0,,agent_completed,27899,14361,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B21,api-v26-and-exports,core,3,b77b05f098ca4c36b9ca10eb49f6afc7,1,1,1,8,8,1.0,,agent_completed,41438,51046,10,9
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B22,api-v26-and-exports,core,1,4844bbf957a449a68c39a938290250e3,1,1,1,1,1,1.0,,agent_completed,28931,16253,4,3
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B22,api-v26-and-exports,core,2,d06779b733894f2dbd52e30dd627e10c,0,0,1,0,1,0.0,google_ads_rule,agent_completed,75778,31508,3,2
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B22,api-v26-and-exports,core,3,114b41223679450aa9c7e79e9432d749,0,0,1,0,1,0.0,google_ads_rule,agent_completed,104852,94728,7,6
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B23,api-v26-and-exports,core,1,7d6e43a84af34bb883083b8a8fb41e50,0,0,1,4,5,0.8,google_ads_rule,agent_completed,44885,71058,9,8
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B23,api-v26-and-exports,core,2,7b6a5986e1644643a66d33aa0a44fb5b,0,0,1,4,5,0.8,google_ads_rule,agent_completed,64274,188600,12,11
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B23,api-v26-and-exports,core,3,da72b81bc5c94af6b7b098e7140337d9,0,0,1,4,5,0.8,google_ads_rule,agent_completed,90498,235425,15,16
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B24,api-v26-and-exports,currency,1,dac58e5605f940f59de9c41d2f68cfe3,0,0,1,0,1,0.0,google_ads_rule,agent_completed,91931,65898,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B24,api-v26-and-exports,currency,2,c885ca3bd2c445edb80309c4e1939ff1,0,0,0,0,1,0.0,google_ads_rule,agent_completed,71419,31440,3,2
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B24,api-v26-and-exports,currency,3,a03dcf3343504f28bb3245955a42de2e,0,0,1,0,1,0.0,google_ads_rule,agent_completed,81868,21453,3,2
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B25,api-v26-and-exports,currency,1,d824f979fa5349fa8cdffd68a2e25beb,0,0,1,0,1,0.0,google_ads_rule,agent_completed,61070,29802,6,5
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B25,api-v26-and-exports,currency,2,bc67d49d76604853a814f60a594e7e99,0,0,1,0,1,0.0,google_ads_rule,agent_completed,58309,43633,5,4
+slzdh7fzgz6zn3h2977xr94o,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,B25,api-v26-and-exports,currency,3,a0713ad68994445fb9dbabcf8fd3b4fa,0,0,1,0,1,0.0,google_ads_rule,agent_completed,141796,45433,3,2

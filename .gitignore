@@ -6,4 +6,5 @@ dist/
 build/
 outputs/
 .DS_Store
+.prime/
 results/checkpoints/

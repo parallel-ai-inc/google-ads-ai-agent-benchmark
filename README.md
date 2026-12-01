@@ -1,6 +1,7 @@
 # AdsBench (`v1.2.0`) — Google Ads AI Agent Benchmark 2027
 
 > **Research page & interactive breakdown:** [withparallel.ai/research/google-ads-ai-agent-benchmark-2027](https://www.withparallel.ai/research/google-ads-ai-agent-benchmark-2027)
+> **Live Prime Intellect Hub & Public Leaderboard:** [app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench) (`prime env install parallel-ai/adsbench`)
 > **Version history & corrections:** See [`ERRATA.md`](ERRATA.md) for the complete `v1.1.0` -> `v1.2.0` changelog, frozen `v1.1.0` sensitivity analysis, and archival pointers (`git checkout v1.1.0` / [`v1.1-archive/results/`](v1.1-archive/results/)).
 
 **AdsBench** is an open, MIT-licensed analytical benchmark by Parallel AI measuring how AI models and tool-using coding agents perform on **25 agency-scale Google Ads analysis tasks** across **5,995 rows** of synthetic campaign data and **131 strictly typed fields**.
@@ -32,10 +33,27 @@ An independent tri-model audit before external distribution uncovered six specif
 5. **`B02`, `B04`, `B06`, `B21`, `B23`, `B25` prompt & fixture precision:** Added Google's `"monthly spending limit"` wording (`B02`), clarified newly created `budget_id` scope (`B04`), clarified `query_id` row identity (`B06`), stripped non-proto `queryWindow` from `B21` (pure `SearchGoogleAdsResponse`), stated Google Search-only scope and exact `±0.05` pp tolerance (`B23`), and added calendar-consistent `created_date` values (`2026-10-08` for `v25.2` after its Sep 23, 2026 release; `2026-11-18` for `v26`/`v26.2`) on `B25`.
 6. **Grader, runner, and independent solver hardening:** Closed off-grid decimal acceptance (e.g., `29363.364` vs. `29363.36`), guarded extreme exponents (`abs(adjusted()) > 30` preventing `Overflow` and CPU hangs), removed hidden tolerance slack and whitespace stripping on exact IDs, enforced `ordered=True` on all sorted output arrays, enforced per-response `tasks_bundle_sha256` verification under `--verify`, made multi-trial paired aggregation order-invariant, verified C3 skills commit + read-only permissions, and replaced `solver/verify_gold.py` with a complete 25-task / 131-field independent solver consuming all 40 fixtures dynamically before reading gold.
 
-## Evaluation Results Status (`v1.2.0` vs. Historical `v1.1.0`)
+## Prime Intellect Hosted Leaderboard (`v1.2.0`, 3 Trials × 25 Tasks = 75 Rollouts / Model)
 
-- **`v1.2.0` multi-trial single-harness runs (in progress):** Because `v1.2.0` updates task fixtures and adds field #131 on `B15`, historical `v1.1.0` run outputs cannot be mixed with `v1.2.0`. Fresh `v1.2.0` multi-trial runs will be executed in a single identical `verifiers` v1 harness (via Prime Intellect Hosted Evaluations across open-weights and frontier models) and committed to `results/` with full per-trial artifacts and exact hashes.
-- **Historical `v1.1.0` archive (`2026-11-26 UTC`, 10 configurations, 250 single-trial attempts across provider CLIs):** Preserved unmodified at Git tag `v1.1.0` and under [`v1.1-archive/results/`](v1.1-archive/results/). See [`ERRATA.md` — Historical `v1.1.0` Sensitivity Table](ERRATA.md#historical-v110-sensitivity-table) for the exact sensitivity impact on those historical single-trial scores.
+All 7 models below were evaluated on **Nov 30, 2026** in a **single identical offline `verifiers` v1 Python sandbox harness** (`parallel-ai/adsbench@1.2.0`, `workspace_files` mode, network egress blocked, `0.0%` infrastructure error across **525 total rollouts**). Full per-rollout traces and scores are public on [Prime Intellect Hub](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals) and exported in [`results/prime-hosted-v1.2-summary.json`](results/prime-hosted-v1.2-summary.json), [`results/prime-hosted-v1.2-leaderboard.csv`](results/prime-hosted-v1.2-leaderboard.csv), and [`results/prime-hosted-v1.2-rollouts.csv`](results/prime-hosted-v1.2-rollouts.csv).
+
+| Rank | Model | Overall (`pass@1`) | Core (`B01`–`B23`) | Currency (`B24`–`B25`) | `pass@3` | `pass^3` (3/3) | Qual. Field Acc. | Median Time | Public Traces |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | `google/gemini-4-neon` | **94.7%** (`71/75`) | 95.7% (`66/69`) | **83.3%** (`5/6`) | **96.0%** (`24/25`) | **92.0%** (`23/25`) | **98.1%** | 104.8s | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/o28hf6rbikzqxb2znx2avixa) |
+| 2 | `google/gemini-4-carbon` | **88.0%** (`66/75`) | 95.7% (`66/69`) | 0.0% (`0/6`) | 92.0% (`23/25`) | 84.0% (`21/25`) | 88.0% | 141.7s | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/n9h9rjjtgbv6edlb3ibkg3jr) |
+| 3 | `google/gemini-4-hydrogen` | **88.0%** (`66/75`) | 94.2% (`65/69`) | 16.7% (`1/6`) | 92.0% (`23/25`) | 84.0% (`21/25`) | 91.4% | 53.1s | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/g03hvseuh4csuimrkqy6h9no) |
+| 4 | `anthropic/claude-opus-5.5` | **86.7%** (`65/75`) | 94.2% (`65/69`) | 0.0% (`0/6`) | 88.0% (`22/25`) | 84.0% (`21/25`) | 91.3% | **25.5s** | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/hj8ui2a78x1a62nn2e04ga6u) |
+| 5 | `anthropic/claude-sonnet-5.5` | **80.0%** (`60/75`) | 87.0% (`60/69`) | 0.0% (`0/6`) | 80.0% (`20/25`) | 80.0% (`20/25`) | 87.9% | 26.9s | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/xys5kma3mv9m0ppfnuue9v50) |
+| 6 | `openai/gpt-6-luna` | **72.0%** (`54/75`) | 78.3% (`54/69`) | 0.0% (`0/6`) | 76.0% (`19/25`) | 68.0% (`17/25`) | 82.0% | 35.7s | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/mgszb1v6rp0khdjd4504pf9q) |
+| 7 | `deepseek/deepseek-v4.1-flash-1017` | **66.7%** (`50/75`) | 72.5% (`50/69`) | 0.0% (`0/6`) | 76.0% (`19/25`) | 56.0% (`14/25`) | 79.3% | 49.6s | [Eval](https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/slzdh7fzgz6zn3h2977xr94o) |
+
+Key findings verified directly from the 525 public traces:
+
+- **Core parity vs. API currency cliff:** On the 23 evergreen **Core** tasks (`B01`–`B23`), the top four frontier models cluster within 1.5 percentage points (`94.2%`–`95.7%`), and **zero models reach 100%**. On the 2 late-2026 **API Currency** tasks (`B24`, `B25`) run strictly offline, 5 of 7 models score **0.0% (`0/6`)** while `google/gemini-4-neon` scores **83.3% (`5/6`)** and `google/gemini-4-hydrogen` scores **16.7% (`1/6`)**.
+- **Lab-specific Google Ads rule failures:** `anthropic/claude-opus-5.5`, `anthropic/claude-sonnet-5.5`, and `openai/gpt-6-luna` all failed **`B02` (`0/3`)** on Google Ads' mid-month budget decrease rule (reporting `2 × $95 = $190` instead of `2 × $135 = $270` for the edit-day daily spending limit), whereas all three Gemini 4 models passed `B02` (`3/3`). Conversely, `google/gemini-4-neon` and `google/gemini-4-hydrogen` both failed **`B15` (`0/3`)** on the new `v1.2.0` 14-day `BiddingDataExclusion` cap (returning `null` instead of `2` exclusions for a 16-day impacted click window), whereas Claude Opus 5.5, Claude Sonnet 5.5, Gemini 4 Carbon, GPT-6 Luna, and DeepSeek V4.1 Flash all passed `B15` (`3/3`).
+- **Reasoning timeout tradeoff:** `google/gemini-4-carbon` passed `95.7%` of Core rollouts (`23/23` Core `pass@3`, zero Google Ads rule misses) but hit the 10-minute hosted rollout timeout on 8 rollouts (`B04` 2/3, `B24` 3/3, `B25` 3/3).
+- **Omitted OpenAI Gateway models:** `openai/gpt-6.2-sol` and `openai/gpt-6.2-astra` were omitted from this first Prime Hosted batch because Prime's shared OpenAI Gateway returned sustained rate-limit errors (`85%`–`91%` error rate even at concurrency 2) during the Nov 30, 2026 evaluation window; `openai/gpt-6-luna` completed cleanly with `0.0%` errors.
+- **Historical `v1.1.0` archive (`2026-11-26 UTC`, 10 configurations, 250 single-trial attempts across provider CLIs):** Preserved unmodified at Git tag `v1.1.0` and under [`v1.1-archive/results/`](v1.1-archive/results/) (never mixed into `v1.2.0` results). See [`ERRATA.md` — Historical `v1.1.0` Sensitivity Table](ERRATA.md#historical-v110-sensitivity-table).
 
 ## What the 25 Tasks Test
 
@@ -106,7 +124,7 @@ See [`environments/adsbench/README.md`](environments/adsbench/README.md) for loc
 - `solver/verify_gold.py`: Complete independent 25-task / 131-field solver plus physical/protobuf invariant checks (never scored on any leaderboard)
 - `environments/adsbench/`: Prime Intellect `verifiers` v1 package (`adsbench@1.2.0`, including `configs/workspace-files.toml` and `configs/chat-only.toml`)
 - `runner/run_eval.py`: Local isolated workspace runner with atomic hash-verified checkpoints
-- `results/`: Target directory for verified `v1.2.0` run outputs (`*.run.json`, `*.graded.json`, `summary.json`)
+- `results/`: Verified `v1.2.0` Prime Intellect Hosted Evaluation exports (`prime-hosted-v1.2-summary.json`, `prime-hosted-v1.2-leaderboard.csv`, `prime-hosted-v1.2-rollouts.csv`) and PR submission directory for `*.run.json` artifacts
 - `v1.1-archive/results/`: Unmodified historical `v1.1.0` run outputs, graded files, and `summary.json` (also frozen at Git tag `v1.1.0`)
 - `pilot-v1.0-archive/pilot-summary.json`: Archived `v1.0.0` small-fixture pilot
 - `mcp-audit/mcp-v0.0.6-surface.json`: Pinned tool-surface audit of `googleads/google-ads-mcp` (`v0.0.6` tag `7452a9d` / `main` commit `44ca777051`)
