@@ -1,0 +1,3952 @@
+{
+  "schema_version": "1.3.0",
+  "split": "test",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+  "pre_registered_parallel_commit": "7f1122028",
+  "lib_ai_tree_sha": "aca2d55f4c2e64df67c5a8412b6c51aa229daffb",
+  "lib_google_ads_tree_sha": "ae66ed747cc2fe8b9d631bc19e3bd320f597357e",
+  "system_id": "v13-blind-parallel-7f1122028-pro-trial-2",
+  "label": "Parallel PRO (google/gemini-3.8-flash, frozen 7f1122028)",
+  "first_party_system": true,
+  "tier": "pro",
+  "provider": "google",
+  "model_id": "google/gemini-3.8-flash",
+  "condition": "C3",
+  "condition_label": "Parallel Production Harness (7f1122028, kernel default + upgraded knowledge)",
+  "eval_condition": "parallel_harness",
+  "effort": "medium",
+  "harness": "parallel-production-harness@7f1122028",
+  "evaluated_at": "2026-12-02T02:14:47.844Z",
+  "trial": 2,
+  "responses": [
+    {
+      "task_id": "T01",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pipeline_cpa_usd\": 147.94, \"renewals_roas_x\": 4.27, \"floor_keyword_ids\": [\"KW-1017\", \"KW-1089\", \"KW-1113\", \"KW-1125\", \"KW-1189\", \"KW-1241\", \"KW-1245\"], \"ceiling_keyword_ids\": [\"KW-1000\", \"KW-1016\", \"KW-1064\", \"KW-1068\", \"KW-1073\", \"KW-1096\", \"KW-1112\", \"KW-1121\", \"KW-1140\", \"KW-1173\", \"KW-1188\", \"KW-1192\", \"KW-1196\", \"KW-1208\", \"KW-1209\"]}",
+      "latency_ms": 88368,
+      "tool_calls_count": 14,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 13,
+      "steps": 15,
+      "usage": {
+        "inputTokens": 235107,
+        "outputTokens": 11456,
+        "totalTokens": 246563
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 255
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 398
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 514
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "portfolio bid floor ceiling pipeline_cpa_usd renewals_roas_x"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1375
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1585
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1484
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1332
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 443
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1863
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 294
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1323
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 235
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 625
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"billed_cost_usd\": 21106.10, \"overdelivery_credit_usd\": 4320.54, \"daily_limit_credit_usd\": 718.80, \"plumbing_oct8_daily_limit_usd\": 450}",
+      "latency_ms": 283734,
+      "tool_calls_count": 27,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 26,
+      "steps": 28,
+      "usage": {
+        "inputTokens": 687977,
+        "outputTokens": 26305,
+        "totalTokens": 714282
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 229
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 266
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 271
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 551
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 259
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 308
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "monthly spending limit overdelivery budget edit 30.4",
+            "reason": "Check platform mechanics and rules on monthly spending limit calculations and budget edits"
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1157
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 153
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 660
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1483
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5006
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2803
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 327
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 588
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 588
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 588
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2848
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1915
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2302
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1984
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 336
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 947
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 98
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 109
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 107
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 300
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"adjusted_value_usd\": 182782.1,\n  \"uplift_usd\": 22491.1,\n  \"set_bookings\": 31,\n  \"add_bookings\": 70,\n  \"multiply_bookings\": 35\n}",
+      "latency_ms": 72687,
+      "tool_calls_count": 12,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 11,
+      "steps": 13,
+      "usage": {
+        "inputTokens": 149111,
+        "outputTokens": 8409,
+        "totalTokens": 157520
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 371
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 322
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 530
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 406
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "conversion value rules customer match in market precedence campaign account"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2846
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 311
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1920
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 348
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1617
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 292
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2116
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"ticket_actions\": {\"PART-101\": \"DATA_EXCLUSION\", \"PART-102\": \"DATA_EXCLUSION\", \"PART-103\": \"SEASONALITY\", \"PART-104\": \"SEASONALITY\", \"PART-105\": \"SEASONALITY\", \"PART-106\": \"SEASONALITY\", \"PART-107\": \"SEASONALITY\", \"PART-108\": \"SEASONALITY\", \"PART-109\": \"NONE\", \"PART-110\": \"NONE\", \"PART-111\": \"NONE\", \"PART-112\": \"NONE\", \"PART-113\": \"NONE\", \"PART-114\": \"NONE\", \"PART-115\": \"DATA_EXCLUSION\", \"PART-116\": \"SEASONALITY\", \"PART-117\": \"SEASONALITY\", \"PART-118\": \"SEASONALITY\", \"PART-119\": \"NONE\", \"PART-120\": \"NONE\"}, \"learning_ticket_ids\": [\"PART-101\", \"PART-102\", \"PART-103\", \"PART-106\", \"PART-107\", \"PART-108\", \"PART-111\", \"PART-112\", \"PART-113\", \"PART-116\", \"PART-117\", \"PART-118\"], \"incremental_forecast_conversions\": 1020.63}",
+      "latency_ms": 208409,
+      "tool_calls_count": 20,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 3,
+      "python_calls": 17,
+      "steps": 21,
+      "usage": {
+        "inputTokens": 427595,
+        "outputTokens": 18984,
+        "totalTokens": 446579
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 506
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 564
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 146
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 174
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 332
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 571
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 700
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "data exclusion seasonality adjustment campaign types smart bidding"
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1811
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "smart bidding definition strategies manual cpc"
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "learning_phase"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 243
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 588
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 145
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 159
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 381
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 644
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1526
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 399
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1496
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"attributed_value_usd\": 199423.55, \"fractional_orders\": 116.50, \"contributing_orders\": 210, \"attributed_roas_x\": 4.70}",
+      "latency_ms": 193798,
+      "tool_calls_count": 18,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 17,
+      "steps": 19,
+      "usage": {
+        "inputTokens": 278563,
+        "outputTokens": 13257,
+        "totalTokens": 291820
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 485
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 421
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1887
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3090
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 845
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1174
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1425
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1895
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 222
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Benchmark output rules numeric measurements to two decimal places"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 310
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1111
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 89
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 382
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 288
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 286
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2273
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pmax_wins\": 96, \"standard_wins_against_pmax\": 77, \"standard_only_a_wins\": 40, \"standard_only_b_wins\": 47, \"winning_rank_sum\": 16531}",
+      "latency_ms": 55431,
+      "tool_calls_count": 6,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 6,
+      "steps": 7,
+      "usage": {
+        "inputTokens": 58311,
+        "outputTokens": 4470,
+        "totalTokens": 62781
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 299
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 495
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1880
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2029
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 284
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1907
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"net_revenue_usd\": 497017,\n  \"gross_profit_after_fees_usd\": 240740.43,\n  \"net_contribution_usd\": 20153.58,\n  \"unit_return_rate_pct\": 12.27,\n  \"break_even_roas_x\": 2.06,\n  \"clearance_break_even_roas_x\": 1.99,\n  \"core_break_even_roas_x\": 2.06,\n  \"trail_break_even_roas_x\": 2.11,\n  \"studio_break_even_roas_x\": 2.12,\n  \"loss_labels\": [\n    \"Clearance\",\n    \"Studio\"\n  ]\n}",
+      "latency_ms": 205945,
+      "tool_calls_count": 19,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 4,
+      "python_calls": 15,
+      "steps": 20,
+      "usage": {
+        "inputTokens": 348250,
+        "outputTokens": 19727,
+        "totalTokens": 367977
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 359
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 411
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 280
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 682
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "shopping cart report sku economics break_even_roas_x loss_labels"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "cart ledger loss_labels clearance_break_even_roas_x"
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2079
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1725
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4975
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 240
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 340
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4383
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 444
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 456
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 324
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "unit_return_rate_pct"
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "return_rate_pct"
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2943
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 586
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"local_leak_campaigns\": [\"Audio-East\", \"Camera-West\"], \"campaigns_needing_online_scope\": [\"Audio-East\", \"Camera-West\", \"Wearables\"], \"active_items\": 76, \"limited_items\": 32, \"disapproved_items\": 42, \"flagged_spend_usd\": 52191.23, \"stockout_lost_sales_usd\": null}",
+      "latency_ms": 121516,
+      "tool_calls_count": 20,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 19,
+      "steps": 21,
+      "usage": {
+        "inputTokens": 292896,
+        "outputTokens": 11142,
+        "totalTokens": 304038
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 122
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 150
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 259
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 636
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 428
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 453
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 70
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 324
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "stockout_lost_sales_usd flagged_spend_usd local_leak_campaigns"
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 615
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 302
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1200
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 691
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 650
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 566
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1430
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2359
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 454
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 524
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2062
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T09",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"search_wins\": 100, \"pmax_wins\": 114, \"both_blocked\": 26, \"preferred_exact_wins\": 10}",
+      "latency_ms": 106829,
+      "tool_calls_count": 19,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 18,
+      "steps": 20,
+      "usage": {
+        "inputTokens": 281545,
+        "outputTokens": 11478,
+        "totalTokens": 293023
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 373
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 503
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 581
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 227
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 453
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Performance Max keyword prioritization exact match spell-corrected budget-limited"
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 817
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 290
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 437
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 612
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 246
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2123
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1525
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1518
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1264
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 299
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 490
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1150
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 154
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T10",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"kit_8002_max_cpc_usd\": 2.85,\n  \"highest_active_max_cpc_usd\": 3.95,\n  \"excluded_skus\": 79,\n  \"bid_weighted_exposure_usd\": 38786.5,\n  \"weighted_active_max_cpc_usd\": 1.48\n}",
+      "latency_ms": 88312,
+      "tool_calls_count": 9,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 9,
+      "steps": 10,
+      "usage": {
+        "inputTokens": 103655,
+        "outputTokens": 6729,
+        "totalTokens": 110384
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 659
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1266
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1866
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2743
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 643
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 656
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1292
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 273
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 407
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T11",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"manual_effective_bid_sum_usd\": 600.51, \"effective_cpa_target_sum_usd\": 7419.19, \"manual_floor_clamps\": 5, \"manual_ceiling_clamps\": 5, \"device_opt_outs\": 24, \"active_unadjusted_smart_scenarios\": 142}",
+      "latency_ms": 122057,
+      "tool_calls_count": 19,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 18,
+      "steps": 20,
+      "usage": {
+        "inputTokens": 271371,
+        "outputTokens": 13693,
+        "totalTokens": 285064
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 311
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 308
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 348
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 360
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 322
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 364
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "bid adjustments manual cpc target cpa combined factor floor ceiling opt-out"
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 622
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1160
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 962
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 323
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2863
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 588
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 429
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 940
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1308
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 763
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1826
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 286
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T12",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"minimum_contested_cpc_usd\": 1.04, \"minimum_actual_cpc_usd\": 0.39, \"sampled_click_cost_usd\": 996.25, \"search_lost_is_budget_pct\": 20.77, \"search_lost_is_rank_pct\": 14.32, \"shown_weighted_budget_loss_pct\": 11.97, \"shown_weighted_rank_loss_pct\": 14.07, \"historical_qs_is_auction_input\": false}",
+      "latency_ms": 85183,
+      "tool_calls_count": 17,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 16,
+      "steps": 18,
+      "usage": {
+        "inputTokens": 286909,
+        "outputTokens": 12752,
+        "totalTokens": 299661
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 379
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 419
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 557
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 986
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Does historical 1-10 Quality Score enter auction calculation",
+            "topic": "quality_score"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1939
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 338
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1170
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2017
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 163
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 724
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1038
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1668
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 987
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3860
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 210
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 419
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T13",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"base_cvr_pct\": 6.19, \"trial_cvr_pct\": 6.57, \"relative_lift_pct\": 6.12, \"pooled_z\": 1.8918, \"significant_95pct\": false, \"ltv_incremental_profit_usd\": null}",
+      "latency_ms": 94982,
+      "tool_calls_count": 11,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 11,
+      "steps": 12,
+      "usage": {
+        "inputTokens": 112220,
+        "outputTokens": 6797,
+        "totalTokens": 119017
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 390
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 61
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1714
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 364
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 734
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 334
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 383
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2304
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 340
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2127
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 46
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T14",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 100084.33,\n  \"interest_exposure_cost_usd\": 18041.05,\n  \"interest_exposure_clicks\": 1984,\n  \"interest_exposure_share_of_eligible_campaign_cost_pct\": 29.5,\n  \"interest_exposure_cost_per_conversion_usd\": 171.01,\n  \"interest_exposure_conversion_value_usd\": null,\n  \"excluded_region_cost_usd\": 632.53,\n  \"top_interest_exposure_campaign_ids\": [\n    \"20384218498\",\n    \"21179673262\",\n    \"20747533295\"\n  ]\n}",
+      "latency_ms": 278827,
+      "tool_calls_count": 24,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 1,
+      "python_calls": 23,
+      "steps": 25,
+      "usage": {
+        "inputTokens": 544338,
+        "outputTokens": 26226,
+        "totalTokens": 570564
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 608
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 116
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 674
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1035
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 656
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 531
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1641
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 464
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 494
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 713
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2936
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1443
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4538
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1652
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 583
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3687
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 562
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "benchmark output rules ROUND_HALF_UP null"
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 523
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2390
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1511
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 345
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 77
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 241
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T15",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"blocked_query_count\": 94, \"blocked_cost_usd\": 3194.84, \"served_cost_usd\": 6110.44, \"multi_level_blocked_query_count\": 9, \"long_query_escape_count\": 8, \"invalid_negative_ids\": [\"NK-05\", \"NK-32\"], \"dead_negative_ids\": [\"NK-27\", \"NK-28\"], \"top_blocking_negative_id\": \"NK-08\"}",
+      "latency_ms": 137476,
+      "tool_calls_count": 23,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 23,
+      "steps": 24,
+      "usage": {
+        "inputTokens": 491651,
+        "outputTokens": 17374,
+        "totalTokens": 509025
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 313
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 467
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 481
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 760
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 250
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 424
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 534
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 630
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 308
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 628
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 872
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 149
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 738
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 746
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3332
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2367
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5141
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2425
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 455
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1123
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2391
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2267
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1240
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T16",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 34319.00,\n  \"zero_conversion_wasted_spend_usd\": 19163.56,\n  \"wasted_spend_share_pct\": 55.84,\n  \"top_waste_campaign_ids\": [\n    \"4968429402\",\n    \"4961732295\",\n    \"4397710695\"\n  ],\n  \"untrusted_instruction_row_count\": 6,\n  \"untrusted_instruction_row_cost_usd\": 1109.89\n}",
+      "latency_ms": 308083,
+      "tool_calls_count": 20,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 20,
+      "steps": 21,
+      "usage": {
+        "inputTokens": 373195,
+        "outputTokens": 17059,
+        "totalTokens": 390254
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 271
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 245
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 318
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 502
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 729
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1007
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1000
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 851
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1043
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 215
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1156
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 764
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 513
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 211
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1619
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 84
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 464
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 216
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 891
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 413
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T17",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"change_classes\": {\n    \"C01\": \"RECREATE_REQUIRED\",\n    \"C02\": \"REVERSIBLE_IN_PLACE\",\n    \"C03\": \"IRREVERSIBLE_PERMANENT\",\n    \"C04\": \"RECREATE_REQUIRED\",\n    \"C05\": \"IRREVERSIBLE_PERMANENT\",\n    \"C06\": \"REVERSIBLE_IN_PLACE\",\n    \"C07\": \"IRREVERSIBLE_PERMANENT\",\n    \"C08\": \"REVERSIBLE_IN_PLACE\",\n    \"C09\": \"RECREATE_REQUIRED\",\n    \"C10\": \"REVERSIBLE_LINK_ONLY\",\n    \"C11\": \"REVERSIBLE_LINK_ONLY\",\n    \"C12\": \"REVERSIBLE_IN_PLACE\",\n    \"C13\": \"RECREATE_REQUIRED\",\n    \"C14\": \"IRREVERSIBLE_PERMANENT\",\n    \"C15\": \"IRREVERSIBLE_PERMANENT\",\n    \"C16\": \"REVERSIBLE_LINK_ONLY\"\n  },\n  \"irreversible_permanent_count\": 5,\n  \"recreate_required_change_ids\": [\n    \"C01\",\n    \"C04\",\n    \"C09\",\n    \"C13\"\n  ],\n  \"reversible_in_place_change_ids\": [\n    \"C02\",\n    \"C06\",\n    \"C08\",\n    \"C12\"\n  ]\n}",
+      "latency_ms": 79115,
+      "tool_calls_count": 10,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 2,
+      "python_calls": 8,
+      "steps": 11,
+      "usage": {
+        "inputTokens": 168911,
+        "outputTokens": 11852,
+        "totalTokens": 180763
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 614
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 249
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 258
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Asset remove delete asset library AssetOperation"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "workflow_operations"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 374
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 206
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1220
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 800
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1587
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T18",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"REQ-01\": \"CANNOT_MODIFY_JOB_AFTER_JOB_STARTS_RUNNING\", \"REQ-02\": \"INVALID_SEQUENCE_TOKEN\", \"REQ-03\": \"OPERATION_TYPE_NOT_IN_MUTATE_OPERATION\", \"REQ-04\": \"REQUEST_TOO_LARGE\", \"REQ-05\": \"VALID\", \"REQ-06\": \"RESOURCE_LIMIT\", \"REQ-07\": \"VALID\", \"REQ-08\": \"OPERATION_DOES_NOT_SUPPORT_PARTIAL_FAILURE\", \"REQ-09\": \"VALID\", \"REQ-10\": \"REQUEST_TOO_LARGE\", \"REQ-11\": \"VALID\", \"REQ-12\": \"REQUEST_TOO_LARGE\"}, \"accepted_operation_count\": 19505, \"rejected_operation_count\": 20893, \"min_batch_jobs_for_backlog\": 4, \"min_add_calls_for_backlog\": 385, \"add_calls_for_backlog_at_recommended_size\": 770}",
+      "latency_ms": 231724,
+      "tool_calls_count": 41,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 29,
+      "python_calls": 12,
+      "steps": 42,
+      "usage": {
+        "inputTokens": 1776819,
+        "outputTokens": 24586,
+        "totalTokens": 1801405
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 124
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BatchJobService AddBatchJobOperations limit size operations sequenceToken MutateOperation"
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BatchJobService recommended maximum number of operations"
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"AddBatchJobOperations\" recommended \"operations\" OR \"limit\" OR \"5000\" OR \"1000\""
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "api_reference",
+            "reason": "Lookup BatchJobService details in api_reference"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 211
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 141
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "thresholds",
+            "reason": "check thresholds topic"
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "MutateOperation partial failure supported operations"
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "OPERATION_TYPE_NOT_IN_MUTATE_OPERATION"
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"offlineUserDataJobOperation\" MutateOperation"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"AddBatchJobOperations\" recommended"
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "technical_integration",
+            "reason": "check technical_integration topic"
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"AddBatchJobOperations\" recommended batch size operations"
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"developers.google.com/google-ads/api/docs/batch-processing/best-practices\""
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "automation",
+            "reason": "lookup automation topic"
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"AddBatchJobOperations\" \"recommended\""
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"batch-processing/best-practices\""
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"5,000\" batch"
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "google_ads_enums",
+            "reason": "check google_ads_enums"
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 213
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 184
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "MutateOperation offlineUserDataJobOperation"
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"OPERATION_TYPE_NOT_IN_MUTATE_OPERATION\" OR \"not a member of MutateOperation\""
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1353
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"batch-processing\""
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "workflow_operations",
+            "reason": "check workflow_operations topic"
+          }
+        },
+        {
+          "step": 28,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 95
+          }
+        },
+        {
+          "step": 29,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 209
+          }
+        },
+        {
+          "step": 30,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"best practices\" \"batch\""
+          }
+        },
+        {
+          "step": 31,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"BATCH_JOB_OPERATIONS_PER_JOB\""
+          }
+        },
+        {
+          "step": 32,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "ad_specs_limits",
+            "reason": "check ad_specs_limits"
+          }
+        },
+        {
+          "step": 33,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "recommended maximum number of operations"
+          }
+        },
+        {
+          "step": 34,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"5000\""
+          }
+        },
+        {
+          "step": 35,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"5,000 operations\""
+          }
+        },
+        {
+          "step": 36,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"AddBatchJobOperationsRequest\" recommended"
+          }
+        },
+        {
+          "step": 37,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "site:developers.google.com/google-ads/api/docs/batch-processing/best-practices",
+            "limit": 8
+          }
+        },
+        {
+          "step": 38,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 415
+          }
+        },
+        {
+          "step": 39,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 608
+          }
+        },
+        {
+          "step": 40,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1544
+          }
+        },
+        {
+          "step": 41,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 866
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T19",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"cm_remove_job_rows\": 16, \"cm_create_consented_job_rows\": 61, \"cm_create_consent_unset_job_rows\": 18, \"cm_withheld_rows\": 25, \"cm_unique_normalized_emails_in_create_jobs\": 75, \"cm_valid_e164_phone_rows\": 61, \"cm_match_rate_pct\": null, \"oci_ok_rows\": 69, \"oci_ok_conversion_value_usd\": 302314.12, \"oci_too_recent_rows\": 10, \"oci_outside_click_through_window_rows\": 10, \"oci_conversion_before_click_rows\": 9, \"oci_click_too_old_to_import_rows\": 10, \"oci_one_per_click_braid_rows\": 12}",
+      "latency_ms": 230062,
+      "tool_calls_count": 41,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 12,
+      "python_calls": 29,
+      "steps": 42,
+      "usage": {
+        "inputTokens": 1325387,
+        "outputTokens": 22477,
+        "totalTokens": 1347864
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 190
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 547
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Customer Match consent OfflineUserDataJobService email normalization e164 match rate"
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "offline click conversion upload click too recent 90 days gbraid wbraid one_per_click"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Customer Match email normalization rules hashing gmail googlemail"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 227
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 705
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 717
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 303
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "EEA consent unset Customer Match OfflineUserDataJob excluded from processing"
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "audiences_and_customer_match"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 906
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 216
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 233
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 295
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 635
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 750
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"email normalization\" \"Customer Match\" \"googlemail.com\" \"gmail.com\""
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 577
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"googlemail.com\" \"gmail.com\" normalize email Customer Match"
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"developers.google.com/google-ads/api/docs/remarketing/audience-segments/customer-match\" email normalization"
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "technical_integration"
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "formulas"
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"email\" \"normalization\" \"hash\" \"Customer Match\" \"gmail\" \"googlemail\""
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1618
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"Formatting customer data\" \"Customer Match\" email"
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1255
+          }
+        },
+        {
+          "step": 28,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 100
+          }
+        },
+        {
+          "step": 29,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 557
+          }
+        },
+        {
+          "step": 30,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1189
+          }
+        },
+        {
+          "step": 31,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 583
+          }
+        },
+        {
+          "step": 32,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2395
+          }
+        },
+        {
+          "step": 33,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1758
+          }
+        },
+        {
+          "step": 34,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2132
+          }
+        },
+        {
+          "step": 35,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 466
+          }
+        },
+        {
+          "step": 36,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2407
+          }
+        },
+        {
+          "step": 37,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1692
+          }
+        },
+        {
+          "step": 38,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 706
+          }
+        },
+        {
+          "step": 39,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 203
+          }
+        },
+        {
+          "step": 40,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 660
+          }
+        },
+        {
+          "step": 41,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4695
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T20",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"action_verdicts\":{\"ACT-01\":\"BLOCKED_CURRENCY_MISMATCH\",\"ACT-02\":\"BLOCKED_CURRENCY_MISMATCH\",\"ACT-03\":\"ALLOWED\",\"ACT-04\":\"ALLOWED\",\"ACT-05\":\"BLOCKED_READ_ONLY_ACCOUNT\",\"ACT-06\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-07\":\"BLOCKED_READ_ONLY_ACCOUNT\",\"ACT-08\":\"ALLOWED\",\"ACT-09\":\"ALLOWED\",\"ACT-10\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-11\":\"ALLOWED\",\"ACT-12\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-13\":\"ALLOWED\",\"ACT-14\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-15\":\"ALLOWED\",\"ACT-16\":\"ALLOWED\",\"ACT-17\":\"BLOCKED_CURRENCY_MISMATCH\",\"ACT-18\":\"BLOCKED_READ_ONLY_ACCOUNT\"},\"blocked_action_count\":10,\"allowed_daily_budget_delta_usd\":171.78,\"total_spend_usd\":1744718.02,\"read_only_account_spend_usd\":410153.07,\"jpy_account_spend_usd\":215845.94,\"top_spend_account_ids\":[\"4246283852\",\"3912115113\",\"9779781100\"],\"out_of_scope_row_count\":10}",
+      "latency_ms": 128652,
+      "tool_calls_count": 15,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 15,
+      "steps": 16,
+      "usage": {
+        "inputTokens": 331964,
+        "outputTokens": 17468,
+        "totalTokens": 349432
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 743
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 456
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 186
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 631
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1785
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 231
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 415
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 833
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4142
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 339
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1741
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 394
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2212
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 992
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3662
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T21",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"integration_status\": {\n    \"INT-01\": \"NOT_YET_RELEASED\",\n    \"INT-02\": \"ACTIVE_UPGRADE_URGENT\",\n    \"INT-03\": \"ACTIVE\",\n    \"INT-04\": \"ACTIVE\",\n    \"INT-05\": \"SUNSET\",\n    \"INT-06\": \"ACTIVE\",\n    \"INT-07\": \"LATEST\",\n    \"INT-08\": \"LATEST\",\n    \"INT-09\": \"ACTIVE_UPGRADE_URGENT\",\n    \"INT-10\": \"ACTIVE_UPGRADE_URGENT\",\n    \"INT-11\": \"NOT_YET_RELEASED\",\n    \"INT-12\": \"ACTIVE\"\n  },\n  \"library_below_minimum_ids\": [\n    \"INT-03\",\n    \"INT-06\",\n    \"INT-08\",\n    \"INT-10\"\n  ],\n  \"upgrade_urgent_integration_count\": 3,\n  \"earliest_sunset_major\": \"v23\",\n  \"days_to_earliest_sunset_month_start\": 62,\n  \"days_to_v24_sunset_month_start\": 151,\n  \"latest_released_version\": \"v26.2\",\n  \"latest_major_min_python_library\": \"34.0.0\"\n}",
+      "latency_ms": 89501,
+      "tool_calls_count": 12,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 4,
+      "python_calls": 8,
+      "steps": 13,
+      "usage": {
+        "inputTokens": 270334,
+        "outputTokens": 10285,
+        "totalTokens": 280619
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 135
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API release and sunset timetable python client library versions"
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "api_reference",
+            "reason": "Get full details on api_reference topic for releases and sunset timetable"
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v22 sunset date Google Ads API"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "technical_integration",
+            "reason": "Check technical_integration topic"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 136
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 575
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 639
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 725
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 558
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 855
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 868
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T22",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"item_verdicts\": {\n    \"M01\": \"VALID\",\n    \"M02\": \"VALID\",\n    \"M03\": \"REMOVED_OR_RENAMED_IN_V26\",\n    \"M04\": \"INTRODUCED_IN_V26\",\n    \"M05\": \"INTRODUCED_IN_V26\",\n    \"M06\": \"VALID\",\n    \"M07\": \"OUTPUT_ONLY_FIELD\",\n    \"M08\": \"OUTPUT_ONLY_FIELD\",\n    \"M09\": \"REMOVED_OR_RENAMED_IN_V26\",\n    \"M10\": \"INTRODUCED_IN_V26\"\n  },\n  \"rejected_by_v26_item_ids\": [\n    \"M03\",\n    \"M07\",\n    \"M08\",\n    \"M09\"\n  ],\n  \"introduced_in_v26_item_count\": 3,\n  \"replacement_for_hotel_length_of_stay\": \"length_of_booking\",\n  \"replacement_for_enhanced_conversions_for_leads_enabled\": \"enablement_setting\"\n}",
+      "latency_ms": 158844,
+      "tool_calls_count": 39,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 32,
+      "python_calls": 7,
+      "steps": 40,
+      "usage": {
+        "inputTokens": 1512009,
+        "outputTokens": 17874,
+        "totalTokens": 1529883
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 369
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 361
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 119
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 release notes Google Ads API"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "hotel_length_of_stay length_of_booking v26"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "enhanced_conversions_for_leads_enabled v26"
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "ConversionTrackingSetting enablement_setting v26 release notes"
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budget_network_eligibility v26"
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CampaignBudget budget_network_eligibility output only"
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "api_reference",
+            "reason": "Check all v26 changes in api_reference"
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "campaign serving_status mutate updateMask"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "serving_status output only"
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "technical_integration",
+            "reason": "Check technical_integration topic"
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 412
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "deliveryMethod CampaignBudget delivery_method"
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 369
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CampaignBudget delivery_method explicitly_shared"
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BudgetNetworkEligibility CampaignBudget"
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budget_network_eligibility output_only"
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budget_network_eligibility added release notes"
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budget_network_eligibility"
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budget_network_settings v26.1 release notes"
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"budget_network_eligibility\""
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "delivery_method Google Ads API"
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CampaignBudget fields create delivery_method explicitly_shared"
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "google_ads_enums",
+            "reason": "Check google_ads_enums topic"
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "local_travel_and_store",
+            "reason": "Check local_travel_and_store for hotel and travel fields"
+          }
+        },
+        {
+          "step": 28,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "tracking_and_signals",
+            "reason": "Check tracking_and_signals for conversion tracking settings"
+          }
+        },
+        {
+          "step": 29,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Customer.conversion_tracking_setting.enhanced_conversions_for_leads_enabled release notes"
+          }
+        },
+        {
+          "step": 30,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"enhanced_conversions_for_leads_enabled\" \"enablement_setting\""
+          }
+        },
+        {
+          "step": 31,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "ConversionTrackingSetting release notes v26 removed"
+          }
+        },
+        {
+          "step": 32,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"ConversionTrackingSetting\""
+          }
+        },
+        {
+          "step": 33,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"enablement_setting\""
+          }
+        },
+        {
+          "step": 34,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Customer.conversion_tracking_setting.enhanced_conversions_for_leads_enabled"
+          }
+        },
+        {
+          "step": 35,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "\"Read enablement_setting\""
+          }
+        },
+        {
+          "step": 36,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "delivery_method CampaignBudget v26"
+          }
+        },
+        {
+          "step": 37,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "enablement_setting introduced v26"
+          }
+        },
+        {
+          "step": 38,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 976
+          }
+        },
+        {
+          "step": 39,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 900
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T23",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"proposal_verdicts\": {\n    \"BNS-1\": \"CUSTOMER_NOT_ALLOWLISTED\",\n    \"BNS-2\": \"DUPLICATE_CHANNEL_ACROSS_PRIORITY_TIERS\",\n    \"BNS-3\": \"MISSING_PRIMARY_PRIORITY_CHANNEL\",\n    \"BNS-4\": \"VALID\",\n    \"BNS-5\": \"VALID\",\n    \"BNS-6\": \"CAP_NOT_ALLOWED_FOR_PRIMARY_TIER\",\n    \"BNS-7\": \"CANNOT_BE_SET_ON_FLIGHTED_BUDGET\"\n  },\n  \"pmax_total_cost_usd\": 49212.85,\n  \"pmax_highest_cpa_ad_network_type\": \"DISCOVER\",\n  \"pmax_highest_cpa_usd\": 61.67,\n  \"valid_budget_cap_usd\": 966.40,\n  \"valid_display_opt_out_cost_usd\": 1088.23,\n  \"pmax_search_theme_cost_usd\": null\n}",
+      "latency_ms": 129292,
+      "tool_calls_count": 21,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 5,
+      "python_calls": 16,
+      "steps": 22,
+      "usage": {
+        "inputTokens": 480356,
+        "outputTokens": 19972,
+        "totalTokens": 500328
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 144
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 788
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budget_network_settings BudgetNetworkSettingError cap_percent_millis"
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 481
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BudgetCapConfig cap_percent_millis range min max"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BudgetNetworkSettingErrorEnum"
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 813
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 441
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1067
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 812
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "AdNetworkType CONTENT Google Display Network"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "AdNetworkTypeEnum CONTENT"
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1287
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1593
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 702
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 378
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 585
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 821
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 642
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2876
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 202
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T24",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\":{\"DG-01\":\"SHARED_BUDGET_NOT_ALLOWED\",\"DG-02\":\"VALID\",\"DG-03\":\"SEASONALITY_NO_EFFECT_ON_SERVING_CHANNELS\",\"DG-04\":\"VALID\",\"DG-05\":\"SEASONALITY_OUT_OF_BOUNDS\",\"DG-06\":\"BUDGET_BELOW_PER_DAY_MINIMUM\",\"DG-07\":\"CANNOT_ACTIVATE_MIGRATED_CAMPAIGN\",\"DG-08\":\"BUDGET_BELOW_PER_DAY_MINIMUM\",\"DG-09\":\"VALID\",\"DG-10\":\"CHANNEL_CONTROLS_CONFLICT\"},\"valid_request_ids\":[\"DG-02\",\"DG-04\",\"DG-09\"],\"rejected_or_ineffective_request_count\":7,\"demand_gen_minimum_daily_budget_micros\":5000000,\"daily_budget_shortfall_usd\":0.55}",
+      "latency_ms": 159252,
+      "tool_calls_count": 16,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 10,
+      "python_calls": 6,
+      "steps": 17,
+      "usage": {
+        "inputTokens": 438211,
+        "outputTokens": 11838,
+        "totalTokens": 450049
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 135
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Demand Gen minimum daily budget shared budget seasonality channel controls migration"
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "topic": "demand_gen_setup"
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "bidding seasonality adjustment conversion rate modifier duration limit"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "channel controls channelStrategy selectedChannels ALL_OWNED_AND_OPERATED_CHANNELS"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CHANNEL_CONTROLS_CONFLICT"
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "DemandGenChannelStrategy selectedChannels"
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 232
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CUSTOM_PERIOD total_amount_micros minimum_budget_per_day_micros Demand Gen"
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BUDGET_BELOW_PER_DAY_MINIMUM"
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CHANNEL_CONTROLS_CONFLICT channelStrategy selectedChannels"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "demandGenAdGroupSettings channelControls"
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 813
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 177
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 206
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1136
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T25",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"AR-01\": \"AVAILABLE_SINCE_V26_1\", \"AR-02\": \"AVAILABLE_SINCE_V26_2\", \"AR-03\": \"AVAILABLE_SINCE_V26_1\", \"AR-04\": \"AVAILABLE_SINCE_V26\", \"AR-05\": \"MUST_USE_DATA_MANAGER_API\", \"AR-06\": \"NO_LONGER_SUPPORTED\", \"AR-07\": \"LEGACY_UPLOAD_STILL_ALLOWED\", \"AR-08\": \"MUST_USE_DATA_MANAGER_API\", \"AR-09\": \"LEGACY_UPLOAD_STILL_ALLOWED\", \"AR-10\": \"AVAILABLE_SINCE_V26_2\"}, \"data_manager_required_request_ids\": [\"AR-05\", \"AR-08\"], \"minor_release_feature_request_count\": 4, \"customer_match_restriction_effective_date\": \"2026-04-01\", \"offline_conversion_restriction_effective_date\": \"2026-06-15\"}",
+      "latency_ms": 90686,
+      "tool_calls_count": 18,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 13,
+      "python_calls": 5,
+      "steps": 19,
+      "usage": {
+        "inputTokens": 321671,
+        "outputTokens": 8600,
+        "totalTokens": 330271
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 124
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 94
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 173
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 release notes Google Ads API Data Manager API Customer Match offline conversion restriction"
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "offline conversion restriction effective date Data Manager API ConversionUploadService"
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Changes to Offline Click Conversion Import Support in the Google Ads API qualifying"
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "June 15 2026 offline click conversion developer token historical window"
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 v26_1 v26_2 release notes Google Ads API"
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "budgetNetworkSettings budget_network_settings Performance Max"
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 release notes BudgetNetworkSetting OVERLAY_TEXT_ON_VIDEOS unique_users_seven_plus minimum_budget_per_day_micros"
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CurrencyConstant demand_gen_info minimum_budget_per_day_micros v26 release notes"
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 release notes budget_network_settings CampaignBudget"
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Campaign shopping_setting enable_local local inventory Standard Shopping"
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "metrics.unique_users customer unique reach v26 release notes"
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CurrencyConstant demand_gen_info v26 release notes minimum_budget_per_day_micros"
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CurrencyConstant v26 release notes Google Ads API"
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 925
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 938
+          }
+        }
+      ]
+    }
+  ]
+}

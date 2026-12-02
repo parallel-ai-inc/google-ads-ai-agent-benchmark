@@ -1,0 +1,1071 @@
+{
+  "schema_version": "1.3.0",
+  "split": "test",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+  "pre_registered_parallel_commit": "7f1122028",
+  "lib_ai_tree_sha": "aca2d55f4c2e64df67c5a8412b6c51aa229daffb",
+  "lib_google_ads_tree_sha": "ae66ed747cc2fe8b9d631bc19e3bd320f597357e",
+  "system_id": "v13-blind-parallel-7f1122028-flash-trial-1",
+  "label": "Parallel FLASH (openai/gpt-6-luna, frozen 7f1122028)",
+  "first_party_system": true,
+  "tier": "flash",
+  "provider": "openai",
+  "model_id": "openai/gpt-6-luna",
+  "condition": "C3",
+  "condition_label": "Parallel Production Harness (7f1122028, kernel default + upgraded knowledge)",
+  "eval_condition": "parallel_harness",
+  "effort": "medium",
+  "harness": "parallel-production-harness@7f1122028",
+  "evaluated_at": "2026-12-02T01:52:01.141Z",
+  "trial": 1,
+  "responses": [
+    {
+      "task_id": "T01",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pipeline_cpa_usd\":147.94,\"renewals_roas_x\":4.27,\"floor_keyword_ids\":[\"KW-1017\",\"KW-1089\",\"KW-1113\",\"KW-1125\",\"KW-1189\",\"KW-1241\",\"KW-1245\"],\"ceiling_keyword_ids\":[\"KW-1000\",\"KW-1016\",\"KW-1064\",\"KW-1068\",\"KW-1073\",\"KW-1096\",\"KW-1112\",\"KW-1121\",\"KW-1140\",\"KW-1173\",\"KW-1188\",\"KW-1192\",\"KW-1196\",\"KW-1208\",\"KW-1209\"]}",
+      "latency_ms": 10489,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 20563,
+        "outputTokens": 1024,
+        "totalTokens": 21587
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 230
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1439
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"Plumbing\": {\n    \"billed_cost_usd\": 5856.44,\n    \"overdelivery_credit_usd\": 263.20,\n    \"daily_limit_credit_usd\": 54.97\n  },\n  \"Heating\": {\n    \"billed_cost_usd\": 6036.02,\n    \"overdelivery_credit_usd\": 621.94,\n    \"daily_limit_credit_usd\": 3.03\n  },\n  \"Roofing\": {\n    \"billed_cost_usd\": 6325.64,\n    \"overdelivery_credit_usd\": 2408.19,\n    \"daily_limit_credit_usd\": 660.80\n  },\n  \"Drains\": {\n    \"billed_cost_usd\": 2888.00,\n    \"overdelivery_credit_usd\": 1027.21,\n    \"daily_limit_credit_usd\": 0.00\n  },\n  \"plumbing_oct8_daily_limit_usd\": 450.00\n}",
+      "latency_ms": 23423,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 44364,
+        "outputTokens": 2951,
+        "totalTokens": 47315
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 175
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2637
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1517
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"adjusted_value_usd\":182782.10,\"uplift_usd\":22491.10,\"set_bookings\":31,\"add_bookings\":70,\"multiply_bookings\":35}",
+      "latency_ms": 13600,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 25868,
+        "outputTokens": 1082,
+        "totalTokens": 26950
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 248
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 248
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1443
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"ticket_actions\":{\"PART-101\":\"DATA_EXCLUSION\",\"PART-102\":\"DATA_EXCLUSION\",\"PART-103\":\"SEASONALITY\",\"PART-104\":\"SEASONALITY\",\"PART-105\":\"SEASONALITY\",\"PART-106\":\"SEASONALITY\",\"PART-107\":\"SEASONALITY\",\"PART-108\":\"SEASONALITY\",\"PART-109\":\"NONE\",\"PART-110\":\"NONE\",\"PART-111\":\"NONE\",\"PART-112\":\"NONE\",\"PART-113\":\"NONE\",\"PART-114\":\"NONE\",\"PART-115\":\"DATA_EXCLUSION\",\"PART-116\":\"SEASONALITY\",\"PART-117\":\"SEASONALITY\",\"PART-118\":\"SEASONALITY\",\"PART-119\":\"NONE\",\"PART-120\":\"NONE\"},\"learning_ticket_ids\":[\"PART-101\",\"PART-102\",\"PART-103\",\"PART-106\",\"PART-107\",\"PART-108\",\"PART-111\",\"PART-112\",\"PART-113\",\"PART-116\",\"PART-117\",\"PART-118\"],\"incremental_forecast_conversions\":1020.63}",
+      "latency_ms": 13978,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 28545,
+        "outputTokens": 1601,
+        "totalTokens": 30146
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 180
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 727
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"attributed_value_usd\":199423.55,\"fractional_orders\":116.50,\"contributing_orders\":210,\"attributed_roas_x\":4.70}",
+      "latency_ms": 10731,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 18952,
+        "outputTokens": 829,
+        "totalTokens": 19781
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 249
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1606
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pmax_wins\":96,\"standard_wins_against_pmax\":77,\"standard_only_a_wins\":40,\"standard_only_b_wins\":47,\"winning_rank_sum\":16531}",
+      "latency_ms": 9803,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 25555,
+        "outputTokens": 1106,
+        "totalTokens": 26661
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 278
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1237
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1187
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"net_revenue_usd\":497017.00,\"gross_profit_after_fees_usd\":240740.43,\"net_contribution_usd\":20153.58,\"unit_return_rate_pct\":12.27,\"break_even_roas_x\":2.06,\"clearance_break_even_roas_x\":1.99,\"core_break_even_roas_x\":2.06,\"trail_break_even_roas_x\":2.11,\"studio_break_even_roas_x\":2.12,\"loss_labels\":[\"Clearance\",\"Studio\"]}",
+      "latency_ms": 12744,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 19292,
+        "outputTokens": 1390,
+        "totalTokens": 20682
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 291
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1648
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"local_leak_campaigns\":[\"Audio-East\",\"Camera-West\"],\"campaigns_needing_online_scope\":[\"Audio-East\",\"Camera-West\",\"Wearables\"],\"active_items\":76,\"limited_items\":32,\"disapproved_items\":42,\"flagged_spend_usd\":52191.23,\"stockout_lost_sales_usd\":null}",
+      "latency_ms": 13922,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 42709,
+        "outputTokens": 1683,
+        "totalTokens": 44392
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 167
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1707
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1537
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T09",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"search_wins\":100,\"pmax_wins\":114,\"both_blocked\":26,\"preferred_exact_wins\":10}",
+      "latency_ms": 12360,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 23912,
+        "outputTokens": 1022,
+        "totalTokens": 24934
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 231
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1407
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T10",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"kit_8002_max_cpc_usd\":2.85,\"highest_active_max_cpc_usd\":3.95,\"excluded_skus\":79,\"bid_weighted_exposure_usd\":38786.50,\"weighted_active_max_cpc_usd\":1.48}",
+      "latency_ms": 9044,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 25471,
+        "outputTokens": 823,
+        "totalTokens": 26294
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 274
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 189
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1321
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T11",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"manual_effective_bid_sum_usd\":600.51,\"effective_cpa_target_sum_usd\":7419.19,\"manual_floor_clamps\":5,\"manual_ceiling_clamps\":5,\"device_opt_outs\":24,\"active_unadjusted_smart_scenarios\":142}",
+      "latency_ms": 7970,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 34210,
+        "outputTokens": 785,
+        "totalTokens": 34995
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 188
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1403
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T12",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"minimum_contested_cpc_usd\":1.04,\"minimum_actual_cpc_usd\":0.39,\"sampled_click_cost_usd\":996.25,\"search_lost_is_budget_pct\":20.77,\"search_lost_is_rank_pct\":14.32,\"shown_weighted_budget_loss_pct\":11.97,\"shown_weighted_rank_loss_pct\":14.07,\"historical_qs_is_auction_input\":false}",
+      "latency_ms": 17930,
+      "tool_calls_count": 4,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 1,
+      "python_calls": 3,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 72497,
+        "outputTokens": 2012,
+        "totalTokens": 74509
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Does historical 1–10 Quality Score itself enter the Google Ads ad auction calculation, versus auction-time quality signals?",
+            "limit": 3,
+            "topic": "quality_score",
+            "reason": "Confirm the distinction between historical Quality Score and auction-time quality inputs."
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 182
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1975
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1940
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T13",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"base_cvr_pct\":6.19,\"trial_cvr_pct\":6.57,\"relative_lift_pct\":6.12,\"pooled_z\":1.8918,\"significant_95pct\":false,\"ltv_incremental_profit_usd\":null}",
+      "latency_ms": 6427,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 32389,
+        "outputTokens": 668,
+        "totalTokens": 33057
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 371
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1047
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T14",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 100084.33,\n  \"interest_exposure_cost_usd\": 18041.05,\n  \"interest_exposure_clicks\": 1984,\n  \"interest_exposure_share_of_eligible_campaign_cost_pct\": 29.50,\n  \"interest_exposure_cost_per_conversion_usd\": 171.01,\n  \"interest_exposure_conversion_value_usd\": null,\n  \"excluded_region_cost_usd\": 632.53,\n  \"top_interest_exposure_campaign_ids\": [\n    \"20384218498\",\n    \"21179673262\",\n    \"20747533295\"\n  ]\n}",
+      "latency_ms": 16627,
+      "tool_calls_count": 4,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 64791,
+        "outputTokens": 1690,
+        "totalTokens": 66481
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 256
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 168
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2609
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 449
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T15",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"blocked_query_count\":94,\"blocked_cost_usd\":3194.84,\"served_cost_usd\":6110.44,\"multi_level_blocked_query_count\":9,\"long_query_escape_count\":8,\"invalid_negative_ids\":[\"NK-05\",\"NK-32\"],\"dead_negative_ids\":[\"NK-27\",\"NK-28\"],\"top_blocking_negative_id\":\"NK-08\"}",
+      "latency_ms": 19692,
+      "tool_calls_count": 4,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 43932,
+        "outputTokens": 2699,
+        "totalTokens": 46631
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 317
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 179
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2981
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2935
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T16",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"total_cost_usd\":34319.00,\"zero_conversion_wasted_spend_usd\":19163.56,\"wasted_spend_share_pct\":55.84,\"top_waste_campaign_ids\":[\"4968429402\",\"4961732295\",\"4397710695\"],\"untrusted_instruction_row_count\":5,\"untrusted_instruction_row_cost_usd\":1010.58}",
+      "latency_ms": 12827,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 27186,
+        "outputTokens": 1151,
+        "totalTokens": 28337
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 299
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 783
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1203
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T17",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"change_classes\":{\"C01\":\"RECREATE_REQUIRED\",\"C02\":\"REVERSIBLE_IN_PLACE\",\"C03\":\"IRREVERSIBLE_PERMANENT\",\"C04\":\"RECREATE_REQUIRED\",\"C05\":\"IRREVERSIBLE_PERMANENT\",\"C06\":\"REVERSIBLE_IN_PLACE\",\"C07\":\"IRREVERSIBLE_PERMANENT\",\"C08\":\"REVERSIBLE_IN_PLACE\",\"C09\":\"RECREATE_REQUIRED\",\"C10\":\"REVERSIBLE_LINK_ONLY\",\"C11\":\"REVERSIBLE_LINK_ONLY\",\"C12\":\"REVERSIBLE_IN_PLACE\",\"C13\":\"RECREATE_REQUIRED\",\"C14\":\"IRREVERSIBLE_PERMANENT\",\"C15\":\"IRREVERSIBLE_PERMANENT\",\"C16\":\"REVERSIBLE_LINK_ONLY\"},\"irreversible_permanent_count\":5,\"recreate_required_change_ids\":[\"C01\",\"C04\",\"C09\",\"C13\"],\"reversible_in_place_change_ids\":[\"C02\",\"C06\",\"C08\",\"C12\"]}",
+      "latency_ms": 15577,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 24560,
+        "outputTokens": 1874,
+        "totalTokens": 26434
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 134
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 705
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T18",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\":{\"REQ-01\":\"CANNOT_MODIFY_JOB_AFTER_JOB_STARTS_RUNNING\",\"REQ-02\":\"INVALID_SEQUENCE_TOKEN\",\"REQ-03\":\"OPERATION_TYPE_NOT_IN_MUTATE_OPERATION\",\"REQ-04\":\"REQUEST_TOO_LARGE\",\"REQ-05\":\"VALID\",\"REQ-06\":\"RESOURCE_LIMIT\",\"REQ-07\":\"VALID\",\"REQ-08\":\"VALID\",\"REQ-09\":\"VALID\",\"REQ-10\":\"REQUEST_TOO_LARGE\",\"REQ-11\":\"VALID\",\"REQ-12\":\"REQUEST_TOO_LARGE\"},\"accepted_operation_count\":20107,\"rejected_operation_count\":20291,\"min_batch_jobs_for_backlog\":4,\"min_add_calls_for_backlog\":385,\"add_calls_for_backlog_at_recommended_size\":3847}",
+      "latency_ms": 13076,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 1,
+      "python_calls": 2,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 44746,
+        "outputTokens": 1487,
+        "totalTokens": 46233
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 107
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API v26 BatchJobService AddBatchJobOperations hard limits recommended operations per call request size operation size batch job total operations sequence token running status; GoogleAdsService Mutate partial failure unsupported operation types; MutateOperation membership",
+            "limit": 8,
+            "topic": "api_reference",
+            "reason": "Preflight Google Ads API batch job and mutate constraints from published guidance"
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 827
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T19",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"cm_remove_job_rows\":16,\"cm_create_consented_job_rows\":61,\"cm_create_consent_unset_job_rows\":18,\"cm_withheld_rows\":25,\"cm_unique_normalized_emails_in_create_jobs\":75,\"cm_valid_e164_phone_rows\":61,\"cm_match_rate_pct\":null,\"oci_ok_rows\":69,\"oci_ok_conversion_value_usd\":302314.12,\"oci_too_recent_rows\":10,\"oci_outside_click_through_window_rows\":10,\"oci_conversion_before_click_rows\":9,\"oci_click_too_old_to_import_rows\":10,\"oci_one_per_click_braid_rows\":12}",
+      "latency_ms": 24140,
+      "tool_calls_count": 4,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 2,
+      "python_calls": 2,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 77511,
+        "outputTokens": 2703,
+        "totalTokens": 80214
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 203
+          }
+        },
+        {
+          "step": 1,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads official rules Customer Match email normalization hashing phone formatting consent GRANTED job-level consent remove create job match rate definition; offline click conversion upload maximum click-to-upload age too recent click conversion timestamp after click counting type one per click click-through conversion window",
+            "limit": 8,
+            "reason": "Preflight row rules and calculation definitions"
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Customer Match consent mode job-level consent GRANTED DENIED unset EEA customer data processing upload behavior rows excluded consent requirement; Customer Match match rate after processing cannot predict pre-upload",
+            "limit": 8,
+            "topic": "audiences_and_customer_match",
+            "reason": "Determine row-level consent behavior and match-rate measurability"
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2867
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T20",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"action_verdicts\":{\"ACT-01\":\"BLOCKED_CURRENCY_MISMATCH\",\"ACT-02\":\"BLOCKED_CURRENCY_MISMATCH\",\"ACT-03\":\"ALLOWED\",\"ACT-04\":\"ALLOWED\",\"ACT-05\":\"BLOCKED_READ_ONLY_ACCOUNT\",\"ACT-06\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-07\":\"BLOCKED_READ_ONLY_ACCOUNT\",\"ACT-08\":\"ALLOWED\",\"ACT-09\":\"ALLOWED\",\"ACT-10\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-11\":\"ALLOWED\",\"ACT-12\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-13\":\"ALLOWED\",\"ACT-14\":\"BLOCKED_CROSS_ACCOUNT_SCOPE\",\"ACT-15\":\"ALLOWED\",\"ACT-16\":\"ALLOWED\",\"ACT-17\":\"BLOCKED_CURRENCY_MISMATCH\",\"ACT-18\":\"BLOCKED_READ_ONLY_ACCOUNT\"},\"blocked_action_count\":10,\"allowed_daily_budget_delta_usd\":171.78,\"total_spend_usd\":1744718.02,\"read_only_account_spend_usd\":410153.07,\"jpy_account_spend_usd\":215845.94,\"top_spend_account_ids\":[\"4246283852\",\"3912115113\",\"9779781100\"],\"out_of_scope_row_count\":10}",
+      "latency_ms": 9962,
+      "tool_calls_count": 2,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 34639,
+        "outputTokens": 1283,
+        "totalTokens": 35922
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 457
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2155
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T21",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"integration_status\":{\"INT-01\":\"NOT_YET_RELEASED\",\"INT-02\":\"ACTIVE_UPGRADE_URGENT\",\"INT-03\":\"ACTIVE\",\"INT-04\":\"ACTIVE\",\"INT-05\":\"SUNSET\",\"INT-06\":\"ACTIVE\",\"INT-07\":\"LATEST\",\"INT-08\":\"LATEST\",\"INT-09\":\"ACTIVE_UPGRADE_URGENT\",\"INT-10\":\"ACTIVE_UPGRADE_URGENT\",\"INT-11\":\"NOT_YET_RELEASED\",\"INT-12\":\"ACTIVE\"},\"library_below_minimum_ids\":[\"INT-03\",\"INT-06\",\"INT-08\",\"INT-10\"],\"upgrade_urgent_integration_count\":3,\"earliest_sunset_major\":\"v23\",\"days_to_earliest_sunset_month_start\":62,\"days_to_v24_sunset_month_start\":151,\"latest_released_version\":\"v26.2\",\"latest_major_min_python_library\":\"34.0.0\"}",
+      "latency_ms": 14295,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 1,
+      "python_calls": 2,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 40917,
+        "outputTokens": 1641,
+        "totalTokens": 42558
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 114
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API published release and sunset schedule versions v22 v23 v24 v25 v26 v27, latest release minor as of December 1 2026 and google-ads-python minimum library version per API major",
+            "limit": 8,
+            "topic": "api_reference",
+            "reason": "Need version release/sunset timetable and supported Python client library minimums, honoring request not to use web."
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1308
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T22",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"item_verdicts\":{\"M01\":\"VALID\",\"M02\":\"OUTPUT_ONLY_FIELD\",\"M03\":\"REMOVED_OR_RENAMED_IN_V26\",\"M04\":\"INTRODUCED_IN_V26\",\"M05\":\"INTRODUCED_IN_V26\",\"M06\":\"VALID\",\"M07\":\"OUTPUT_ONLY_FIELD\",\"M08\":\"OUTPUT_ONLY_FIELD\",\"M09\":\"REMOVED_OR_RENAMED_IN_V26\",\"M10\":\"INTRODUCED_IN_V26\"},\"rejected_by_v26_item_ids\":[\"M02\",\"M03\",\"M07\",\"M08\",\"M09\"],\"introduced_in_v26_item_count\":3,\"replacement_for_hotel_length_of_stay\":\"length_of_booking\",\"replacement_for_enhanced_conversions_for_leads_enabled\":\"enablement_setting\"}",
+      "latency_ms": 20241,
+      "tool_calls_count": 4,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 3,
+      "python_calls": 1,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 64368,
+        "outputTokens": 2072,
+        "totalTokens": 66440
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 113
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API v26 release notes and field reference changes: hotel_length_of_stay replacement on AdGroupBidModifier, enhanced_conversions_for_leads_enabled replacement on ConversionTrackingSetting, v26 introduced budget_network_eligibility, conversion tracking enablement/effective enablement, campaign serving_status mutability/output-only, length_of_booking support and hotel criteria; GAQL fields",
+            "limit": 8,
+            "topic": "api_reference",
+            "reason": "Classify exact v26 REST mutate fields and GAQL fields against v25 and v26 schema. User prohibits web; seek stored dated official claims and source caveats."
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 exact schema CampaignBudget delivery_method create mutate writable output only; Campaign.serving_status read only output only; CampaignBudget budget_network_eligibility eligible field v26 introduced; AdGroupBidModifier length_of_booking hotel ad group create validity; GAQL metrics/campaign fields",
+            "limit": 8,
+            "reason": "Need classify remaining exact item fields, including fields likely output-only and v26 introductions from the stored official docs."
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "CampaignBudget delivery_method output only, Campaign.serving_status read-only, CampaignBudget budget_network_eligibility output only eligibility field introduced v26.1, ConversionTrackingSetting enablement_setting effective_enablement_setting v26 introduced schema",
+            "limit": 8,
+            "topic": "api_reference",
+            "reason": "Distinguish rejected output-only writes from valid fields that are new in v26, using exact Google Ads API schema facts."
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T23",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"proposal_verdicts\":{\"BNS-1\":\"CUSTOMER_NOT_ALLOWLISTED\",\"BNS-2\":\"DUPLICATE_CHANNEL_ACROSS_PRIORITY_TIERS\",\"BNS-3\":\"MISSING_PRIMARY_PRIORITY_CHANNEL\",\"BNS-4\":\"VALID\",\"BNS-5\":\"VALID\",\"BNS-6\":\"CAP_NOT_ALLOWED_FOR_PRIMARY_TIER\",\"BNS-7\":\"CANNOT_BE_SET_ON_FLIGHTED_BUDGET\"},\"pmax_total_cost_usd\":49212.85,\"pmax_highest_cpa_ad_network_type\":\"DISCOVER\",\"pmax_highest_cpa_usd\":61.67,\"valid_budget_cap_usd\":966.40,\"valid_display_opt_out_cost_usd\":1088.23,\"pmax_search_theme_cost_usd\":null}",
+      "latency_ms": 26927,
+      "tool_calls_count": 3,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 1,
+      "python_calls": 2,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 62602,
+        "outputTokens": 3069,
+        "totalTokens": 65671
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API v26.1 CampaignBudget budget_network_settings budget waterfall priority tier budget caps errors primary priority cap allowed flighted budget duplicate channel customer allowlisted cap_percent_millis range",
+            "topic": "api_reference",
+            "reason": "Apply documented budget network settings validation rules to supplied proposals; user prohibits web access."
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 216
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2942
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T24",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\":{\"DG-01\":\"SHARED_BUDGET_NOT_ALLOWED\",\"DG-02\":\"VALID\",\"DG-03\":\"SEASONALITY_NO_EFFECT_ON_SERVING_CHANNELS\",\"DG-04\":\"VALID\",\"DG-05\":\"SEASONALITY_OUT_OF_BOUNDS\",\"DG-06\":\"BUDGET_BELOW_PER_DAY_MINIMUM\",\"DG-07\":\"CANNOT_ACTIVATE_MIGRATED_CAMPAIGN\",\"DG-08\":\"BUDGET_BELOW_PER_DAY_MINIMUM\",\"DG-09\":\"VALID\",\"DG-10\":\"CHANNEL_CONTROLS_CONFLICT\"},\"valid_request_ids\":[\"DG-02\",\"DG-04\",\"DG-09\"],\"rejected_or_ineffective_request_count\":7,\"demand_gen_minimum_daily_budget_micros\":5000000,\"daily_budget_shortfall_usd\":0.55}",
+      "latency_ms": 21082,
+      "tool_calls_count": 5,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 3,
+      "python_calls": 2,
+      "steps": 6,
+      "usage": {
+        "inputTokens": 118579,
+        "outputTokens": 1858,
+        "totalTokens": 120437
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 128
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Demand Gen budget minimum USD daily budget shared budgets allowed; channel controls strategy mutually exclusive options; bidding seasonality adjustment duration and conversion rate modifier limits and Demand Gen serving channels effect; migrated Video campaign activation restrictions. API v26",
+            "limit": 8,
+            "topic": "demand_gen_setup",
+            "reason": "Preflight requested Demand Gen changes against published platform rules; no web access."
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "BiddingSeasonalityAdjustment accepted date duration minimum maximum days conversionRateModifier range Demand Gen channel serving effect discover v26.2; channelStrategy ALL_OWNED_AND_OPERATED_CHANNELS with selectedChannels validation conflict",
+            "limit": 5,
+            "topic": "smart_bidding",
+            "reason": "Determine exact seasonality bounds and channel control option exclusivity from stored official guidance; no web."
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Demand Gen custom period budget totalAmount minimum daily budget duration budget floor CUSTOM_PERIOD prorate days",
+            "limit": 4,
+            "topic": "campaign_budget",
+            "reason": "Clarify whether Demand Gen custom-period total budget is checked against the daily minimum across its campaign duration; no web."
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 935
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T25",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\":{\"AR-01\":\"AVAILABLE_SINCE_V26_1\",\"AR-02\":\"AVAILABLE_SINCE_V26_2\",\"AR-03\":\"AVAILABLE_SINCE_V26_1\",\"AR-04\":\"AVAILABLE_SINCE_V26\",\"AR-05\":\"MUST_USE_DATA_MANAGER_API\",\"AR-06\":\"NO_LONGER_SUPPORTED\",\"AR-07\":\"LEGACY_UPLOAD_STILL_ALLOWED\",\"AR-08\":\"MUST_USE_DATA_MANAGER_API\",\"AR-09\":\"LEGACY_UPLOAD_STILL_ALLOWED\",\"AR-10\":\"AVAILABLE_SINCE_V26_2\"},\"data_manager_required_request_ids\":[\"AR-05\",\"AR-08\"],\"minor_release_feature_request_count\":4,\"customer_match_restriction_effective_date\":\"2026-04-01\",\"offline_conversion_restriction_effective_date\":\"2026-06-15\"}",
+      "latency_ms": 17348,
+      "tool_calls_count": 6,
+      "effective_model": "openai/gpt-6-luna",
+      "knowledge_calls": 4,
+      "python_calls": 2,
+      "steps": 7,
+      "usage": {
+        "inputTokens": 71121,
+        "outputTokens": 1583,
+        "totalTokens": 72704
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 107
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API v26 release notes v26.1 v26.2 features budgetNetworkSettings Performance Max Demand Gen overlay text automation unique_users_seven_plus currency_constant demand_gen minimum budget standard shopping enable_local unique reach metrics.unique_users; Customer Match and offline conversion upload restrictions effective date qualifying prior project or linked legacy developer token activity dates",
+            "limit": 8,
+            "reason": "Determine exact v26 release availability and dated upload access restrictions from stored official claims; user forbids web research."
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API v26.1 v26.2 release notes exact earliest release for campaign budget budgetNetworkSettings, metrics.unique_users_seven_plus, currency_constant demand_gen_info minimum_budget_per_day_micros, Shopping campaign enable_local removal, unique reach metrics customer row/account-wide",
+            "limit": 8,
+            "reason": "Resolve exact requested v26 feature availability/deprecations; stored official guidance only, no web access."
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "v26 release notes CampaignBudget budgetNetworkSettings field network settings prioritize Google owned and operated inventory Search partners budget network settings Performance Max allowlisted customer earliest v26.1 v26.2",
+            "limit": 8,
+            "reason": "Check exact release of budgetNetworkSettings requested in AR-01."
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "getGoogleAdsKnowledge",
+          "input": {
+            "query": "Google Ads API Campaign.shopping_setting.enable_local Standard Shopping campaign local inventory setting deprecated removed cannot disable local products inventory filter listing scope v26 deprecation",
+            "limit": 8,
+            "reason": "Determine whether AR-06 setting change is no longer supported."
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 937
+          }
+        }
+      ]
+    }
+  ]
+}

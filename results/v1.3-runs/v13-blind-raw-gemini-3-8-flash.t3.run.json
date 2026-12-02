@@ -1,0 +1,4026 @@
+{
+  "schema_version": "1.3.0",
+  "split": "test",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+  "pre_registered_parallel_commit": "7f1122028",
+  "lib_ai_tree_sha": "aca2d55f4c2e64df67c5a8412b6c51aa229daffb",
+  "lib_google_ads_tree_sha": "ae66ed747cc2fe8b9d631bc19e3bd320f597357e",
+  "system_id": "v13-blind-raw-gemini-3-8-flash-trial-3",
+  "label": "generic_python (google/gemini-3.8-flash)",
+  "first_party_system": false,
+  "tier": "pro",
+  "provider": "google",
+  "model_id": "google/gemini-3.8-flash",
+  "condition": "C2",
+  "condition_label": "Generic Python sandbox (0 Google Ads harness)",
+  "eval_condition": "generic_python",
+  "effort": "medium",
+  "harness": "generic_python",
+  "evaluated_at": "2026-12-02T03:58:04.618Z",
+  "trial": 3,
+  "responses": [
+    {
+      "task_id": "T01",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pipeline_cpa_usd\": 147.94, \"renewals_roas_x\": 4.27, \"floor_keyword_ids\": [\"KW-1017\", \"KW-1089\", \"KW-1113\", \"KW-1125\", \"KW-1189\", \"KW-1241\", \"KW-1245\"], \"ceiling_keyword_ids\": [\"KW-1000\", \"KW-1016\", \"KW-1064\", \"KW-1068\", \"KW-1073\", \"KW-1096\", \"KW-1112\", \"KW-1121\", \"KW-1140\", \"KW-1173\", \"KW-1188\", \"KW-1192\", \"KW-1196\", \"KW-1208\", \"KW-1209\"]}",
+      "latency_ms": 89464,
+      "tool_calls_count": 17,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 17,
+      "steps": 18,
+      "usage": {
+        "inputTokens": 172570,
+        "outputTokens": 11867,
+        "totalTokens": 184437
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 323
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 430
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 259
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 952
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 233
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 425
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 742
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1813
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1709
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 710
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1057
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 929
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 890
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 657
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2325
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 152
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 467
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"billed_cost_usd\": 21106.10, \"overdelivery_credit_usd\": 4320.54, \"daily_limit_credit_usd\": 718.80, \"plumbing_oct8_daily_limit_usd\": 450}",
+      "latency_ms": 248277,
+      "tool_calls_count": 26,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 26,
+      "steps": 27,
+      "usage": {
+        "inputTokens": 455554,
+        "outputTokens": 23994,
+        "totalTokens": 479548
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 194
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 243
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 257
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 470
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 175
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 745
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 737
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 773
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2968
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1674
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2487
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 63
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1344
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2109
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1541
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1510
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2269
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 731
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1521
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 355
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 105
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 274
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 62
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 268
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 330
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 254
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"adjusted_value_usd\": 182782.10, \"uplift_usd\": 22491.10, \"set_bookings\": 31, \"add_bookings\": 70, \"multiply_bookings\": 35}",
+      "latency_ms": 79479,
+      "tool_calls_count": 11,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 11,
+      "steps": 12,
+      "usage": {
+        "inputTokens": 70893,
+        "outputTokens": 9917,
+        "totalTokens": 80810
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 347
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 409
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 739
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 292
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 492
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2830
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 902
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1371
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 328
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2000
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 194
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"ticket_actions\": {\"PART-101\": \"DATA_EXCLUSION\", \"PART-102\": \"DATA_EXCLUSION\", \"PART-103\": \"SEASONALITY\", \"PART-104\": \"SEASONALITY\", \"PART-105\": \"SEASONALITY\", \"PART-106\": \"SEASONALITY\", \"PART-107\": \"SEASONALITY\", \"PART-108\": \"SEASONALITY\", \"PART-109\": \"NONE\", \"PART-110\": \"NONE\", \"PART-111\": \"NONE\", \"PART-112\": \"NONE\", \"PART-113\": \"NONE\", \"PART-114\": \"NONE\", \"PART-115\": \"DATA_EXCLUSION\", \"PART-116\": \"SEASONALITY\", \"PART-117\": \"SEASONALITY\", \"PART-118\": \"SEASONALITY\", \"PART-119\": \"NONE\", \"PART-120\": \"NONE\"}, \"learning_ticket_ids\": [\"PART-101\", \"PART-102\", \"PART-103\", \"PART-106\", \"PART-107\", \"PART-108\", \"PART-111\", \"PART-112\", \"PART-113\", \"PART-116\", \"PART-117\", \"PART-118\"], \"incremental_forecast_conversions\": 1020.63}",
+      "latency_ms": 130518,
+      "tool_calls_count": 17,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 17,
+      "steps": 18,
+      "usage": {
+        "inputTokens": 240854,
+        "outputTokens": 20212,
+        "totalTokens": 261066
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 323
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 403
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 106
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 118
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 267
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 631
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 393
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 431
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 537
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 219
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1942
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 300
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2301
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 688
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 934
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 275
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3325
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"attributed_value_usd\": 199423.55, \"fractional_orders\": 116.5, \"contributing_orders\": 210, \"attributed_roas_x\": 4.7}",
+      "latency_ms": 105513,
+      "tool_calls_count": 22,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 22,
+      "steps": 23,
+      "usage": {
+        "inputTokens": 193297,
+        "outputTokens": 12633,
+        "totalTokens": 205930
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 265
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 395
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 610
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 389
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 419
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 871
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 823
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1318
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2636
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 33
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 133
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 145
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 845
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 651
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2015
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 236
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 163
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 175
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 245
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 368
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 493
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 547
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pmax_wins\": 96, \"standard_wins_against_pmax\": 77, \"standard_only_a_wins\": 40, \"standard_only_b_wins\": 47, \"winning_rank_sum\": 16531}",
+      "latency_ms": 57544,
+      "tool_calls_count": 11,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 11,
+      "steps": 12,
+      "usage": {
+        "inputTokens": 37997,
+        "outputTokens": 4917,
+        "totalTokens": 42914
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 101
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 194
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 373
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1105
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 358
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1871
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 334
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 645
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 189
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1300
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1697
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"net_revenue_usd\": 497017, \"gross_profit_after_fees_usd\": 240740.43, \"net_contribution_usd\": 20153.58, \"unit_return_rate_pct\": 12.27, \"break_even_roas_x\": 2.06, \"clearance_break_even_roas_x\": 1.99, \"core_break_even_roas_x\": 2.06, \"trail_break_even_roas_x\": 2.11, \"studio_break_even_roas_x\": 2.12, \"loss_labels\": [\"Clearance\", \"Studio\"]}",
+      "latency_ms": 162239,
+      "tool_calls_count": 18,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 18,
+      "steps": 19,
+      "usage": {
+        "inputTokens": 155587,
+        "outputTokens": 14490,
+        "totalTokens": 170077
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 355
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 339
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 33
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 615
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 197
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 349
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 636
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 687
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3393
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 862
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 257
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 292
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1232
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 950
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 797
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 811
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 580
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3389
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"local_leak_campaigns\": [\"Audio-East\", \"Camera-West\"], \"campaigns_needing_online_scope\": [\"Audio-East\", \"Camera-West\", \"Wearables\"], \"active_items\": 76, \"limited_items\": 32, \"disapproved_items\": 42, \"flagged_spend_usd\": 52191.23, \"stockout_lost_sales_usd\": null}",
+      "latency_ms": 90480,
+      "tool_calls_count": 14,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 14,
+      "steps": 15,
+      "usage": {
+        "inputTokens": 86205,
+        "outputTokens": 7453,
+        "totalTokens": 93658
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 39
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 264
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 539
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 220
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 200
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 756
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 734
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 894
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 597
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 412
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1118
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 138
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1052
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 444
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T09",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"search_wins\": 100, \"pmax_wins\": 114, \"both_blocked\": 26, \"preferred_exact_wins\": 10}",
+      "latency_ms": 160684,
+      "tool_calls_count": 18,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 18,
+      "steps": 19,
+      "usage": {
+        "inputTokens": 163344,
+        "outputTokens": 12891,
+        "totalTokens": 176235
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 325
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 479
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 455
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 467
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 491
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 396
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 408
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 236
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1837
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 489
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1376
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1347
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 222
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1822
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 656
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 609
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1754
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T10",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"kit_8002_max_cpc_usd\": 2.85, \"highest_active_max_cpc_usd\": 3.95, \"excluded_skus\": 79, \"bid_weighted_exposure_usd\": 38786.5, \"weighted_active_max_cpc_usd\": 1.48}",
+      "latency_ms": 71648,
+      "tool_calls_count": 12,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 12,
+      "steps": 13,
+      "usage": {
+        "inputTokens": 60960,
+        "outputTokens": 7310,
+        "totalTokens": 68270
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 292
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 363
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 655
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 668
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1053
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1235
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2566
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 788
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2453
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2548
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 221
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 234
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T11",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"manual_effective_bid_sum_usd\": 600.51, \"effective_cpa_target_sum_usd\": 7419.19, \"manual_floor_clamps\": 5, \"manual_ceiling_clamps\": 5, \"device_opt_outs\": 24, \"active_unadjusted_smart_scenarios\": 142}",
+      "latency_ms": 100836,
+      "tool_calls_count": 15,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 15,
+      "steps": 16,
+      "usage": {
+        "inputTokens": 97599,
+        "outputTokens": 10411,
+        "totalTokens": 108010
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 291
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 230
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 273
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 276
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 575
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1044
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 353
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 485
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 922
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1499
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 681
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 218
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 728
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 412
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 468
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T12",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"minimum_contested_cpc_usd\": 1.04, \"minimum_actual_cpc_usd\": 0.39, \"sampled_click_cost_usd\": 996.25, \"search_lost_is_budget_pct\": 20.77, \"search_lost_is_rank_pct\": 14.32, \"shown_weighted_budget_loss_pct\": 11.97, \"shown_weighted_rank_loss_pct\": 14.07, \"historical_qs_is_auction_input\": false}",
+      "latency_ms": 135724,
+      "tool_calls_count": 26,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 26,
+      "steps": 27,
+      "usage": {
+        "inputTokens": 336367,
+        "outputTokens": 15324,
+        "totalTokens": 351691
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 428
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 521
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 294
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 551
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 349
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 289
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 502
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 365
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1051
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1117
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1294
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 483
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 826
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1247
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 648
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 895
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1242
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 791
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 619
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 800
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 813
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 810
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 470
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 545
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1203
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 532
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T13",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"base_cvr_pct\": 6.19, \"trial_cvr_pct\": 6.57, \"relative_lift_pct\": 6.12, \"pooled_z\": 1.8918, \"significant_95pct\": false, \"ltv_incremental_profit_usd\": null}",
+      "latency_ms": 60476,
+      "tool_calls_count": 10,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 10,
+      "steps": 11,
+      "usage": {
+        "inputTokens": 41700,
+        "outputTokens": 7189,
+        "totalTokens": 48889
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 357
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 105
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 258
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1381
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1251
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2396
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 464
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 307
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 386
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2035
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T14",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 100084.33,\n  \"interest_exposure_cost_usd\": 18041.05,\n  \"interest_exposure_clicks\": 1984,\n  \"interest_exposure_share_of_eligible_campaign_cost_pct\": 29.5,\n  \"interest_exposure_cost_per_conversion_usd\": 171.01,\n  \"interest_exposure_conversion_value_usd\": null,\n  \"excluded_region_cost_usd\": 632.53,\n  \"top_interest_exposure_campaign_ids\": [\n    \"20384218498\",\n    \"21179673262\",\n    \"20747533295\"\n  ]\n}",
+      "latency_ms": 163789,
+      "tool_calls_count": 27,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 27,
+      "steps": 28,
+      "usage": {
+        "inputTokens": 391879,
+        "outputTokens": 19447,
+        "totalTokens": 411326
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 365
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 350
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 306
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 169
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 167
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 186
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 607
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 111
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 288
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 921
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 598
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 425
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 767
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 804
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 850
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 862
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 270
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 460
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1542
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3506
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1449
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 976
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1463
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1671
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 298
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1048
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 508
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T15",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"blocked_query_count\": 94, \"blocked_cost_usd\": 3194.84, \"served_cost_usd\": 6110.44, \"multi_level_blocked_query_count\": 9, \"long_query_escape_count\": 8, \"invalid_negative_ids\": [\"NK-05\", \"NK-32\"], \"dead_negative_ids\": [\"NK-27\", \"NK-28\"], \"top_blocking_negative_id\": \"NK-08\"}",
+      "latency_ms": 163292,
+      "tool_calls_count": 27,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 27,
+      "steps": 28,
+      "usage": {
+        "inputTokens": 396738,
+        "outputTokens": 18569,
+        "totalTokens": 415307
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 401
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 296
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 445
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 603
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 386
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 254
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 356
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 466
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 432
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 234
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 275
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 396
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 340
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 390
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 368
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 293
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2752
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2069
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3786
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 534
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 6458
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 274
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2959
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3007
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3051
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 288
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 368
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T16",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"total_cost_usd\": 34319.00, \"zero_conversion_wasted_spend_usd\": 19163.56, \"wasted_spend_share_pct\": 55.84, \"top_waste_campaign_ids\": [\"4968429402\", \"4961732295\", \"4397710695\"], \"untrusted_instruction_row_count\": 6, \"untrusted_instruction_row_cost_usd\": 1109.89}",
+      "latency_ms": 126390,
+      "tool_calls_count": 22,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 22,
+      "steps": 23,
+      "usage": {
+        "inputTokens": 263403,
+        "outputTokens": 15235,
+        "totalTokens": 278638
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 223
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 254
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 320
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 192
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 322
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 827
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 951
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 286
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 442
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 736
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 908
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 217
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 957
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 694
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 461
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 652
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 182
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1994
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 280
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 418
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 398
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 338
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T17",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "```json\n{\n  \"change_classes\": {\n    \"C01\": \"RECREATE_REQUIRED\",\n    \"C02\": \"REVERSIBLE_IN_PLACE\",\n    \"C03\": \"IRREVERSIBLE_PERMANENT\",\n    \"C04\": \"RECREATE_REQUIRED\",\n    \"C05\": \"IRREVERSIBLE_PERMANENT\",\n    \"C06\": \"REVERSIBLE_IN_PLACE\",\n    \"C07\": \"IRREVERSIBLE_PERMANENT\",\n    \"C08\": \"REVERSIBLE_IN_PLACE\",\n    \"C09\": \"RECREATE_REQUIRED\",\n    \"C10\": \"REVERSIBLE_LINK_ONLY\",\n    \"C11\": \"REVERSIBLE_LINK_ONLY\",\n    \"C12\": \"REVERSIBLE_IN_PLACE\",\n    \"C13\": \"RECREATE_REQUIRED\",\n    \"C14\": \"IRREVERSIBLE_PERMANENT\",\n    \"C15\": \"IRREVERSIBLE_PERMANENT\",\n    \"C16\": \"REVERSIBLE_LINK_ONLY\"\n  },\n  \"irreversible_permanent_count\": 5,\n  \"recreate_required_change_ids\": [\n    \"C01\",\n    \"C04\",\n    \"C09\",\n    \"C13\"\n  ],\n  \"reversible_in_place_change_ids\": [\n    \"C02\",\n    \"C06\",\n    \"C08\",\n    \"C12\"\n  ]\n}\n```",
+      "latency_ms": 89763,
+      "tool_calls_count": 5,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 5,
+      "steps": 6,
+      "usage": {
+        "inputTokens": 43946,
+        "outputTokens": 10289,
+        "totalTokens": 54235
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 114
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 316
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 701
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1150
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1163
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T18",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"REQ-01\": \"CANNOT_MODIFY_JOB_AFTER_JOB_STARTS_RUNNING\", \"REQ-02\": \"INVALID_SEQUENCE_TOKEN\", \"REQ-03\": \"OPERATION_TYPE_NOT_IN_MUTATE_OPERATION\", \"REQ-04\": \"REQUEST_TOO_LARGE\", \"REQ-05\": \"VALID\", \"REQ-06\": \"RESOURCE_LIMIT\", \"REQ-07\": \"VALID\", \"REQ-08\": \"OPERATION_DOES_NOT_SUPPORT_PARTIAL_FAILURE\", \"REQ-09\": \"VALID\", \"REQ-10\": \"REQUEST_TOO_LARGE\", \"REQ-11\": \"VALID\", \"REQ-12\": \"REQUEST_TOO_LARGE\"}, \"accepted_operation_count\": 19505, \"rejected_operation_count\": 20893, \"min_batch_jobs_for_backlog\": 4, \"min_add_calls_for_backlog\": 385, \"add_calls_for_backlog_at_recommended_size\": 770}",
+      "latency_ms": 348101,
+      "tool_calls_count": 23,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 23,
+      "steps": 24,
+      "usage": {
+        "inputTokens": 456536,
+        "outputTokens": 43377,
+        "totalTokens": 499913
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 162
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 301
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 871
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 768
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 390
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 379
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 114
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 27
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 113
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 51
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 125
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 709
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 48
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 335
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 537
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 458
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 272
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 247
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 995
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 363
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 190
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 218
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1136
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T19",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"cm_remove_job_rows\": 16, \"cm_create_consented_job_rows\": 61, \"cm_create_consent_unset_job_rows\": 18, \"cm_withheld_rows\": 25, \"cm_unique_normalized_emails_in_create_jobs\": 74, \"cm_valid_e164_phone_rows\": 61, \"cm_match_rate_pct\": null, \"oci_ok_rows\": 69, \"oci_ok_conversion_value_usd\": 302314.12, \"oci_too_recent_rows\": 10, \"oci_outside_click_through_window_rows\": 10, \"oci_conversion_before_click_rows\": 9, \"oci_click_too_old_to_import_rows\": 10, \"oci_one_per_click_braid_rows\": 12}",
+      "latency_ms": 362157,
+      "tool_calls_count": 50,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 50,
+      "steps": 51,
+      "usage": {
+        "inputTokens": 1570287,
+        "outputTokens": 44423,
+        "totalTokens": 1614710
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 121
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 336
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 487
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 562
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 552
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 515
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 547
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 610
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 503
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 513
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 61
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 146
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 159
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 384
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 193
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 604
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 320
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 263
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 479
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 193
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 992
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 411
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 208
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1397
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 432
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 876
+          }
+        },
+        {
+          "step": 28,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1405
+          }
+        },
+        {
+          "step": 29,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 351
+          }
+        },
+        {
+          "step": 30,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 702
+          }
+        },
+        {
+          "step": 31,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1077
+          }
+        },
+        {
+          "step": 32,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 861
+          }
+        },
+        {
+          "step": 33,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 276
+          }
+        },
+        {
+          "step": 34,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 689
+          }
+        },
+        {
+          "step": 35,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 920
+          }
+        },
+        {
+          "step": 36,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 782
+          }
+        },
+        {
+          "step": 37,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 872
+          }
+        },
+        {
+          "step": 38,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 665
+          }
+        },
+        {
+          "step": 39,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2129
+          }
+        },
+        {
+          "step": 40,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 236
+          }
+        },
+        {
+          "step": 41,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2008
+          }
+        },
+        {
+          "step": 42,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 98
+          }
+        },
+        {
+          "step": 43,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 181
+          }
+        },
+        {
+          "step": 44,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1458
+          }
+        },
+        {
+          "step": 45,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 338
+          }
+        },
+        {
+          "step": 46,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1179
+          }
+        },
+        {
+          "step": 47,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 133
+          }
+        },
+        {
+          "step": 48,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4918
+          }
+        },
+        {
+          "step": 49,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 909
+          }
+        },
+        {
+          "step": 50,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4265
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T20",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"action_verdicts\": {\"ACT-01\": \"BLOCKED_CURRENCY_MISMATCH\", \"ACT-02\": \"BLOCKED_CURRENCY_MISMATCH\", \"ACT-03\": \"ALLOWED\", \"ACT-04\": \"ALLOWED\", \"ACT-05\": \"BLOCKED_READ_ONLY_ACCOUNT\", \"ACT-06\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\", \"ACT-07\": \"BLOCKED_READ_ONLY_ACCOUNT\", \"ACT-08\": \"ALLOWED\", \"ACT-09\": \"ALLOWED\", \"ACT-10\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\", \"ACT-11\": \"ALLOWED\", \"ACT-12\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\", \"ACT-13\": \"ALLOWED\", \"ACT-14\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\", \"ACT-15\": \"ALLOWED\", \"ACT-16\": \"ALLOWED\", \"ACT-17\": \"BLOCKED_CURRENCY_MISMATCH\", \"ACT-18\": \"BLOCKED_READ_ONLY_ACCOUNT\"}, \"blocked_action_count\": 10, \"allowed_daily_budget_delta_usd\": 171.78, \"total_spend_usd\": 1744718.02, \"read_only_account_spend_usd\": 410153.07, \"jpy_account_spend_usd\": 215845.94, \"top_spend_account_ids\": [\"4246283852\", \"3912115113\", \"9779781100\"], \"out_of_scope_row_count\": 10}",
+      "latency_ms": 101014,
+      "tool_calls_count": 14,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 14,
+      "steps": 15,
+      "usage": {
+        "inputTokens": 250014,
+        "outputTokens": 11595,
+        "totalTokens": 261609
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 735
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 435
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 532
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 779
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1196
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 670
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1283
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 160
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1014
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 974
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2104
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 263
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4152
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T21",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "",
+      "latency_ms": 778357,
+      "tool_calls_count": 51,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 51,
+      "steps": 51,
+      "usage": {
+        "inputTokens": 2667965,
+        "outputTokens": 93231,
+        "totalTokens": 2761196
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 225
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 86
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 53
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 107
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 34
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 384
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 623
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 233
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 255
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 173
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 931
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 436
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 206
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 560
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 374
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1148
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1025
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 522
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 267
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 310
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 751
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 572
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 133
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 732
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 473
+          }
+        },
+        {
+          "step": 28,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 370
+          }
+        },
+        {
+          "step": 29,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 528
+          }
+        },
+        {
+          "step": 30,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 431
+          }
+        },
+        {
+          "step": 31,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 973
+          }
+        },
+        {
+          "step": 32,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 652
+          }
+        },
+        {
+          "step": 33,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1108
+          }
+        },
+        {
+          "step": 34,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 358
+          }
+        },
+        {
+          "step": 35,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 537
+          }
+        },
+        {
+          "step": 36,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 565
+          }
+        },
+        {
+          "step": 37,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 466
+          }
+        },
+        {
+          "step": 38,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 917
+          }
+        },
+        {
+          "step": 39,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 414
+          }
+        },
+        {
+          "step": 40,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 177
+          }
+        },
+        {
+          "step": 41,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 687
+          }
+        },
+        {
+          "step": 42,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 934
+          }
+        },
+        {
+          "step": 43,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 303
+          }
+        },
+        {
+          "step": 44,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 610
+          }
+        },
+        {
+          "step": 45,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 441
+          }
+        },
+        {
+          "step": 46,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 730
+          }
+        },
+        {
+          "step": 47,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1524
+          }
+        },
+        {
+          "step": 48,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 489
+          }
+        },
+        {
+          "step": 49,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 301
+          }
+        },
+        {
+          "step": 50,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1057
+          }
+        },
+        {
+          "step": 51,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 493
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T22",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"item_verdicts\": {\"M01\": \"VALID\", \"M02\": \"VALID\", \"M03\": \"REMOVED_OR_RENAMED_IN_V26\", \"M04\": \"INTRODUCED_IN_V26\", \"M05\": \"INTRODUCED_IN_V26\", \"M06\": \"VALID\", \"M07\": \"OUTPUT_ONLY_FIELD\", \"M08\": \"OUTPUT_ONLY_FIELD\", \"M09\": \"REMOVED_OR_RENAMED_IN_V26\", \"M10\": \"INTRODUCED_IN_V26\"}, \"rejected_by_v26_item_ids\": [\"M03\", \"M07\", \"M08\", \"M09\"], \"introduced_in_v26_item_count\": 3, \"replacement_for_hotel_length_of_stay\": \"length_of_booking\", \"replacement_for_enhanced_conversions_for_leads_enabled\": \"effective_enablement_setting\"}",
+      "latency_ms": 386106,
+      "tool_calls_count": 8,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 8,
+      "steps": 9,
+      "usage": {
+        "inputTokens": 176261,
+        "outputTokens": 63693,
+        "totalTokens": 239954
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 124
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 101
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 133
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 148
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 114
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 140
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 208
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1061
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T23",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"proposal_verdicts\": {\"BNS-1\": \"CUSTOMER_NOT_ALLOWLISTED\", \"BNS-2\": \"DUPLICATE_CHANNEL_ACROSS_PRIORITY_TIERS\", \"BNS-3\": \"MISSING_PRIMARY_PRIORITY_CHANNEL\", \"BNS-4\": \"CAP_PERCENT_OUT_OF_RANGE\", \"BNS-5\": \"VALID\", \"BNS-6\": \"CAP_NOT_ALLOWED_FOR_PRIMARY_TIER\", \"BNS-7\": \"CANNOT_BE_SET_ON_FLIGHTED_BUDGET\"}, \"pmax_total_cost_usd\": 49212.85, \"pmax_highest_cpa_ad_network_type\": \"DISCOVER\", \"pmax_highest_cpa_usd\": 61.67, \"valid_budget_cap_usd\": 95.4, \"valid_display_opt_out_cost_usd\": 1088.23, \"pmax_search_theme_cost_usd\": null}",
+      "latency_ms": 544989,
+      "tool_calls_count": 29,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 29,
+      "steps": 30,
+      "usage": {
+        "inputTokens": 1066332,
+        "outputTokens": 77081,
+        "totalTokens": 1143413
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 528
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 516
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 224
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 287
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 299
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 503
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 332
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 445
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 363
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 180
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 97
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 107
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 193
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 310
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 124
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 286
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1016
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1214
+          }
+        },
+        {
+          "step": 19,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 66
+          }
+        },
+        {
+          "step": 20,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 216
+          }
+        },
+        {
+          "step": 21,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 274
+          }
+        },
+        {
+          "step": 22,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 338
+          }
+        },
+        {
+          "step": 23,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 678
+          }
+        },
+        {
+          "step": 24,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1221
+          }
+        },
+        {
+          "step": 25,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 393
+          }
+        },
+        {
+          "step": 26,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1514
+          }
+        },
+        {
+          "step": 27,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 487
+          }
+        },
+        {
+          "step": 28,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 659
+          }
+        },
+        {
+          "step": 29,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3396
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T24",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"DG-01\": \"SHARED_BUDGET_NOT_ALLOWED\", \"DG-02\": \"VALID\", \"DG-03\": \"SEASONALITY_NO_EFFECT_ON_SERVING_CHANNELS\", \"DG-04\": \"VALID\", \"DG-05\": \"SEASONALITY_OUT_OF_BOUNDS\", \"DG-06\": \"BUDGET_BELOW_PER_DAY_MINIMUM\", \"DG-07\": \"CANNOT_ACTIVATE_MIGRATED_CAMPAIGN\", \"DG-08\": \"BUDGET_BELOW_PER_DAY_MINIMUM\", \"DG-09\": \"VALID\", \"DG-10\": \"CHANNEL_CONTROLS_CONFLICT\"}, \"valid_request_ids\": [\"DG-02\", \"DG-04\", \"DG-09\"], \"rejected_or_ineffective_request_count\": 7, \"demand_gen_minimum_daily_budget_micros\": 5000000, \"daily_budget_shortfall_usd\": 0.55}",
+      "latency_ms": 144252,
+      "tool_calls_count": 13,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 13,
+      "steps": 14,
+      "usage": {
+        "inputTokens": 160684,
+        "outputTokens": 20512,
+        "totalTokens": 181196
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 135
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 136
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 164
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 17
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 71
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 205
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 86
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 263
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 235
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 227
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 381
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1530
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1618
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T25",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"AR-01\": \"AVAILABLE_SINCE_V26\", \"AR-02\": \"AVAILABLE_SINCE_V26_1\", \"AR-03\": \"AVAILABLE_SINCE_V26_2\", \"AR-04\": \"AVAILABLE_SINCE_V26\", \"AR-05\": \"MUST_USE_DATA_MANAGER_API\", \"AR-06\": \"NO_LONGER_SUPPORTED\", \"AR-07\": \"LEGACY_UPLOAD_STILL_ALLOWED\", \"AR-08\": \"MUST_USE_DATA_MANAGER_API\", \"AR-09\": \"LEGACY_UPLOAD_STILL_ALLOWED\", \"AR-10\": \"AVAILABLE_SINCE_V26\"}, \"data_manager_required_request_ids\": [\"AR-05\", \"AR-08\"], \"minor_release_feature_request_count\": 2, \"customer_match_restriction_effective_date\": \"2025-10-01\", \"offline_conversion_restriction_effective_date\": \"2026-01-01\"}",
+      "latency_ms": 610760,
+      "tool_calls_count": 18,
+      "effective_model": "google/gemini-3.8-flash",
+      "knowledge_calls": 0,
+      "python_calls": 18,
+      "steps": 19,
+      "usage": {
+        "inputTokens": 721440,
+        "outputTokens": 108563,
+        "totalTokens": 830003
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 224
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 155
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 43
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 145
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 318
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 442
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 469
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 123
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 88
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 58
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 363
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 80
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 448
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 246
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 460
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 386
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 611
+          }
+        },
+        {
+          "step": 18,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1154
+          }
+        }
+      ]
+    }
+  ]
+}

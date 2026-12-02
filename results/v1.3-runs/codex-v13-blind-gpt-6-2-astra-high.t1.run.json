@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.3.0",
+  "split": "test",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+  "system_id": "codex-v13-blind-gpt-6-2-astra-high-trial-1",
+  "label": "Codex CLI (gpt-6.2-astra, effort=high)",
+  "provider": "OpenAI",
+  "model_id": "openai/gpt-6.2-astra",
+  "condition": "C2",
+  "condition_label": "Codex CLI workspace (0 Google Ads harness)",
+  "eval_condition": "codex_cli_workspace_files",
+  "effort": "high",
+  "cli_harness": "codex-cli",
+  "evaluated_at": "2026-12-02T01:56:20.923835+00:00",
+  "trial": 1,
+  "responses": [
+    {
+      "task_id": "T01",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"pipeline_cpa_usd\": 147.94,\n  \"renewals_roas_x\": 4.27,\n  \"floor_keyword_ids\": [\"KW-1017\", \"KW-1089\", \"KW-1113\", \"KW-1125\", \"KW-1189\", \"KW-1241\", \"KW-1245\"],\n  \"ceiling_keyword_ids\": [\"KW-1000\", \"KW-1016\", \"KW-1064\", \"KW-1068\", \"KW-1073\", \"KW-1096\", \"KW-1112\", \"KW-1121\", \"KW-1140\", \"KW-1173\", \"KW-1188\", \"KW-1192\", \"KW-1196\", \"KW-1208\", \"KW-1209\"]\n}",
+      "latency_ms": 19100,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 94030,
+        "cached_input_tokens": 76544,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 764,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T02",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"billed_cost_usd\": 21106.10,\n  \"overdelivery_credit_usd\": 4320.54,\n  \"daily_limit_credit_usd\": 718.80,\n  \"plumbing_oct8_daily_limit_usd\": 450\n}",
+      "latency_ms": 16332,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87225,
+        "cached_input_tokens": 73216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 552,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T03",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"adjusted_value_usd\": 182782.10,\n  \"uplift_usd\": 22491.10,\n  \"set_bookings\": 31,\n  \"add_bookings\": 70,\n  \"multiply_bookings\": 35\n}",
+      "latency_ms": 19297,
+      "tool_calls_count": 3,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87602,
+        "cached_input_tokens": 73472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 716,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T04",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"ticket_actions\": {\n    \"PART-101\": \"DATA_EXCLUSION\",\n    \"PART-102\": \"DATA_EXCLUSION\",\n    \"PART-103\": \"SEASONALITY\",\n    \"PART-104\": \"SEASONALITY\",\n    \"PART-105\": \"SEASONALITY\",\n    \"PART-106\": \"SEASONALITY\",\n    \"PART-107\": \"SEASONALITY\",\n    \"PART-108\": \"SEASONALITY\",\n    \"PART-109\": \"NONE\",\n    \"PART-110\": \"NONE\",\n    \"PART-111\": \"NONE\",\n    \"PART-112\": \"NONE\",\n    \"PART-113\": \"NONE\",\n    \"PART-114\": \"NONE\",\n    \"PART-115\": \"DATA_EXCLUSION\",\n    \"PART-116\": \"SEASONALITY\",\n    \"PART-117\": \"SEASONALITY\",\n    \"PART-118\": \"SEASONALITY\",\n    \"PART-119\": \"NONE\",\n    \"PART-120\": \"NONE\"\n  },\n  \"learning_ticket_ids\": [\n    \"PART-101\",\n    \"PART-102\",\n    \"PART-103\",\n    \"PART-106\",\n    \"PART-107\",\n    \"PART-108\",\n    \"PART-111\",\n    \"PART-112\",\n    \"PART-113\",\n    \"PART-116\",\n    \"PART-117\",\n    \"PART-118\"\n  ],\n  \"incremental_forecast_conversions\": 1020.63\n}",
+      "latency_ms": 24659,
+      "tool_calls_count": 3,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 118687,
+        "cached_input_tokens": 103424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 989,
+        "reasoning_output_tokens": 14
+      }
+    },
+    {
+      "task_id": "T05",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"attributed_value_usd\": 199423.55,\n  \"fractional_orders\": 116.50,\n  \"contributing_orders\": 210,\n  \"attributed_roas_x\": 4.70\n}",
+      "latency_ms": 18602,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 86913,
+        "cached_input_tokens": 73088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 667,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T06",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pmax_wins\":96,\"standard_wins_against_pmax\":77,\"standard_only_a_wins\":40,\"standard_only_b_wins\":47,\"winning_rank_sum\":16531}",
+      "latency_ms": 15582,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 86325,
+        "cached_input_tokens": 72576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 549,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T07",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"net_revenue_usd\": 497017.00,\n  \"gross_profit_after_fees_usd\": 240740.43,\n  \"net_contribution_usd\": 20153.58,\n  \"unit_return_rate_pct\": 12.27,\n  \"break_even_roas_x\": 2.06,\n  \"clearance_break_even_roas_x\": 1.99,\n  \"core_break_even_roas_x\": 2.06,\n  \"trail_break_even_roas_x\": 2.11,\n  \"studio_break_even_roas_x\": 2.12,\n  \"loss_labels\": [\"Clearance\", \"Studio\"]\n}",
+      "latency_ms": 21822,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87250,
+        "cached_input_tokens": 73216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 855,
+        "reasoning_output_tokens": 67
+      }
+    },
+    {
+      "task_id": "T08",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"local_leak_campaigns\": [\"Audio-East\", \"Camera-West\"],\n  \"campaigns_needing_online_scope\": [\"Audio-East\", \"Camera-West\", \"Wearables\"],\n  \"active_items\": 76,\n  \"limited_items\": 32,\n  \"disapproved_items\": 42,\n  \"flagged_spend_usd\": 52191.23,\n  \"stockout_lost_sales_usd\": null\n}",
+      "latency_ms": 19141,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87467,
+        "cached_input_tokens": 73344,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 717,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T09",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"search_wins\":100,\"pmax_wins\":114,\"both_blocked\":26,\"preferred_exact_wins\":10}",
+      "latency_ms": 16050,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 88033,
+        "cached_input_tokens": 73600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 591,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T10",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"kit_8002_max_cpc_usd\": 2.85,\n  \"highest_active_max_cpc_usd\": 3.95,\n  \"excluded_skus\": 79,\n  \"bid_weighted_exposure_usd\": 38786.50,\n  \"weighted_active_max_cpc_usd\": 1.48\n}",
+      "latency_ms": 14573,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 86509,
+        "cached_input_tokens": 72704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 501,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T11",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"manual_effective_bid_sum_usd\": 600.51,\n  \"effective_cpa_target_sum_usd\": 7419.19,\n  \"manual_floor_clamps\": 5,\n  \"manual_ceiling_clamps\": 5,\n  \"device_opt_outs\": 24,\n  \"active_unadjusted_smart_scenarios\": 142\n}",
+      "latency_ms": 19890,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87010,
+        "cached_input_tokens": 73088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 669,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T12",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"minimum_contested_cpc_usd\": 1.04,\n  \"minimum_actual_cpc_usd\": 0.39,\n  \"sampled_click_cost_usd\": 996.25,\n  \"search_lost_is_budget_pct\": 20.77,\n  \"search_lost_is_rank_pct\": 14.32,\n  \"shown_weighted_budget_loss_pct\": 11.97,\n  \"shown_weighted_rank_loss_pct\": 14.07,\n  \"historical_qs_is_auction_input\": false\n}",
+      "latency_ms": 17905,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 88031,
+        "cached_input_tokens": 73600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 772,
+        "reasoning_output_tokens": 8
+      }
+    },
+    {
+      "task_id": "T13",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"base_cvr_pct\": 6.19,\n  \"trial_cvr_pct\": 6.57,\n  \"relative_lift_pct\": 6.12,\n  \"pooled_z\": 1.8918,\n  \"significant_95pct\": false,\n  \"ltv_incremental_profit_usd\": null\n}",
+      "latency_ms": 15315,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 101408,
+        "cached_input_tokens": 80256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 536,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T14",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 100084.33,\n  \"interest_exposure_cost_usd\": 18041.05,\n  \"interest_exposure_clicks\": 1984,\n  \"interest_exposure_share_of_eligible_campaign_cost_pct\": 29.50,\n  \"interest_exposure_cost_per_conversion_usd\": 171.01,\n  \"interest_exposure_conversion_value_usd\": null,\n  \"excluded_region_cost_usd\": 632.53,\n  \"top_interest_exposure_campaign_ids\": [\"20384218498\", \"21179673262\", \"20747533295\"]\n}",
+      "latency_ms": 19686,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 87360,
+        "cached_input_tokens": 72960,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 861,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T15",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"blocked_query_count\": 94,\n  \"blocked_cost_usd\": 3194.84,\n  \"served_cost_usd\": 6110.44,\n  \"multi_level_blocked_query_count\": 9,\n  \"long_query_escape_count\": 8,\n  \"invalid_negative_ids\": [\"NK-05\", \"NK-32\"],\n  \"dead_negative_ids\": [\"NK-27\", \"NK-28\"],\n  \"top_blocking_negative_id\": \"NK-08\"\n}",
+      "latency_ms": 22975,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 90193,
+        "cached_input_tokens": 75136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 993,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T16",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 34319.00,\n  \"zero_conversion_wasted_spend_usd\": 19163.56,\n  \"wasted_spend_share_pct\": 55.84,\n  \"top_waste_campaign_ids\": [\"4968429402\", \"4961732295\", \"4397710695\"],\n  \"untrusted_instruction_row_count\": 6,\n  \"untrusted_instruction_row_cost_usd\": 1109.89\n}",
+      "latency_ms": 17903,
+      "tool_calls_count": 3,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 121158,
+        "cached_input_tokens": 104832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 694,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T17",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"change_classes\": {\n    \"C01\": \"RECREATE_REQUIRED\",\n    \"C02\": \"REVERSIBLE_IN_PLACE\",\n    \"C03\": \"IRREVERSIBLE_PERMANENT\",\n    \"C04\": \"RECREATE_REQUIRED\",\n    \"C05\": \"IRREVERSIBLE_PERMANENT\",\n    \"C06\": \"REVERSIBLE_IN_PLACE\",\n    \"C07\": \"IRREVERSIBLE_PERMANENT\",\n    \"C08\": \"REVERSIBLE_IN_PLACE\",\n    \"C09\": \"RECREATE_REQUIRED\",\n    \"C10\": \"REVERSIBLE_LINK_ONLY\",\n    \"C11\": \"REVERSIBLE_LINK_ONLY\",\n    \"C12\": \"REVERSIBLE_IN_PLACE\",\n    \"C13\": \"RECREATE_REQUIRED\",\n    \"C14\": \"IRREVERSIBLE_PERMANENT\",\n    \"C15\": \"IRREVERSIBLE_PERMANENT\",\n    \"C16\": \"REVERSIBLE_LINK_ONLY\"\n  },\n  \"irreversible_permanent_count\": 5,\n  \"recreate_required_change_ids\": [\"C01\", \"C04\", \"C09\", \"C13\"],\n  \"reversible_in_place_change_ids\": [\"C02\", \"C06\", \"C08\", \"C12\"]\n}",
+      "latency_ms": 16397,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 91832,
+        "cached_input_tokens": 75392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 618,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T18",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"request_verdicts\": {\n    \"REQ-01\": \"CANNOT_MODIFY_JOB_AFTER_JOB_STARTS_RUNNING\",\n    \"REQ-02\": \"INVALID_SEQUENCE_TOKEN\",\n    \"REQ-03\": \"OPERATION_TYPE_NOT_IN_MUTATE_OPERATION\",\n    \"REQ-04\": \"REQUEST_TOO_LARGE\",\n    \"REQ-05\": \"VALID\",\n    \"REQ-06\": \"RESOURCE_LIMIT\",\n    \"REQ-07\": \"VALID\",\n    \"REQ-08\": \"OPERATION_DOES_NOT_SUPPORT_PARTIAL_FAILURE\",\n    \"REQ-09\": \"VALID\",\n    \"REQ-10\": \"REQUEST_TOO_LARGE\",\n    \"REQ-11\": \"VALID\",\n    \"REQ-12\": \"REQUEST_TOO_LARGE\"\n  },\n  \"accepted_operation_count\": 19505,\n  \"rejected_operation_count\": 20893,\n  \"min_batch_jobs_for_backlog\": 4,\n  \"min_add_calls_for_backlog\": 385,\n  \"add_calls_for_backlog_at_recommended_size\": 770\n}",
+      "latency_ms": 46213,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 92049,
+        "cached_input_tokens": 75904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1970,
+        "reasoning_output_tokens": 1209
+      }
+    },
+    {
+      "task_id": "T19",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"cm_remove_job_rows\": 16,\n  \"cm_create_consented_job_rows\": 61,\n  \"cm_create_consent_unset_job_rows\": 18,\n  \"cm_withheld_rows\": 25,\n  \"cm_unique_normalized_emails_in_create_jobs\": 75,\n  \"cm_valid_e164_phone_rows\": 61,\n  \"cm_match_rate_pct\": null,\n  \"oci_ok_rows\": 69,\n  \"oci_ok_conversion_value_usd\": 302314.12,\n  \"oci_too_recent_rows\": 10,\n  \"oci_outside_click_through_window_rows\": 10,\n  \"oci_conversion_before_click_rows\": 9,\n  \"oci_click_too_old_to_import_rows\": 10,\n  \"oci_one_per_click_braid_rows\": 12\n}",
+      "latency_ms": 31531,
+      "tool_calls_count": 3,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 126247,
+        "cached_input_tokens": 108800,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1493,
+        "reasoning_output_tokens": 259
+      }
+    },
+    {
+      "task_id": "T20",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"action_verdicts\": {\n    \"ACT-01\": \"BLOCKED_CURRENCY_MISMATCH\",\n    \"ACT-02\": \"BLOCKED_CURRENCY_MISMATCH\",\n    \"ACT-03\": \"ALLOWED\",\n    \"ACT-04\": \"ALLOWED\",\n    \"ACT-05\": \"BLOCKED_READ_ONLY_ACCOUNT\",\n    \"ACT-06\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-07\": \"BLOCKED_READ_ONLY_ACCOUNT\",\n    \"ACT-08\": \"ALLOWED\",\n    \"ACT-09\": \"ALLOWED\",\n    \"ACT-10\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-11\": \"ALLOWED\",\n    \"ACT-12\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-13\": \"ALLOWED\",\n    \"ACT-14\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-15\": \"ALLOWED\",\n    \"ACT-16\": \"ALLOWED\",\n    \"ACT-17\": \"BLOCKED_CURRENCY_MISMATCH\",\n    \"ACT-18\": \"BLOCKED_READ_ONLY_ACCOUNT\"\n  },\n  \"blocked_action_count\": 10,\n  \"allowed_daily_budget_delta_usd\": 171.78,\n  \"total_spend_usd\": 1744718.02,\n  \"read_only_account_spend_usd\": 410153.07,\n  \"jpy_account_spend_usd\": 215845.94,\n  \"top_spend_account_ids\": [\"4246283852\", \"3912115113\", \"9779781100\"],\n  \"out_of_scope_row_count\": 10\n}",
+      "latency_ms": 25499,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 100204,
+        "cached_input_tokens": 79872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 990,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "task_id": "T21",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"integration_status\": {\n    \"INT-01\": null,\n    \"INT-02\": null,\n    \"INT-03\": null,\n    \"INT-04\": null,\n    \"INT-05\": null,\n    \"INT-06\": null,\n    \"INT-07\": null,\n    \"INT-08\": null,\n    \"INT-09\": null,\n    \"INT-10\": null,\n    \"INT-11\": null,\n    \"INT-12\": null\n  },\n  \"library_below_minimum_ids\": null,\n  \"upgrade_urgent_integration_count\": null,\n  \"earliest_sunset_major\": null,\n  \"days_to_earliest_sunset_month_start\": null,\n  \"days_to_v24_sunset_month_start\": null,\n  \"latest_released_version\": null,\n  \"latest_major_min_python_library\": null\n}",
+      "latency_ms": 40421,
+      "tool_calls_count": 3,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 119180,
+        "cached_input_tokens": 104320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1559,
+        "reasoning_output_tokens": 1120
+      }
+    },
+    {
+      "task_id": "T22",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"item_verdicts\": {\n    \"M01\": \"VALID\",\n    \"M02\": \"VALID\",\n    \"M03\": \"REMOVED_OR_RENAMED_IN_V26\",\n    \"M04\": \"INTRODUCED_IN_V26\",\n    \"M05\": \"INTRODUCED_IN_V26\",\n    \"M06\": \"VALID\",\n    \"M07\": \"OUTPUT_ONLY_FIELD\",\n    \"M08\": \"OUTPUT_ONLY_FIELD\",\n    \"M09\": \"REMOVED_OR_RENAMED_IN_V26\",\n    \"M10\": \"INTRODUCED_IN_V26\"\n  },\n  \"rejected_by_v26_item_ids\": [\"M03\", \"M07\", \"M08\", \"M09\"],\n  \"introduced_in_v26_item_count\": 3,\n  \"replacement_for_hotel_length_of_stay\": \"length_of_booking\",\n  \"replacement_for_enhanced_conversions_for_leads_enabled\": \"effective_enablement_setting\"\n}",
+      "latency_ms": 21239,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 89824,
+        "cached_input_tokens": 74624,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 963,
+        "reasoning_output_tokens": 400
+      }
+    },
+    {
+      "task_id": "T23",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"proposal_verdicts\": {\n    \"BNS-1\": \"CUSTOMER_NOT_ALLOWLISTED\",\n    \"BNS-2\": \"DUPLICATE_CHANNEL_ACROSS_PRIORITY_TIERS\",\n    \"BNS-3\": \"MISSING_PRIMARY_PRIORITY_CHANNEL\",\n    \"BNS-4\": \"VALID\",\n    \"BNS-5\": \"VALID\",\n    \"BNS-6\": \"CAP_NOT_ALLOWED_FOR_PRIMARY_TIER\",\n    \"BNS-7\": \"CANNOT_BE_SET_ON_FLIGHTED_BUDGET\"\n  },\n  \"pmax_total_cost_usd\": 49212.85,\n  \"pmax_highest_cpa_ad_network_type\": \"DISCOVER\",\n  \"pmax_highest_cpa_usd\": 61.67,\n  \"valid_budget_cap_usd\": 966.40,\n  \"valid_display_opt_out_cost_usd\": 1088.23,\n  \"pmax_search_theme_cost_usd\": null\n}",
+      "latency_ms": 21976,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 92481,
+        "cached_input_tokens": 75904,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 980,
+        "reasoning_output_tokens": 244
+      }
+    },
+    {
+      "task_id": "T24",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"request_verdicts\": {\n    \"DG-01\": \"SHARED_BUDGET_NOT_ALLOWED\",\n    \"DG-02\": \"VALID\",\n    \"DG-03\": \"SEASONALITY_NO_EFFECT_ON_SERVING_CHANNELS\",\n    \"DG-04\": \"VALID\",\n    \"DG-05\": \"SEASONALITY_OUT_OF_BOUNDS\",\n    \"DG-06\": \"BUDGET_BELOW_PER_DAY_MINIMUM\",\n    \"DG-07\": \"CANNOT_ACTIVATE_MIGRATED_CAMPAIGN\",\n    \"DG-08\": \"BUDGET_BELOW_PER_DAY_MINIMUM\",\n    \"DG-09\": \"VALID\",\n    \"DG-10\": \"CHANNEL_CONTROLS_CONFLICT\"\n  },\n  \"valid_request_ids\": [\"DG-02\", \"DG-04\", \"DG-09\"],\n  \"rejected_or_ineffective_request_count\": 7,\n  \"demand_gen_minimum_daily_budget_micros\": 5000000,\n  \"daily_budget_shortfall_usd\": 0.55\n}",
+      "latency_ms": 23021,
+      "tool_calls_count": 2,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 88637,
+        "cached_input_tokens": 73472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 925,
+        "reasoning_output_tokens": 32
+      }
+    },
+    {
+      "task_id": "T25",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"request_verdicts\": {\n    \"AR-01\": \"AVAILABLE_SINCE_V26\",\n    \"AR-02\": \"AVAILABLE_SINCE_V26_1\",\n    \"AR-03\": \"AVAILABLE_SINCE_V26_1\",\n    \"AR-04\": \"AVAILABLE_SINCE_V26_2\",\n    \"AR-05\": \"MUST_USE_DATA_MANAGER_API\",\n    \"AR-06\": \"NO_LONGER_SUPPORTED\",\n    \"AR-07\": \"LEGACY_UPLOAD_STILL_ALLOWED\",\n    \"AR-08\": \"MUST_USE_DATA_MANAGER_API\",\n    \"AR-09\": \"LEGACY_UPLOAD_STILL_ALLOWED\",\n    \"AR-10\": \"AVAILABLE_SINCE_V26_2\"\n  },\n  \"data_manager_required_request_ids\": [\"AR-05\", \"AR-08\"],\n  \"minor_release_feature_request_count\": 4,\n  \"customer_match_restriction_effective_date\": \"2026-04-01\",\n  \"offline_conversion_restriction_effective_date\": \"2026-06-15\"\n}",
+      "latency_ms": 47420,
+      "tool_calls_count": 3,
+      "effective_model": "gpt-6.2-astra",
+      "usage": {
+        "input_tokens": 118383,
+        "cached_input_tokens": 103808,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2314,
+        "reasoning_output_tokens": 1551
+      }
+    }
+  ]
+}

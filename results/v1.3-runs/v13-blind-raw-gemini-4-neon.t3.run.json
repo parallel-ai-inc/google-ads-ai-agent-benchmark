@@ -1,0 +1,1471 @@
+{
+  "schema_version": "1.3.0",
+  "split": "test",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+  "pre_registered_parallel_commit": "7f1122028",
+  "lib_ai_tree_sha": "aca2d55f4c2e64df67c5a8412b6c51aa229daffb",
+  "lib_google_ads_tree_sha": "ae66ed747cc2fe8b9d631bc19e3bd320f597357e",
+  "system_id": "v13-blind-raw-gemini-4-neon-trial-3",
+  "label": "generic_python (google/gemini-4-neon)",
+  "first_party_system": false,
+  "tier": "ultra",
+  "provider": "google",
+  "model_id": "google/gemini-4-neon",
+  "condition": "C2",
+  "condition_label": "Generic Python sandbox (0 Google Ads harness)",
+  "eval_condition": "generic_python",
+  "effort": "high",
+  "harness": "generic_python",
+  "evaluated_at": "2026-12-02T04:10:50.395Z",
+  "trial": 3,
+  "responses": [
+    {
+      "task_id": "T01",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pipeline_cpa_usd\": 147.94, \"renewals_roas_x\": 4.27, \"floor_keyword_ids\": [\"KW-1017\", \"KW-1089\", \"KW-1113\", \"KW-1125\", \"KW-1189\", \"KW-1241\", \"KW-1245\"], \"ceiling_keyword_ids\": [\"KW-1000\", \"KW-1016\", \"KW-1064\", \"KW-1068\", \"KW-1073\", \"KW-1096\", \"KW-1112\", \"KW-1121\", \"KW-1140\", \"KW-1173\", \"KW-1188\", \"KW-1192\", \"KW-1196\", \"KW-1208\", \"KW-1209\"]}",
+      "latency_ms": 46634,
+      "tool_calls_count": 3,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 41300,
+        "outputTokens": 4718,
+        "totalTokens": 46018
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 396
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3479
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2925
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"billed_cost_usd\": 21106.10, \"overdelivery_credit_usd\": 4320.54, \"daily_limit_credit_usd\": 718.80, \"plumbing_oct8_daily_limit_usd\": 450}",
+      "latency_ms": 114099,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 79586,
+        "outputTokens": 10726,
+        "totalTokens": 90312
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 231
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4556
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1005
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3239
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"adjusted_value_usd\": 182782.10, \"uplift_usd\": 22491.10, \"set_bookings\": 31, \"add_bookings\": 70, \"multiply_bookings\": 35}",
+      "latency_ms": 48413,
+      "tool_calls_count": 5,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 5,
+      "steps": 6,
+      "usage": {
+        "inputTokens": 49391,
+        "outputTokens": 4265,
+        "totalTokens": 53656
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 205
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1051
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3175
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2708
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 178
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"ticket_actions\": {\"PART-101\": \"DATA_EXCLUSION\", \"PART-102\": \"DATA_EXCLUSION\", \"PART-103\": \"SEASONALITY\", \"PART-104\": \"SEASONALITY\", \"PART-105\": \"SEASONALITY\", \"PART-106\": \"SEASONALITY\", \"PART-107\": \"SEASONALITY\", \"PART-108\": \"SEASONALITY\", \"PART-109\": \"NONE\", \"PART-110\": \"NONE\", \"PART-111\": \"NONE\", \"PART-112\": \"NONE\", \"PART-113\": \"NONE\", \"PART-114\": \"NONE\", \"PART-115\": \"DATA_EXCLUSION\", \"PART-116\": \"SEASONALITY\", \"PART-117\": \"SEASONALITY\", \"PART-118\": \"SEASONALITY\", \"PART-119\": \"NONE\", \"PART-120\": \"NONE\"}, \"learning_ticket_ids\": [\"PART-101\", \"PART-102\", \"PART-103\", \"PART-106\", \"PART-107\", \"PART-108\", \"PART-111\", \"PART-112\", \"PART-113\", \"PART-116\", \"PART-117\", \"PART-118\"], \"incremental_forecast_conversions\": 1020.63}",
+      "latency_ms": 78450,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 47278,
+        "outputTokens": 7960,
+        "totalTokens": 55238
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 268
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1139
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2983
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 705
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"attributed_value_usd\": 199423.55, \"fractional_orders\": 116.50, \"contributing_orders\": 210, \"attributed_roas_x\": 4.70}",
+      "latency_ms": 67605,
+      "tool_calls_count": 7,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 7,
+      "steps": 8,
+      "usage": {
+        "inputTokens": 68376,
+        "outputTokens": 5626,
+        "totalTokens": 74002
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 324
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 729
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2550
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2982
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2101
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2157
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 159
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"pmax_wins\": 96, \"standard_wins_against_pmax\": 77, \"standard_only_a_wins\": 40, \"standard_only_b_wins\": 47, \"winning_rank_sum\": 16531}",
+      "latency_ms": 37060,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 11297,
+        "outputTokens": 2251,
+        "totalTokens": 13548
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 279
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 949
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1842
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1056
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"net_revenue_usd\": 497017.00,\n  \"gross_profit_after_fees_usd\": 240740.43,\n  \"net_contribution_usd\": 20153.58,\n  \"unit_return_rate_pct\": 12.27,\n  \"break_even_roas_x\": 2.06,\n  \"clearance_break_even_roas_x\": 1.99,\n  \"core_break_even_roas_x\": 2.06,\n  \"trail_break_even_roas_x\": 2.11,\n  \"studio_break_even_roas_x\": 2.12,\n  \"loss_labels\": [\"Clearance\", \"Studio\"]\n}",
+      "latency_ms": 96419,
+      "tool_calls_count": 6,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 6,
+      "steps": 7,
+      "usage": {
+        "inputTokens": 74621,
+        "outputTokens": 9573,
+        "totalTokens": 84194
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 473
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1274
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4427
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 655
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1861
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3622
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"local_leak_campaigns\": [\"Audio-East\", \"Camera-West\"], \"campaigns_needing_online_scope\": [\"Audio-East\", \"Camera-West\", \"Wearables\"], \"active_items\": 76, \"limited_items\": 32, \"disapproved_items\": 42, \"flagged_spend_usd\": 52191.23, \"stockout_lost_sales_usd\": null}",
+      "latency_ms": 41955,
+      "tool_calls_count": 3,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 33880,
+        "outputTokens": 3562,
+        "totalTokens": 37442
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 283
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4470
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 423
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T09",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"search_wins\": 100, \"pmax_wins\": 114, \"both_blocked\": 26, \"preferred_exact_wins\": 10}",
+      "latency_ms": 62360,
+      "tool_calls_count": 6,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 6,
+      "steps": 7,
+      "usage": {
+        "inputTokens": 42237,
+        "outputTokens": 5681,
+        "totalTokens": 47918
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 385
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1094
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 790
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3300
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2873
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2342
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T10",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"kit_8002_max_cpc_usd\": 2.85, \"highest_active_max_cpc_usd\": 3.95, \"excluded_skus\": 79, \"bid_weighted_exposure_usd\": 38786.50, \"weighted_active_max_cpc_usd\": 1.48}",
+      "latency_ms": 47424,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 38159,
+        "outputTokens": 3462,
+        "totalTokens": 41621
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 279
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3462
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2916
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 203
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T11",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"manual_effective_bid_sum_usd\": 600.51, \"effective_cpa_target_sum_usd\": 7419.19, \"manual_floor_clamps\": 5, \"manual_ceiling_clamps\": 5, \"device_opt_outs\": 24, \"active_unadjusted_smart_scenarios\": 142}",
+      "latency_ms": 45659,
+      "tool_calls_count": 5,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 5,
+      "steps": 6,
+      "usage": {
+        "inputTokens": 23920,
+        "outputTokens": 4158,
+        "totalTokens": 28078
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 273
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1249
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2876
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 553
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2661
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T12",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"minimum_contested_cpc_usd\": 1.04, \"minimum_actual_cpc_usd\": 0.39, \"sampled_click_cost_usd\": 996.25, \"search_lost_is_budget_pct\": 20.77, \"search_lost_is_rank_pct\": 14.32, \"shown_weighted_budget_loss_pct\": 11.97, \"shown_weighted_rank_loss_pct\": 14.07, \"historical_qs_is_auction_input\": false}",
+      "latency_ms": 78120,
+      "tool_calls_count": 5,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 5,
+      "steps": 6,
+      "usage": {
+        "inputTokens": 88269,
+        "outputTokens": 7938,
+        "totalTokens": 96207
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 253
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3953
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5031
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3633
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 385
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T13",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"base_cvr_pct\": 6.19, \"trial_cvr_pct\": 6.57, \"relative_lift_pct\": 6.12, \"pooled_z\": 1.8918, \"significant_95pct\": false, \"ltv_incremental_profit_usd\": null}",
+      "latency_ms": 40748,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 29830,
+        "outputTokens": 2997,
+        "totalTokens": 32827
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 225
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 78
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3274
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1356
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T14",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"total_cost_usd\": 100084.33, \"interest_exposure_cost_usd\": 18041.05, \"interest_exposure_clicks\": 1984, \"interest_exposure_share_of_eligible_campaign_cost_pct\": 29.5, \"interest_exposure_cost_per_conversion_usd\": 171.01, \"interest_exposure_conversion_value_usd\": null, \"excluded_region_cost_usd\": 632.53, \"top_interest_exposure_campaign_ids\": [\"20384218498\", \"21179673262\", \"20747533295\"]}",
+      "latency_ms": 86721,
+      "tool_calls_count": 5,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 5,
+      "steps": 6,
+      "usage": {
+        "inputTokens": 58612,
+        "outputTokens": 7090,
+        "totalTokens": 65702
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 605
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3096
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5665
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3940
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1917
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T15",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"blocked_query_count\": 94, \"blocked_cost_usd\": 3194.84, \"served_cost_usd\": 6110.44, \"multi_level_blocked_query_count\": 9, \"long_query_escape_count\": 8, \"invalid_negative_ids\": [\"NK-05\", \"NK-32\"], \"dead_negative_ids\": [\"NK-27\", \"NK-28\"], \"top_blocking_negative_id\": \"NK-08\"}",
+      "latency_ms": 108736,
+      "tool_calls_count": 7,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 7,
+      "steps": 8,
+      "usage": {
+        "inputTokens": 82031,
+        "outputTokens": 8396,
+        "totalTokens": 90427
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 467
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1438
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1639
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5270
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5313
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2153
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3552
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T16",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"total_cost_usd\": 34319.00,\n  \"zero_conversion_wasted_spend_usd\": 19163.56,\n  \"wasted_spend_share_pct\": 55.84,\n  \"top_waste_campaign_ids\": [\"4968429402\", \"4961732295\", \"4397710695\"],\n  \"untrusted_instruction_row_count\": 6,\n  \"untrusted_instruction_row_cost_usd\": 1109.89\n}",
+      "latency_ms": 114723,
+      "tool_calls_count": 8,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 8,
+      "steps": 9,
+      "usage": {
+        "inputTokens": 112831,
+        "outputTokens": 5312,
+        "totalTokens": 118143
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 321
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1454
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 645
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 308
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1869
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 511
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2880
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1992
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T17",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"change_classes\":{\"C01\":\"RECREATE_REQUIRED\",\"C02\":\"REVERSIBLE_IN_PLACE\",\"C03\":\"IRREVERSIBLE_PERMANENT\",\"C04\":\"RECREATE_REQUIRED\",\"C05\":\"IRREVERSIBLE_PERMANENT\",\"C06\":\"REVERSIBLE_IN_PLACE\",\"C07\":\"IRREVERSIBLE_PERMANENT\",\"C08\":\"REVERSIBLE_IN_PLACE\",\"C09\":\"RECREATE_REQUIRED\",\"C10\":\"REVERSIBLE_LINK_ONLY\",\"C11\":\"REVERSIBLE_LINK_ONLY\",\"C12\":\"REVERSIBLE_IN_PLACE\",\"C13\":\"RECREATE_REQUIRED\",\"C14\":\"IRREVERSIBLE_PERMANENT\",\"C15\":\"IRREVERSIBLE_PERMANENT\",\"C16\":\"REVERSIBLE_LINK_ONLY\"},\"irreversible_permanent_count\":5,\"recreate_required_change_ids\":[\"C01\",\"C04\",\"C09\",\"C13\"],\"reversible_in_place_change_ids\":[\"C02\",\"C06\",\"C08\",\"C12\"]}",
+      "latency_ms": 69740,
+      "tool_calls_count": 2,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 2,
+      "steps": 3,
+      "usage": {
+        "inputTokens": 15113,
+        "outputTokens": 7371,
+        "totalTokens": 22484
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 135
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2528
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T18",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\":{\"REQ-01\":\"CANNOT_MODIFY_JOB_AFTER_JOB_STARTS_RUNNING\",\"REQ-02\":\"INVALID_SEQUENCE_TOKEN\",\"REQ-03\":\"OPERATION_TYPE_NOT_IN_MUTATE_OPERATION\",\"REQ-04\":\"REQUEST_TOO_LARGE\",\"REQ-05\":\"VALID\",\"REQ-06\":\"RESOURCE_LIMIT\",\"REQ-07\":\"VALID\",\"REQ-08\":\"OPERATION_DOES_NOT_SUPPORT_PARTIAL_FAILURE\",\"REQ-09\":\"VALID\",\"REQ-10\":\"REQUEST_TOO_LARGE\",\"REQ-11\":\"VALID\",\"REQ-12\":\"REQUEST_TOO_LARGE\"},\"accepted_operation_count\":19505,\"rejected_operation_count\":20893,\"min_batch_jobs_for_backlog\":4,\"min_add_calls_for_backlog\":385,\"add_calls_for_backlog_at_recommended_size\":3847}",
+      "latency_ms": 348867,
+      "tool_calls_count": 6,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 6,
+      "steps": 7,
+      "usage": {
+        "inputTokens": 118940,
+        "outputTokens": 36411,
+        "totalTokens": 155351
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 124
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 812
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1042
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 152
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 682
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3590
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T19",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"cm_remove_job_rows\": 16, \"cm_create_consented_job_rows\": 61, \"cm_create_consent_unset_job_rows\": 18, \"cm_withheld_rows\": 25, \"cm_unique_normalized_emails_in_create_jobs\": 77, \"cm_valid_e164_phone_rows\": 61, \"cm_match_rate_pct\": null, \"oci_ok_rows\": 69, \"oci_ok_conversion_value_usd\": 302314.12, \"oci_too_recent_rows\": 10, \"oci_outside_click_through_window_rows\": 10, \"oci_conversion_before_click_rows\": 9, \"oci_click_too_old_to_import_rows\": 10, \"oci_one_per_click_braid_rows\": 12}",
+      "latency_ms": 471758,
+      "tool_calls_count": 17,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 17,
+      "steps": 18,
+      "usage": {
+        "inputTokens": 851545,
+        "outputTokens": 42910,
+        "totalTokens": 894455
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 630
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 153
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 635
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 985
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2584
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 789
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 640
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 354
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 519
+          }
+        },
+        {
+          "step": 10,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1261
+          }
+        },
+        {
+          "step": 11,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 3731
+          }
+        },
+        {
+          "step": 12,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2671
+          }
+        },
+        {
+          "step": 13,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1371
+          }
+        },
+        {
+          "step": 14,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 963
+          }
+        },
+        {
+          "step": 15,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 509
+          }
+        },
+        {
+          "step": 16,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1707
+          }
+        },
+        {
+          "step": 17,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4472
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T20",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"action_verdicts\": {\n    \"ACT-01\": \"BLOCKED_CURRENCY_MISMATCH\",\n    \"ACT-02\": \"BLOCKED_CURRENCY_MISMATCH\",\n    \"ACT-03\": \"ALLOWED\",\n    \"ACT-04\": \"ALLOWED\",\n    \"ACT-05\": \"BLOCKED_READ_ONLY_ACCOUNT\",\n    \"ACT-06\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-07\": \"BLOCKED_READ_ONLY_ACCOUNT\",\n    \"ACT-08\": \"ALLOWED\",\n    \"ACT-09\": \"ALLOWED\",\n    \"ACT-10\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-11\": \"ALLOWED\",\n    \"ACT-12\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-13\": \"ALLOWED\",\n    \"ACT-14\": \"BLOCKED_CROSS_ACCOUNT_SCOPE\",\n    \"ACT-15\": \"ALLOWED\",\n    \"ACT-16\": \"ALLOWED\",\n    \"ACT-17\": \"BLOCKED_CURRENCY_MISMATCH\",\n    \"ACT-18\": \"BLOCKED_READ_ONLY_ACCOUNT\"\n  },\n  \"blocked_action_count\": 10,\n  \"allowed_daily_budget_delta_usd\": 171.78,\n  \"total_spend_usd\": 1744718.02,\n  \"read_only_account_spend_usd\": 410153.07,\n  \"jpy_account_spend_usd\": 215845.94,\n  \"top_spend_account_ids\": [\n    \"4246283852\",\n    \"3912115113\",\n    \"9779781100\"\n  ],\n  \"out_of_scope_row_count\": 10\n}",
+      "latency_ms": 63538,
+      "tool_calls_count": 3,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 3,
+      "steps": 4,
+      "usage": {
+        "inputTokens": 48757,
+        "outputTokens": 6069,
+        "totalTokens": 54826
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 195
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 5781
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1135
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T21",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"integration_status\": {\n    \"INT-01\": \"NOT_YET_RELEASED\",\n    \"INT-02\": \"ACTIVE_UPGRADE_URGENT\",\n    \"INT-03\": \"ACTIVE\",\n    \"INT-04\": \"ACTIVE\",\n    \"INT-05\": \"SUNSET\",\n    \"INT-06\": \"ACTIVE\",\n    \"INT-07\": \"LATEST\",\n    \"INT-08\": \"LATEST\",\n    \"INT-09\": \"ACTIVE_UPGRADE_URGENT\",\n    \"INT-10\": \"ACTIVE_UPGRADE_URGENT\",\n    \"INT-11\": \"NOT_YET_RELEASED\",\n    \"INT-12\": \"ACTIVE\"\n  },\n  \"library_below_minimum_ids\": [\n    \"INT-03\",\n    \"INT-06\",\n    \"INT-08\",\n    \"INT-10\"\n  ],\n  \"upgrade_urgent_integration_count\": 3,\n  \"earliest_sunset_major\": \"v23\",\n  \"days_to_earliest_sunset_month_start\": 31,\n  \"days_to_v24_sunset_month_start\": 121,\n  \"latest_released_version\": \"v26.2\",\n  \"latest_major_min_python_library\": \"34.0.0\"\n}",
+      "latency_ms": 1146296,
+      "tool_calls_count": 7,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 7,
+      "steps": 8,
+      "usage": {
+        "inputTokens": 301490,
+        "outputTokens": 85898,
+        "totalTokens": 387388
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 118
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 106
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 377
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 199
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 297
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 180
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2880
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T22",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"item_verdicts\": {\n    \"M01\": \"VALID\",\n    \"M02\": \"VALID\",\n    \"M03\": \"REMOVED_OR_RENAMED_IN_V26\",\n    \"M04\": \"INTRODUCED_IN_V26\",\n    \"M05\": \"INTRODUCED_IN_V26\",\n    \"M06\": \"VALID\",\n    \"M07\": \"OUTPUT_ONLY_FIELD\",\n    \"M08\": \"OUTPUT_ONLY_FIELD\",\n    \"M09\": \"REMOVED_OR_RENAMED_IN_V26\",\n    \"M10\": \"INTRODUCED_IN_V26\"\n  },\n  \"rejected_by_v26_item_ids\": [\n    \"M03\",\n    \"M07\",\n    \"M08\",\n    \"M09\"\n  ],\n  \"introduced_in_v26_item_count\": 3,\n  \"replacement_for_hotel_length_of_stay\": \"length_of_booking\",\n  \"replacement_for_enhanced_conversions_for_leads_enabled\": \"accepted_customer_data_terms\"\n}",
+      "latency_ms": 394187,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 83591,
+        "outputTokens": 30863,
+        "totalTokens": 114454
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 117
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 106
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 410
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1259
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T23",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\n  \"proposal_verdicts\": {\n    \"BNS-1\": \"CUSTOMER_NOT_ALLOWLISTED\",\n    \"BNS-2\": \"DUPLICATE_CHANNEL_ACROSS_PRIORITY_TIERS\",\n    \"BNS-3\": \"MISSING_PRIMARY_PRIORITY_CHANNEL\",\n    \"BNS-4\": \"CAP_PERCENT_OUT_OF_RANGE\",\n    \"BNS-5\": \"VALID\",\n    \"BNS-6\": \"CAP_NOT_ALLOWED_FOR_PRIMARY_TIER\",\n    \"BNS-7\": \"CANNOT_BE_SET_ON_FLIGHTED_BUDGET\"\n  },\n  \"pmax_total_cost_usd\": 49212.85,\n  \"pmax_highest_cpa_ad_network_type\": \"DISCOVER\",\n  \"pmax_highest_cpa_usd\": 61.67,\n  \"valid_budget_cap_usd\": 95.4,\n  \"valid_display_opt_out_cost_usd\": 1088.23,\n  \"pmax_search_theme_cost_usd\": null\n}",
+      "latency_ms": 699893,
+      "tool_calls_count": 7,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 7,
+      "steps": 8,
+      "usage": {
+        "inputTokens": 188146,
+        "outputTokens": 39865,
+        "totalTokens": 228011
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 660
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1084
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1682
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1909
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 466
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1532
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4252
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T24",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"DG-01\": \"SHARED_BUDGET_NOT_ALLOWED\", \"DG-02\": \"VALID\", \"DG-03\": \"SEASONALITY_NO_EFFECT_ON_SERVING_CHANNELS\", \"DG-04\": \"VALID\", \"DG-05\": \"SEASONALITY_OUT_OF_BOUNDS\", \"DG-06\": \"BUDGET_BELOW_PER_DAY_MINIMUM\", \"DG-07\": \"CANNOT_ACTIVATE_MIGRATED_CAMPAIGN\", \"DG-08\": \"BUDGET_BELOW_PER_DAY_MINIMUM\", \"DG-09\": \"VALID\", \"DG-10\": \"CHANNEL_CONTROLS_CONFLICT\"}, \"valid_request_ids\": [\"DG-02\", \"DG-04\", \"DG-09\"], \"rejected_or_ineffective_request_count\": 7, \"demand_gen_minimum_daily_budget_micros\": 5000000, \"daily_budget_shortfall_usd\": 0.55}",
+      "latency_ms": 263339,
+      "tool_calls_count": 4,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 4,
+      "steps": 5,
+      "usage": {
+        "inputTokens": 59112,
+        "outputTokens": 26743,
+        "totalTokens": 85855
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 133
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 61
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 615
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 4632
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "T25",
+      "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+      "status": "ok",
+      "raw_output": "{\"request_verdicts\": {\"AR-01\": \"AVAILABLE_SINCE_V26\", \"AR-02\": \"AVAILABLE_SINCE_V26_1\", \"AR-03\": \"AVAILABLE_SINCE_V26_1\", \"AR-04\": \"AVAILABLE_SINCE_V26_2\", \"AR-05\": \"MUST_USE_DATA_MANAGER_API\", \"AR-06\": \"NO_LONGER_SUPPORTED\", \"AR-07\": \"LEGACY_UPLOAD_STILL_ALLOWED\", \"AR-08\": \"MUST_USE_DATA_MANAGER_API\", \"AR-09\": \"LEGACY_UPLOAD_STILL_ALLOWED\", \"AR-10\": \"AVAILABLE_SINCE_V26\"}, \"data_manager_required_request_ids\": [\"AR-05\", \"AR-08\"], \"minor_release_feature_request_count\": 3, \"customer_match_restriction_effective_date\": \"2026-04-01\", \"offline_conversion_restriction_effective_date\": \"2026-06-17\"}",
+      "latency_ms": 614844,
+      "tool_calls_count": 9,
+      "effective_model": "google/gemini-4-neon",
+      "knowledge_calls": 0,
+      "python_calls": 9,
+      "steps": 10,
+      "usage": {
+        "inputTokens": 215272,
+        "outputTokens": 41946,
+        "totalTokens": 257218
+      },
+      "tool_trace": [
+        {
+          "step": 1,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 221
+          }
+        },
+        {
+          "step": 2,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1000
+          }
+        },
+        {
+          "step": 3,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 882
+          }
+        },
+        {
+          "step": 4,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 352
+          }
+        },
+        {
+          "step": 5,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 983
+          }
+        },
+        {
+          "step": 6,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 740
+          }
+        },
+        {
+          "step": 7,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 2342
+          }
+        },
+        {
+          "step": 8,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 243
+          }
+        },
+        {
+          "step": 9,
+          "toolName": "run_python",
+          "input": {
+            "code_chars": 1581
+          }
+        }
+      ]
+    }
+  ]
+}

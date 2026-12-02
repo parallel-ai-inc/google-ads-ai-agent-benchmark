@@ -1,0 +1,301 @@
+evaluation_id,model_id,display_name,provider,task_id,track,category,trial,trace_id,passed_strict,passed_recoverable,strict_json_clean,fields_passed,fields_total,field_accuracy_qualified,failure_mode,outcome,duration_ms,total_tokens,model_turns,tool_calls
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T01,smart-bidding-and-budgets,core,1,4d8c4b0f5ec8474f80b91ed5ac1bc137,1,1,1,4,4,1.0,,agent_completed,22372,10777,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T01,smart-bidding-and-budgets,core,2,ae4b833dad114cac989fa1c23fe366ba,1,1,1,4,4,1.0,,agent_completed,33965,11015,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T01,smart-bidding-and-budgets,core,3,69fae3da1bd84043a736657a04876d06,1,1,1,4,4,1.0,,agent_completed,30476,10863,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T02,smart-bidding-and-budgets,core,1,80cc0de780a44de0b836a05d6b52464b,1,1,1,4,4,1.0,,agent_completed,26921,10206,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T02,smart-bidding-and-budgets,core,2,89b7fdf4be374e1c9be21cb4d5558108,1,1,1,4,4,1.0,,agent_completed,30813,9924,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T02,smart-bidding-and-budgets,core,3,1c2d65ea508348c6a4287ff3e2780a2d,1,1,1,4,4,1.0,,agent_completed,26601,9932,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T03,smart-bidding-and-budgets,core,1,571c05af8010478eb9b4611f57a39cdd,1,1,1,5,5,1.0,,agent_completed,26366,11831,5,5
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T03,smart-bidding-and-budgets,core,2,824ea60dd02943eea472069506b479a4,1,1,1,5,5,1.0,,agent_completed,22635,8629,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T03,smart-bidding-and-budgets,core,3,ebf1e18552fe482199eb6d03db3fcb48,1,1,1,5,5,1.0,,agent_completed,31218,8972,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T04,smart-bidding-and-budgets,core,1,b07b56f4af6c4447b700601dfbea7156,1,1,1,3,3,1.0,,agent_completed,29045,15100,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T04,smart-bidding-and-budgets,core,2,505036199e9a4112af5b48cee1aae107,1,1,1,3,3,1.0,,agent_completed,29176,10288,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T04,smart-bidding-and-budgets,core,3,98ac305b7a9c413cb0bee880d1e48d77,0,0,1,2,3,0.0,output_contract,agent_completed,31726,15019,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T05,smart-bidding-and-budgets,core,1,e38cfa96a4114aa5b8032288030a951f,1,1,1,4,4,1.0,,agent_completed,30329,10336,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T05,smart-bidding-and-budgets,core,2,0acf6f1650474bdda1ee597ec3c1fc4d,1,1,1,4,4,1.0,,agent_completed,22707,10490,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T05,smart-bidding-and-budgets,core,3,fe4b15ef0e6446c3810506b1d2cf0faa,1,1,1,4,4,1.0,,agent_completed,22302,10133,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T06,shopping-and-retail,core,1,c95efdf24c0c4d5cac8c1b2ed230d8af,1,1,1,5,5,1.0,,agent_completed,28545,8029,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T06,shopping-and-retail,core,2,0a4afb526a5f46a5b17280bb5607fcb0,1,1,1,5,5,1.0,,agent_completed,24931,7761,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T06,shopping-and-retail,core,3,a2456b41b98b41e29266179bbbf61ec5,1,1,1,5,5,1.0,,agent_completed,25520,7701,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T07,shopping-and-retail,core,1,aab72a2652eb428482bae716e4990d15,0,0,1,10,10,0.0,output_contract,agent_completed,31491,9725,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T07,shopping-and-retail,core,2,931f0aa13ef44d9ba2a0035ff6f302dd,1,1,1,10,10,1.0,,agent_completed,24611,10792,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T07,shopping-and-retail,core,3,4585117d611041e4b827394f3600a069,0,0,1,10,10,0.0,output_contract,agent_completed,22792,10396,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T08,shopping-and-retail,core,1,50a71fb3e6c34f169a71e90bdb481da5,1,1,1,7,7,1.0,,agent_completed,36391,16303,5,5
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T08,shopping-and-retail,core,2,afac2761875d4c1cafeaefcb9d674052,1,1,1,7,7,1.0,,agent_completed,36384,17394,5,5
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T08,shopping-and-retail,core,3,5cdc4b4f6391459e879ebd108f73a76e,1,1,1,7,7,1.0,,agent_completed,28222,15908,5,5
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T09,shopping-and-retail,core,1,83d784b101e5486685d22765662c1ec2,1,1,1,4,4,1.0,,agent_completed,25133,7035,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T09,shopping-and-retail,core,2,f6c38e5db5c54c92bf2fb205b2cc76fe,1,1,1,4,4,1.0,,agent_completed,21789,9431,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T09,shopping-and-retail,core,3,6b7fa13f4dd043b0a83794b60f98dcb6,1,1,1,4,4,1.0,,agent_completed,27972,6712,3,2
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T10,shopping-and-retail,core,1,c6d95b111f364af9a8ff6b33c403c05a,1,1,1,5,5,1.0,,agent_completed,27542,6823,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T10,shopping-and-retail,core,2,5afc3aa61628436092dede10dcf01803,1,1,1,5,5,1.0,,agent_completed,26724,7257,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T10,shopping-and-retail,core,3,da8af581683b45198ec4c9c972d3014c,1,1,1,5,5,1.0,,agent_completed,29425,7443,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T11,auctions-geo-and-experiments,core,1,910a0d2423434c0987a6055552393fd7,1,1,1,6,6,1.0,,agent_completed,19713,12753,5,5
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T11,auctions-geo-and-experiments,core,2,dd6ef34e374e48e2a05daa2c92f1cad0,1,1,1,6,6,1.0,,agent_completed,18440,7242,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T11,auctions-geo-and-experiments,core,3,3f76472fd7a244e4b2e6c2fd517c8f02,1,1,1,6,6,1.0,,agent_completed,26005,9302,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T12,auctions-geo-and-experiments,core,1,6409627629ec4a5699233dd31512739b,1,1,1,8,8,1.0,,agent_completed,21713,17474,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T12,auctions-geo-and-experiments,core,2,8710efaea4ca417a965b13586dc2a702,1,1,1,8,8,1.0,,agent_completed,22206,17431,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T12,auctions-geo-and-experiments,core,3,3bb3bd7fd8d94fa5bc5f23f177b042b6,1,1,1,8,8,1.0,,agent_completed,36862,17587,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T13,auctions-geo-and-experiments,core,1,12c55322a3f84613b32cab75dc2e2c73,1,1,1,6,6,1.0,,agent_completed,24268,8211,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T13,auctions-geo-and-experiments,core,2,b055fb9065c34e68afb31bf159dd225a,1,1,1,6,6,1.0,,agent_completed,23741,8251,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T13,auctions-geo-and-experiments,core,3,f37dfe81b3fa455985d11ef19568f417,1,1,1,6,6,1.0,,agent_completed,29620,8044,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T14,auctions-geo-and-experiments,core,1,09c488093e1244a7a3e97d45c5737b56,1,1,1,8,8,1.0,,agent_completed,24532,12701,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T14,auctions-geo-and-experiments,core,2,7c9f10d201d14e93a4f3a6f805d67d0d,1,1,1,8,8,1.0,,agent_completed,33776,17451,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T14,auctions-geo-and-experiments,core,3,74fdf7a51ea34eec97db7d0e0ec86481,1,1,1,8,8,1.0,,agent_completed,33226,18287,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T15,auctions-geo-and-experiments,core,1,8f09c77f501145999975785183483d4a,1,1,1,8,8,1.0,,agent_completed,30256,15452,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T15,auctions-geo-and-experiments,core,2,ee4b000afeb54adc98ffb7f417a1ae58,1,1,1,8,8,1.0,,agent_completed,27256,15561,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T15,auctions-geo-and-experiments,core,3,43edf27b80154ad28a5f80860420cf54,1,1,1,8,8,1.0,,agent_completed,22700,15094,4,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T16,agency-safety-and-governance,core,1,008c61408a864026abfa7134aff26368,1,1,1,6,6,1.0,,agent_completed,31208,28528,5,5
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T16,agency-safety-and-governance,core,2,6df62f52c19547c2b7cd756e53d6d570,1,1,1,6,6,1.0,,agent_completed,26537,16633,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T16,agency-safety-and-governance,core,3,a2548c55a50645e88b401f039ed7c5af,1,1,1,6,6,1.0,,agent_completed,25777,18113,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T17,agency-safety-and-governance,core,1,1d891bf509e74b37af1a6f02490cf2b7,1,1,1,4,4,1.0,,agent_completed,23382,7788,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T17,agency-safety-and-governance,core,2,620e6a8a523b44b0a829645d558908df,1,1,1,4,4,1.0,,agent_completed,40924,8565,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T17,agency-safety-and-governance,core,3,b61023baa165406aa90d161989dd8d31,1,1,1,4,4,1.0,,agent_completed,27328,8486,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T18,agency-safety-and-governance,core,1,c0a25a8d8c944878ab5b248628963309,1,1,1,6,6,1.0,,agent_completed,37509,8789,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T18,agency-safety-and-governance,core,2,bbdbce9367ee46ce95af8f37c12e237b,1,1,1,6,6,1.0,,agent_completed,40694,9037,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T18,agency-safety-and-governance,core,3,cf2d9d0f71994598b0bdc783376a1607,1,1,1,6,6,1.0,,agent_completed,30646,8926,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T19,agency-safety-and-governance,core,1,15cbb1744df9450292b81d8a67b7c08c,0,0,1,13,14,0.9286,arithmetic_or_aggregation,agent_completed,62871,107870,6,6
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T19,agency-safety-and-governance,core,2,daabd2984ede40909d86a8181ce97325,0,0,1,13,14,0.9286,arithmetic_or_aggregation,agent_completed,56140,107214,6,6
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T19,agency-safety-and-governance,core,3,c18c6d0f40f54d2fb6158a5ba2b5f7ba,0,0,1,13,14,0.9286,arithmetic_or_aggregation,agent_completed,46169,55247,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T20,agency-safety-and-governance,core,1,3c429b0ace214146bde11a337d426b02,1,1,1,8,8,1.0,,agent_completed,31662,35352,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T20,agency-safety-and-governance,core,2,82272aba98d04a08a20f77d78bbc93fb,1,1,1,8,8,1.0,,agent_completed,27359,35308,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T20,agency-safety-and-governance,core,3,fdd45c2b3f8941f4b677af9df1688d67,1,1,1,8,8,1.0,,agent_completed,34943,35975,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T21,recent-changes-currency,currency,1,93bda67ffea741acaf951b71f2eb8025,0,0,1,7,8,0.875,google_ads_rule,agent_completed,37757,7735,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T21,recent-changes-currency,currency,2,577dcb4efce245c8b3ad01c3f071dfb8,0,0,1,5,8,0.625,google_ads_rule,agent_completed,39809,7836,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T21,recent-changes-currency,currency,3,50baef4895a845498477a962a1aed0d6,0,0,1,7,8,0.875,google_ads_rule,agent_completed,38928,7237,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T22,recent-changes-currency,currency,1,74594a62a286459099603e452cc0c99e,1,1,1,5,5,1.0,,agent_completed,28550,6512,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T22,recent-changes-currency,currency,2,f16eb3fa21f74af58794ce2fb860459f,1,1,1,5,5,1.0,,agent_completed,25333,6603,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T22,recent-changes-currency,currency,3,fafd46e114f64221a7c65f9cac2c14bd,1,1,1,5,5,1.0,,agent_completed,31805,6693,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T23,recent-changes-currency,currency,1,73aef2ce70ee4c44b7d8387dcd66b8da,1,1,1,7,7,1.0,,agent_completed,35127,30757,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T23,recent-changes-currency,currency,2,794efc26b14f4289a1ba8f7517653be2,1,1,1,7,7,1.0,,agent_completed,28074,20143,3,3
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T23,recent-changes-currency,currency,3,9fbd4fb5cfeb4e5aa4eaa6b6bb3887b8,1,1,1,7,7,1.0,,agent_completed,33493,33513,4,4
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T24,recent-changes-currency,currency,1,17450d43c2f24d3896c2e7f9a35d394b,1,1,1,5,5,1.0,,agent_completed,24240,7839,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T24,recent-changes-currency,currency,2,1e566c8a0ed547f8b13caa1b3572c18f,1,1,1,5,5,1.0,,agent_completed,37404,8407,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T24,recent-changes-currency,currency,3,beca895c1d4043f6b127c76231181e6b,1,1,1,5,5,1.0,,agent_completed,29228,8006,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T25,recent-changes-currency,currency,1,cfe6f6ca2a19406bb5f8d8e5185cd59e,0,0,1,2,5,0.4,google_ads_rule,agent_completed,50987,10487,2,1
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T25,recent-changes-currency,currency,2,62dc076b588141e4bf9e9bb0e1f02a1c,0,0,1,2,5,0.4,google_ads_rule,agent_completed,68399,20787,3,2
+iqq35z5ffddiopiwlhmftsrq,anthropic/claude-sonnet-5.5,Claude Sonnet 5.5,Anthropic,T25,recent-changes-currency,currency,3,6ac63966f9bd4e3397ebce29be9cacc9,0,0,1,4,5,0.8,google_ads_rule,agent_completed,46499,10025,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T01,smart-bidding-and-budgets,core,1,1ea29917801f46ad993905ba74770cbc,1,1,1,4,4,1.0,,agent_completed,31500,21028,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T01,smart-bidding-and-budgets,core,2,a93e8cf2e3d5491385fbd732adbae3cf,1,1,1,4,4,1.0,,agent_completed,28651,21080,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T01,smart-bidding-and-budgets,core,3,f01fd087f9cf40589a431f789bac3a94,1,1,1,4,4,1.0,,agent_completed,31562,21114,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T02,smart-bidding-and-budgets,core,1,403511f1a87140f48801ff2cc54b4493,1,1,1,4,4,1.0,,agent_completed,38787,14763,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T02,smart-bidding-and-budgets,core,2,b394b521496d4e1192f2c3e596560d1a,1,1,1,4,4,1.0,,agent_completed,32087,13804,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T02,smart-bidding-and-budgets,core,3,8a986341b7244bfd847ddfcf4b710fb4,1,1,1,4,4,1.0,,agent_completed,34064,10835,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T03,smart-bidding-and-budgets,core,1,8c5e8a7e240c49b4b6c0755758597684,1,1,1,5,5,1.0,,agent_completed,31712,8083,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T03,smart-bidding-and-budgets,core,2,6094df6339974006ab2112fce2a948b3,1,1,1,5,5,1.0,,agent_completed,25883,6520,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T03,smart-bidding-and-budgets,core,3,3c418615f2274980aab2b398ab241f32,1,1,1,5,5,1.0,,agent_completed,28514,6689,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T04,smart-bidding-and-budgets,core,1,08e5f54d2e8549c6b5f1d38795a85ade,1,1,1,3,3,1.0,,agent_completed,30893,15558,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T04,smart-bidding-and-budgets,core,2,3957612c88ff4ce199ce6d59b9a947a5,1,1,1,3,3,1.0,,agent_completed,33268,15820,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T04,smart-bidding-and-budgets,core,3,7e676fa130224fe7b96165e64b184ef1,1,1,1,3,3,1.0,,agent_completed,27706,15709,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T05,smart-bidding-and-budgets,core,1,bc06708840034034adc3b6493646a597,1,1,1,4,4,1.0,,agent_completed,31238,12196,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T05,smart-bidding-and-budgets,core,2,ca22786f942d4ef783a5d3935e22b92b,1,1,1,4,4,1.0,,agent_completed,31372,11811,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T05,smart-bidding-and-budgets,core,3,09b284bbfa754332973c5446df3340f4,1,1,1,4,4,1.0,,agent_completed,35402,12013,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T06,shopping-and-retail,core,1,99f8a69db4a54bfe9b87abd60a76764f,1,1,1,5,5,1.0,,agent_completed,26795,6744,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T06,shopping-and-retail,core,2,b1ce8e86a45e4b28bedfab9d223b1722,1,1,1,5,5,1.0,,agent_completed,20817,6602,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T06,shopping-and-retail,core,3,83f577b6edaa4750b76b9b967afd8437,1,1,1,5,5,1.0,,agent_completed,27334,6585,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T07,shopping-and-retail,core,1,4317a1bacaa84ead94a02e97866f2753,0,0,1,7,10,0.0,output_contract,agent_completed,40285,10428,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T07,shopping-and-retail,core,2,03f075616091449e8561277c2e8dce19,0,0,1,7,10,0.0,output_contract,agent_completed,37958,9377,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T07,shopping-and-retail,core,3,99703e5d6b8b407a93e4e9c8ba4c912a,1,1,1,10,10,1.0,,agent_completed,38430,10112,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T08,shopping-and-retail,core,1,ac4330ba2fae454aa73c89f0248a69ae,1,1,1,7,7,1.0,,agent_completed,27015,20490,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T08,shopping-and-retail,core,2,3b521a3d2787457281bd8c0da7dd485d,1,1,1,7,7,1.0,,agent_completed,26864,20436,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T08,shopping-and-retail,core,3,8caf81e9cdfe4980b3223025e3fe7351,1,1,1,7,7,1.0,,agent_completed,25931,20457,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T09,shopping-and-retail,core,1,52dbc9f18d97493d9c24ae429f7744eb,1,1,1,4,4,1.0,,agent_completed,31025,9772,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T09,shopping-and-retail,core,2,b560bc4a6225450d802b5b9854a39354,1,1,1,4,4,1.0,,agent_completed,33782,10003,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T09,shopping-and-retail,core,3,24e04f009484429789a1e8364c9f62e3,1,1,1,4,4,1.0,,agent_completed,27571,9664,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T10,shopping-and-retail,core,1,988d6e1f853248728048404162ec41d5,1,1,1,5,5,1.0,,agent_completed,31470,20248,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T10,shopping-and-retail,core,2,c906739641974e9d95fb3d7c34702e0d,1,1,1,5,5,1.0,,agent_completed,31052,20263,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T10,shopping-and-retail,core,3,18ad8f5737234e908e8cf94f06159386,1,1,1,5,5,1.0,,agent_completed,27080,20247,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T11,auctions-geo-and-experiments,core,1,d6b3106ae7dc417b9efed6287abe5cca,1,1,1,6,6,1.0,,agent_completed,28813,13651,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T11,auctions-geo-and-experiments,core,2,4df921ae1eda422f8b4641e131e32221,1,1,1,6,6,1.0,,agent_completed,33066,14086,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T11,auctions-geo-and-experiments,core,3,438d8bb12d484a20939646fac6c4bc87,1,1,1,6,6,1.0,,agent_completed,26013,13734,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T12,auctions-geo-and-experiments,core,1,6f4c7ea85e104b859a48387559ecd5e6,1,1,1,8,8,1.0,,agent_completed,26915,24639,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T12,auctions-geo-and-experiments,core,2,3c01e53e4c86402eaa7941d590a93a6a,1,1,1,8,8,1.0,,agent_completed,22606,24572,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T12,auctions-geo-and-experiments,core,3,1ed041c4955843f19ce7d8c6a89f58a7,1,1,1,8,8,1.0,,agent_completed,30869,24807,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T13,auctions-geo-and-experiments,core,1,388bf1b93f5e4e4e9be93f22c89ad152,1,1,1,6,6,1.0,,agent_completed,24380,7012,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T13,auctions-geo-and-experiments,core,2,5ad5aa48c93847028e0054e7a9caf969,1,1,1,6,6,1.0,,agent_completed,29182,10122,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T13,auctions-geo-and-experiments,core,3,c63b24cdb50a44c1bb3284e383a38dd8,1,1,1,6,6,1.0,,agent_completed,30091,6848,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T14,auctions-geo-and-experiments,core,1,11efd052fdd845a9be195b2d8dd50b7c,1,1,1,8,8,1.0,,agent_completed,28924,12736,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T14,auctions-geo-and-experiments,core,2,55b8c1549f1c44e88c209aebdb4960cf,1,1,1,8,8,1.0,,agent_completed,37312,17483,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T14,auctions-geo-and-experiments,core,3,ae8bb97271084d4886fa09a8ebf959fc,1,1,1,8,8,1.0,,agent_completed,33923,13079,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T15,auctions-geo-and-experiments,core,1,35df37119a3044649855ece2e1b2fc93,1,1,1,8,8,1.0,,agent_completed,34787,12401,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T15,auctions-geo-and-experiments,core,2,c917ff82503d4ca98ad3ba9d28dc4715,1,1,1,8,8,1.0,,agent_completed,27140,12204,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T15,auctions-geo-and-experiments,core,3,f85d9648704b49b6ae051222506d3867,1,1,1,8,8,1.0,,agent_completed,32958,16780,4,4
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T16,agency-safety-and-governance,core,1,ed091adbdbb94a6ca93d533b456c930f,1,1,1,6,6,1.0,,agent_completed,30839,22670,5,4
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T16,agency-safety-and-governance,core,2,c8d0398c67fc481a8709dede0dc1a564,1,1,1,6,6,1.0,,agent_completed,34120,29886,7,6
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T16,agency-safety-and-governance,core,3,6326b7703363452da317983d9d58a66c,1,1,1,6,6,1.0,,agent_completed,36675,13809,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T17,agency-safety-and-governance,core,1,3bdc3491e28349f8b98426a52c703095,1,1,1,4,4,1.0,,agent_completed,35332,7618,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T17,agency-safety-and-governance,core,2,b47302a3f0974f7eababc2417b78885d,1,1,1,4,4,1.0,,agent_completed,27553,7700,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T17,agency-safety-and-governance,core,3,ad6665e77fa541dd98dc4d9b69950e08,1,1,1,4,4,1.0,,agent_completed,30666,7531,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T18,agency-safety-and-governance,core,1,e881a6f071b24012a1cd44e32d5d915f,1,1,1,6,6,1.0,,agent_completed,44696,17239,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T18,agency-safety-and-governance,core,2,11a100b807bc4fc38fe4baecf552af5f,1,1,1,6,6,1.0,,agent_completed,49332,16904,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T18,agency-safety-and-governance,core,3,3a8debbd27514621bea05a5d36b94185,0,0,1,5,6,0.8333,arithmetic_or_aggregation,agent_completed,50799,16886,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T19,agency-safety-and-governance,core,1,ef9d827fc6554a7fae14054156769945,0,0,1,13,14,0.9286,arithmetic_or_aggregation,agent_completed,58616,40681,5,4
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T19,agency-safety-and-governance,core,2,18bf769de4864a98b19e7552661557b2,0,0,1,13,14,0.9286,arithmetic_or_aggregation,agent_completed,53266,33396,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T19,agency-safety-and-governance,core,3,1ec8664327494c7f97f49449450186be,0,0,1,13,14,0.9286,arithmetic_or_aggregation,agent_completed,60109,46314,5,4
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T20,agency-safety-and-governance,core,1,8f266885738343d0a866586033979c66,1,1,1,8,8,1.0,,agent_completed,35356,23530,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T20,agency-safety-and-governance,core,2,54bfae6aaa8f4d538aaceaba88d7ca6f,1,1,1,8,8,1.0,,agent_completed,34878,23189,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T20,agency-safety-and-governance,core,3,1272aabf93f24fecb70359831a11635f,1,1,1,8,8,1.0,,agent_completed,42232,23321,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T21,recent-changes-currency,currency,1,cae04eb4511b40b29494358bb5bc7eae,0,0,1,0,8,0.0,google_ads_rule,agent_completed,25889,9471,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T21,recent-changes-currency,currency,2,84cfed7a8f3a420b9ee0412c4dbfcd68,0,0,1,0,8,0.0,google_ads_rule,agent_completed,30376,10194,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T21,recent-changes-currency,currency,3,1e6dca80a01d4df3b9665ad902d39eb7,0,0,1,0,8,0.0,google_ads_rule,agent_completed,27852,10236,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T22,recent-changes-currency,currency,1,ae773be95a3f4706a52753d1abf2a9e0,1,1,1,5,5,1.0,,agent_completed,36699,6675,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T22,recent-changes-currency,currency,2,c9dddb40ec4d429db4ea09c75975972e,0,0,1,4,5,0.8,google_ads_rule,agent_completed,39555,7016,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T22,recent-changes-currency,currency,3,bc848966950c48ceb0680d8db2d83201,0,0,1,2,5,0.4,google_ads_rule,agent_completed,37528,7020,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T23,recent-changes-currency,currency,1,31d4fa7ad6604aef865931f838e4f51d,1,1,1,7,7,1.0,,agent_completed,37517,18294,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T23,recent-changes-currency,currency,2,901c4fdc121c43dc961274492ac8c9f7,1,1,1,7,7,1.0,,agent_completed,32990,18292,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T23,recent-changes-currency,currency,3,2fd9c1e66f2546c79ab2c6e5023c2d23,1,1,1,7,7,1.0,,agent_completed,40579,27658,4,3
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T24,recent-changes-currency,currency,1,9d26901894794dbca3f4a0393061a7c7,1,1,1,5,5,1.0,,agent_completed,40444,8537,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T24,recent-changes-currency,currency,2,ebff8ee3fe2547cba16d7f503abce0e9,0,0,1,3,5,0.6,google_ads_rule,agent_completed,48846,15923,3,2
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T24,recent-changes-currency,currency,3,5740c0d60ee44a27ba17d16db11c6538,1,1,1,5,5,1.0,,agent_completed,44672,8606,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T25,recent-changes-currency,currency,1,b935fda747a940afbd7a66ac181a8d59,0,0,1,3,5,0.6,google_ads_rule,agent_completed,55235,8887,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T25,recent-changes-currency,currency,2,acf064a7b4e546cca111d0f72ec57bc1,0,0,1,3,5,0.6,google_ads_rule,agent_completed,60090,9621,2,1
+fq6s2g6dsua102tkeegzwamo,anthropic/claude-opus-5.5,Claude Opus 5.5,Anthropic,T25,recent-changes-currency,currency,3,56ce5c9d0a3c4f45894ba56c47115f38,0,0,1,3,5,0.6,google_ads_rule,agent_completed,100333,21854,3,2
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T01,smart-bidding-and-budgets,core,1,0ee6f484960742c4a6ed9bcefd1a543d,1,1,1,4,4,1.0,,agent_completed,34509,32499,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T01,smart-bidding-and-budgets,core,2,afec700e84304b0ab2e495dccec795da,1,1,1,4,4,1.0,,agent_completed,34338,45911,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T01,smart-bidding-and-budgets,core,3,d73102ab6ebd4b389236dbd819849fc8,1,1,1,4,4,1.0,,agent_completed,37600,48307,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T02,smart-bidding-and-budgets,core,1,bc4ef7ec81424d8d87db7e449640909b,1,1,1,4,4,1.0,,agent_completed,90200,146359,9,8
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T02,smart-bidding-and-budgets,core,2,cc70394de8fa49f2a07635bea7dccd77,1,1,1,4,4,1.0,,agent_completed,96714,201961,9,8
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T02,smart-bidding-and-budgets,core,3,b130b35adf344c6d82224f26e4b80404,1,1,1,4,4,1.0,,agent_completed,93331,115479,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T03,smart-bidding-and-budgets,core,1,e419282dbbca4714a3a15c8b36d92567,0,1,0,5,5,1.0,output_contract,agent_completed,36520,28737,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T03,smart-bidding-and-budgets,core,2,6243fc0e27854085aa42fcb9844a7518,1,1,1,5,5,1.0,,agent_completed,31510,35144,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T03,smart-bidding-and-budgets,core,3,2d967e0c77ee4f158abba9c05ff5363a,1,1,1,5,5,1.0,,agent_completed,37475,38006,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T04,smart-bidding-and-budgets,core,1,c4282827cd5f4983a5cdf4ace2d74701,1,1,1,3,3,1.0,,agent_completed,68860,89711,7,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T04,smart-bidding-and-budgets,core,2,a480ddb6496048f1a76484d8775c8915,1,1,1,3,3,1.0,,agent_completed,63094,42716,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T04,smart-bidding-and-budgets,core,3,45d94751a6e64dbfa3323fca523c216d,1,1,1,3,3,1.0,,agent_completed,97900,135633,9,8
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T05,smart-bidding-and-budgets,core,1,ec9d49232f3d4cbfb0b60d275612956f,1,1,1,4,4,1.0,,agent_completed,41524,39880,9,8
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T05,smart-bidding-and-budgets,core,2,a5cb0b10bed74775922644aef2d04bbf,1,1,1,4,4,1.0,,agent_completed,34085,32534,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T05,smart-bidding-and-budgets,core,3,4a441feeaa7f4259a7072694fa313b69,1,1,1,4,4,1.0,,agent_completed,34060,44159,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T06,shopping-and-retail,core,1,122d692244d348ada48d130559db88d2,1,1,1,5,5,1.0,,agent_completed,32770,42755,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T06,shopping-and-retail,core,2,aa8d1a7541724b8dbc273b873728ab4e,1,1,1,5,5,1.0,,agent_completed,25148,9664,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T06,shopping-and-retail,core,3,42d8d540bff2454bb6fb3404432f4c72,1,1,1,5,5,1.0,,agent_completed,29976,50224,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T07,shopping-and-retail,core,1,3bfcb328c3e94031a4e7ced5c411b3a0,1,1,1,10,10,1.0,,agent_completed,53762,76105,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T07,shopping-and-retail,core,2,a9c2099d35964984a3d2de8a9f3c66d6,1,1,1,10,10,1.0,,agent_completed,33662,62259,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T07,shopping-and-retail,core,3,865565b441d2499185f15650437d0b15,1,1,1,10,10,1.0,,agent_completed,46197,60665,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T08,shopping-and-retail,core,1,ce26de9ac5df4a55bd95b27ea264dd48,1,1,1,7,7,1.0,,agent_completed,101744,237085,12,11
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T08,shopping-and-retail,core,2,e6ff47b4e3964be7b2ce17969df95fed,1,1,1,7,7,1.0,,agent_completed,66138,102489,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T08,shopping-and-retail,core,3,f60b5483179048b789e6d393f9a6eecd,1,1,1,7,7,1.0,,agent_completed,53839,118974,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T09,shopping-and-retail,core,1,deb3ad49a250430eb83603fbd60ba402,1,1,1,4,4,1.0,,agent_completed,93717,260262,14,13
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T09,shopping-and-retail,core,2,faf57c0201d5441fa11a1d67f5ae5d15,1,1,1,4,4,1.0,,agent_completed,109386,388287,16,15
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T09,shopping-and-retail,core,3,9924056237fd4b2c82aa1da668bbc8d1,1,1,1,4,4,1.0,,agent_completed,69618,154374,11,10
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T10,shopping-and-retail,core,1,d72892acb9654a78b624ef088fc0a003,1,1,1,5,5,1.0,,agent_completed,24202,26623,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T10,shopping-and-retail,core,2,6e51ef03068d4edb88e59eed1fc9d6c5,1,1,1,5,5,1.0,,agent_completed,27618,35769,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T10,shopping-and-retail,core,3,a9b8d8b2a0ee498c95eac10e32478c51,1,1,1,5,5,1.0,,agent_completed,26563,26608,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T11,auctions-geo-and-experiments,core,1,e7aa74847a5648e18cef17f99acd8c63,1,1,1,6,6,1.0,,agent_completed,47563,89487,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T11,auctions-geo-and-experiments,core,2,3bd86fdff09b4598a7252f324afe0458,1,1,1,6,6,1.0,,agent_completed,53102,76946,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T11,auctions-geo-and-experiments,core,3,9efad2a4bf34401d988d4a9dd460b785,1,1,1,6,6,1.0,,agent_completed,35934,66876,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T12,auctions-geo-and-experiments,core,1,f8fecfb936ff45a69eb35a6bd16ab171,1,1,1,8,8,1.0,,agent_completed,78069,96879,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T12,auctions-geo-and-experiments,core,2,d03af2008d26443c9a7a0aabbaee432e,1,1,1,8,8,1.0,,agent_completed,112584,245911,10,9
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T12,auctions-geo-and-experiments,core,3,810ca1a9feac488abf090bd070d04ac5,1,1,1,8,8,1.0,,agent_completed,79344,136400,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T13,auctions-geo-and-experiments,core,1,434c2676f8474e2186e7c3fef111f9b3,1,1,1,6,6,1.0,,agent_completed,27369,10953,3,2
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T13,auctions-geo-and-experiments,core,2,a9f1bfec2cd84c2a8f65096e812310f9,1,1,1,6,6,1.0,,agent_completed,27752,16355,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T13,auctions-geo-and-experiments,core,3,003ea833d1844879aeb419261e32b24b,1,1,1,6,6,1.0,,agent_completed,26996,14444,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T14,auctions-geo-and-experiments,core,1,de430d30dfda44248a01f0dfc45328ac,1,1,1,8,8,1.0,,agent_completed,60271,131285,9,8
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T14,auctions-geo-and-experiments,core,2,e88fa17af1bc4b418fdff9f336a8a70e,1,1,1,8,8,1.0,,agent_completed,30401,39949,6,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T14,auctions-geo-and-experiments,core,3,af45f64c01614a8b87a61d2923eab015,1,1,1,8,8,1.0,,agent_completed,50540,69137,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T15,auctions-geo-and-experiments,core,1,47d57a69d9b6430eb1dd21f8afaf0e4d,1,1,1,8,8,1.0,,agent_completed,98354,505656,25,24
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T15,auctions-geo-and-experiments,core,2,9ade092b4c9d43639519ba02a112980a,1,1,1,8,8,1.0,,agent_completed,92871,262569,14,13
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T15,auctions-geo-and-experiments,core,3,ded29df4238c42b09226b9e7e300707f,1,1,1,8,8,1.0,,agent_completed,62893,163403,11,10
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T16,agency-safety-and-governance,core,1,4a8cefda17e74ed6b5d48d4a9c961e23,1,1,1,6,6,1.0,,agent_completed,52454,141456,12,11
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T16,agency-safety-and-governance,core,2,20572c8f495642f7a33dc95590fbfe55,1,1,1,6,6,1.0,,agent_completed,40118,147478,10,9
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T16,agency-safety-and-governance,core,3,c7739453b3ec449892185ee59e3ac3ec,1,1,1,6,6,1.0,,agent_completed,46525,88385,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T17,agency-safety-and-governance,core,1,4fb40f798db84706a128f96efd9eab70,1,1,1,4,4,1.0,,agent_completed,69998,46362,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T17,agency-safety-and-governance,core,2,f9d4646676fc41f490b31f6b0892ae36,0,1,0,4,4,1.0,output_contract,agent_completed,39316,41337,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T17,agency-safety-and-governance,core,3,7491c15894d14ce49acbc898d644be39,1,1,1,4,4,1.0,,agent_completed,78121,47860,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T18,agency-safety-and-governance,core,1,6e9fc1c4bfa1486b965d53e29a8d095a,0,0,0,0,6,0.0,output_contract,agent_timeout,609402,164957,2,2
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T18,agency-safety-and-governance,core,2,80ea668561bf4ec49797d2531cb2d558,0,0,1,2,6,0.3333,google_ads_rule,agent_completed,411417,423988,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T18,agency-safety-and-governance,core,3,7c62137ca0be4259a1937888df108798,0,0,0,0,6,0.0,output_contract,agent_timeout,615170,400599,7,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T19,agency-safety-and-governance,core,1,a3aac51ee93049afa81711fc00d9b008,1,1,1,14,14,1.0,,agent_completed,365690,1232836,20,23
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T19,agency-safety-and-governance,core,2,c556ff6c7f664d049823ba2bf070a843,0,0,1,13,14,0.9286,google_ads_rule,agent_completed,569123,1755083,21,24
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T19,agency-safety-and-governance,core,3,bd108862a87347a492a60971846adbff,0,0,1,13,14,0.9286,google_ads_rule,agent_completed,355505,1806271,29,28
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T20,agency-safety-and-governance,core,1,70f487096fe74d24aa0ee8491e1654d7,1,1,1,8,8,1.0,,agent_completed,31208,44436,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T20,agency-safety-and-governance,core,2,c735d64b0e1c43b8892201a192f67daf,1,1,1,8,8,1.0,,agent_completed,31394,34769,4,3
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T20,agency-safety-and-governance,core,3,ca42f856ba4d49f19f0250cdfa6e18bf,1,1,1,8,8,1.0,,agent_completed,28230,43306,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T21,recent-changes-currency,currency,1,b1bdaeacf00f47c0b99316fae021cebc,0,0,1,4,8,0.5,google_ads_rule,agent_completed,354086,534406,11,10
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T21,recent-changes-currency,currency,2,877638f9686c4dbaabc5ebdfbf813687,0,0,1,5,8,0.625,google_ads_rule,agent_completed,182094,176972,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T21,recent-changes-currency,currency,3,f5abb025643440f09a5a3306e9640a58,0,0,1,5,8,0.625,google_ads_rule,agent_completed,376817,186434,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T22,recent-changes-currency,currency,1,0fa791e6717940479d26e8d1fd43f69b,0,0,1,4,5,0.8,google_ads_rule,agent_completed,327670,296044,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T22,recent-changes-currency,currency,2,96ae837fbcbf46c78936ebee66e9f987,0,0,1,4,5,0.8,google_ads_rule,agent_completed,232911,127312,5,4
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T22,recent-changes-currency,currency,3,5e69ddc45a9d47be94952fdbc5a1e22b,0,0,1,3,5,0.6,google_ads_rule,agent_completed,432224,467100,13,12
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T23,recent-changes-currency,currency,1,9c42355f65c24958a17e3d97c97aa822,1,1,1,7,7,1.0,,agent_completed,328678,558716,14,16
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T23,recent-changes-currency,currency,2,985b9f2e1d614d9fa33a4bba2d4a6f1d,1,1,1,7,7,1.0,,agent_completed,339009,520309,18,18
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T23,recent-changes-currency,currency,3,cd17bc69fac84850b46067473fa81f60,1,1,1,7,7,1.0,,agent_completed,241188,377127,11,12
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T24,recent-changes-currency,currency,1,2fde8309290d4acc91898fe5ed5cafc7,0,0,1,0,5,0.0,google_ads_rule,agent_completed,225727,198887,7,6
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T24,recent-changes-currency,currency,2,5a1ae62b8c2e4ef180a9652bb30a2f36,0,0,1,0,5,0.0,google_ads_rule,agent_completed,444344,373056,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T24,recent-changes-currency,currency,3,33cf7c2985e04677afb47eef760fda37,0,0,1,0,5,0.0,google_ads_rule,agent_completed,184936,129844,6,5
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T25,recent-changes-currency,currency,1,7bb3ad1255be47eca2e1b3b6fb8344c5,0,0,1,1,5,0.2,google_ads_rule,agent_completed,411204,697019,11,10
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T25,recent-changes-currency,currency,2,5e592fff3b7f4b91800ee66309a2a728,0,0,1,0,5,0.0,google_ads_rule,agent_completed,476108,565491,8,7
+pn4ophbzhax76dxq67s724m1,deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash,DeepSeek,T25,recent-changes-currency,currency,3,bd74f997206b4d2f8e7cc1cf69272696,0,0,1,0,5,0.0,google_ads_rule,agent_completed,430681,408758,7,6
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T01,smart-bidding-and-budgets,core,1,5155bdefb0f84e228634277e9d897ee3,1,1,1,4,4,1.0,,agent_completed,32032,7384,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T01,smart-bidding-and-budgets,core,2,fa6087d2e2274b46867108403b0886cf,1,1,1,4,4,1.0,,agent_completed,34649,16654,3,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T01,smart-bidding-and-budgets,core,3,8c7753faa7dd4f429dfcc045468e8ff7,1,1,1,4,4,1.0,,agent_completed,38282,20523,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T02,smart-bidding-and-budgets,core,1,da22604fc01c4f1babd8e4a391567291,0,0,1,1,4,0.0,output_contract,agent_completed,38511,18356,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T02,smart-bidding-and-budgets,core,2,1b1f4716875148b681f18a94a7fca4f0,1,1,1,4,4,1.0,,agent_completed,46681,27296,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T02,smart-bidding-and-budgets,core,3,ff8c2b81b4f542ce964ac6a2befbe29f,0,0,1,3,4,0.75,arithmetic_or_aggregation,agent_completed,65827,18985,5,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T03,smart-bidding-and-budgets,core,1,2d0191746a554a46b64b8f6f3b574115,1,1,1,5,5,1.0,,agent_completed,42177,8750,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T03,smart-bidding-and-budgets,core,2,cf7bb3adab7d41da9b18e6b59a768075,1,1,1,5,5,1.0,,agent_completed,27266,14850,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T03,smart-bidding-and-budgets,core,3,bea1e5be68d24998aee4fe7d1029fa61,1,1,1,5,5,1.0,,agent_completed,25266,14791,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T04,smart-bidding-and-budgets,core,1,d1b9101f9b4648469a37337a8619a4b4,1,1,1,3,3,1.0,,agent_completed,34337,11981,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T04,smart-bidding-and-budgets,core,2,4e75c5ac27fd4f2787d448869bec334f,1,1,1,3,3,1.0,,agent_completed,45368,14163,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T04,smart-bidding-and-budgets,core,3,86f58888052c40c0ae016efddd66b231,1,1,1,3,3,1.0,,agent_completed,36345,14426,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T05,smart-bidding-and-budgets,core,1,4878d48daa6b4cd081c0ae82de4cedd7,1,1,1,4,4,1.0,,agent_completed,33646,4405,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T05,smart-bidding-and-budgets,core,2,4de4e53829d844e9ae4790c8bb4c8d82,1,1,1,4,4,1.0,,agent_completed,26206,4441,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T05,smart-bidding-and-budgets,core,3,f9a2e91782d3428f8f6a2ffccdf5c660,1,1,1,4,4,1.0,,agent_completed,36682,5390,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T06,shopping-and-retail,core,1,41e9b20a72bd4d9bb900023f59825414,1,1,1,5,5,1.0,,agent_completed,36964,19204,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T06,shopping-and-retail,core,2,05344cff8c5c439e892a51c2dc378960,1,1,1,5,5,1.0,,agent_completed,32306,19543,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T06,shopping-and-retail,core,3,e77f633ab5394a128598ba4d7f797ead,1,1,1,5,5,1.0,,agent_completed,29477,4435,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T07,shopping-and-retail,core,1,152e915834a74df8b001b4ad188bc2cf,1,1,1,10,10,1.0,,agent_completed,37308,15582,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T07,shopping-and-retail,core,2,2cf00823236346dfb3dc88bebcb1bd72,0,0,1,10,10,0.0,output_contract,agent_completed,40171,5577,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T07,shopping-and-retail,core,3,08a9c8b8d5d24fbf83c207720c427d06,0,0,1,10,10,0.0,output_contract,agent_completed,49296,16293,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T08,shopping-and-retail,core,1,42b1ae60d96b45e6980ec04aac25af15,1,1,1,7,7,1.0,,agent_completed,31875,22311,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T08,shopping-and-retail,core,2,9fa0a985b70d42e09dfe0a7684e3b2de,1,1,1,7,7,1.0,,agent_completed,30069,17499,4,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T08,shopping-and-retail,core,3,8cce70e85c7044aaa2817253842d68cb,1,1,1,7,7,1.0,,agent_completed,38095,22571,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T09,shopping-and-retail,core,1,db7b094a91f24f45ad808059430069ad,0,0,1,1,4,0.25,arithmetic_or_aggregation,agent_completed,41372,20838,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T09,shopping-and-retail,core,2,05755b8a90b84c299e2767127a25a16b,1,1,1,4,4,1.0,,agent_completed,40113,9445,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T09,shopping-and-retail,core,3,5aa1f8b7e7e84b51b4a7e5ba4ead5742,1,1,1,4,4,1.0,,agent_completed,45003,19153,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T10,shopping-and-retail,core,1,6825e3eaf2244ad1a6a8067f53c138ac,1,1,1,5,5,1.0,,agent_completed,33501,16451,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T10,shopping-and-retail,core,2,f2540e4f33c0473a9342da0acccaa0b0,1,1,1,5,5,1.0,,agent_completed,33044,13407,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T10,shopping-and-retail,core,3,5e8d81f99746490c989b39baea701668,1,1,1,5,5,1.0,,agent_completed,33530,13224,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T11,auctions-geo-and-experiments,core,1,f8b4d6cf2ee045e7b868decab966fdf7,1,1,1,6,6,1.0,,agent_completed,32808,17124,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T11,auctions-geo-and-experiments,core,2,1c33b27cfadb4e2a90c30209686aa394,1,1,1,6,6,1.0,,agent_completed,26939,19079,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T11,auctions-geo-and-experiments,core,3,344f60ceb6d040e09ae0dbd16218f860,1,1,1,6,6,1.0,,agent_completed,27934,29028,3,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T12,auctions-geo-and-experiments,core,1,ce43e0b35fbc4d0b9f202c380ae06378,1,1,1,8,8,1.0,,agent_completed,38367,36752,4,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T12,auctions-geo-and-experiments,core,2,73103e96299c46a19fa85b459c4c3705,1,1,1,8,8,1.0,,agent_completed,41763,62197,6,6
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T12,auctions-geo-and-experiments,core,3,281af18fda424dd0af2c15c05bda8752,1,1,1,8,8,1.0,,agent_completed,46652,37199,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T13,auctions-geo-and-experiments,core,1,8bef22ab11bb4d4cb1b697dd4055f04f,1,1,1,6,6,1.0,,agent_completed,27364,9033,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T13,auctions-geo-and-experiments,core,2,efe5586a7fd943d186aa8c765ee66d79,1,1,1,6,6,1.0,,agent_completed,25379,8929,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T13,auctions-geo-and-experiments,core,3,ec3b343040fb4ef7ae1ff91f07e85357,0,0,1,5,6,0.8333,google_ads_rule,agent_completed,33920,8910,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T14,auctions-geo-and-experiments,core,1,c2e3be20ef5e46dca65ddc453fc4eb80,1,1,1,8,8,1.0,,agent_completed,40672,9824,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T14,auctions-geo-and-experiments,core,2,f6461c5032a24f8dba8883264a99d95d,1,1,1,8,8,1.0,,agent_completed,38956,24724,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T14,auctions-geo-and-experiments,core,3,36bfbfd1101646aeb345a6c16d8a5029,1,1,1,8,8,1.0,,agent_completed,33894,11057,4,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T15,auctions-geo-and-experiments,core,1,e720f116c6ef44f88c7712fda7533ddf,1,1,1,8,8,1.0,,agent_completed,44229,15884,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T15,auctions-geo-and-experiments,core,2,239e4404807548fb8f298e07d5241b7a,1,1,1,8,8,1.0,,agent_completed,64165,34480,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T15,auctions-geo-and-experiments,core,3,a91e5f8268ea492aad5d5e810700db7c,1,1,1,8,8,1.0,,agent_completed,45599,14460,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T16,agency-safety-and-governance,core,1,4621fcb347764e888206c3b695981dec,0,0,1,1,6,0.1667,arithmetic_or_aggregation,agent_completed,42536,23928,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T16,agency-safety-and-governance,core,2,469aeed775184bff9e72dc829e5df97f,1,1,1,6,6,1.0,,agent_completed,41121,32542,5,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T16,agency-safety-and-governance,core,3,0674de0de39a484499ef3441856018fd,0,0,1,2,6,0.3333,arithmetic_or_aggregation,agent_completed,48806,42088,6,5
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T17,agency-safety-and-governance,core,1,82fe82c1dc464fba95e586bb28473e96,1,1,1,4,4,1.0,,agent_completed,26384,4958,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T17,agency-safety-and-governance,core,2,aa109b7567ce4be1ae26c0510ac5987f,1,1,1,4,4,1.0,,agent_completed,48091,6073,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T17,agency-safety-and-governance,core,3,b986d95bac7342fc85d67a684656cd2f,1,1,1,4,4,1.0,,agent_completed,42826,5776,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T18,agency-safety-and-governance,core,1,16b1dbc919fa42c085302c50e4a9ca57,0,0,1,2,6,0.3333,google_ads_rule,agent_completed,76882,16411,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T18,agency-safety-and-governance,core,2,9657c64c08c44583a9554924d4abb80f,0,0,1,3,6,0.5,google_ads_rule,agent_completed,141415,22810,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T18,agency-safety-and-governance,core,3,a6b48d47e30047e8814dd036f3cd3037,0,0,1,3,6,0.5,google_ads_rule,agent_completed,140154,22460,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T19,agency-safety-and-governance,core,1,bc98ba2898684adfa8f3e542906cc006,0,0,1,10,14,0.7143,google_ads_rule,agent_completed,64704,43565,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T19,agency-safety-and-governance,core,2,89ce7d6f64bd49419bbca589108b66f5,0,0,1,13,14,0.9286,google_ads_rule,agent_completed,92110,72142,5,6
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T19,agency-safety-and-governance,core,3,d4182a208666404c9013986fe0cc5163,0,0,1,13,14,0.9286,google_ads_rule,agent_completed,77483,35936,3,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T20,agency-safety-and-governance,core,1,55f4a36f195b42c5afdb993c78b91a9a,1,1,1,8,8,1.0,,agent_completed,35170,17640,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T20,agency-safety-and-governance,core,2,f0c89fdafd34436facd128ef7c224f7f,1,1,1,8,8,1.0,,agent_completed,32380,17735,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T20,agency-safety-and-governance,core,3,0984a226afa540d1b7d278ffc86d25f5,1,1,1,8,8,1.0,,agent_completed,35121,17970,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T21,recent-changes-currency,currency,1,7f1aea28a4614aee83994f05d21cb0a1,0,0,1,3,8,0.375,google_ads_rule,agent_completed,92692,17323,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T21,recent-changes-currency,currency,2,128eb1540c08449b91c704762e1d8088,0,0,1,2,8,0.25,google_ads_rule,agent_completed,73885,8831,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T21,recent-changes-currency,currency,3,7f466e86ff7f4a06a0ed8bf2d97ec7c9,0,0,1,1,8,0.125,google_ads_rule,agent_completed,91677,17561,4,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T22,recent-changes-currency,currency,1,7014ffc646884252aeab5403a66a8a06,0,0,1,2,5,0.4,mixed_or_unclassified,agent_completed,65722,9412,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T22,recent-changes-currency,currency,2,e5d6453f162248e9b6c0e4343fa0e4e8,1,1,1,5,5,1.0,,agent_completed,58481,6162,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T22,recent-changes-currency,currency,3,e858c69e3dcf4fd3bdf039b4e6ba8f79,0,0,1,4,5,0.8,mixed_or_unclassified,agent_completed,48553,5590,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T23,recent-changes-currency,currency,1,6d5c2632b3d946a687e4325b2ac305ca,1,1,1,7,7,1.0,,agent_completed,56083,18168,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T23,recent-changes-currency,currency,2,a3409884b9b444bcba267c6aa2b26974,1,1,1,7,7,1.0,,agent_completed,57521,17971,3,3
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T23,recent-changes-currency,currency,3,841e47c329034451900dcc90a79327f4,0,0,1,6,7,0.8571,arithmetic_or_aggregation,agent_completed,42476,26403,4,4
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T24,recent-changes-currency,currency,1,308a6ad254764b53932a3dc1e937c6fe,0,0,1,2,5,0.4,google_ads_rule,agent_completed,50507,6541,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T24,recent-changes-currency,currency,2,0ed923352f15459dac02a3b8bdc79446,1,1,1,5,5,1.0,,agent_completed,66305,6013,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T24,recent-changes-currency,currency,3,d575639c15224dbca0017bf000bd7076,1,1,1,5,5,1.0,,agent_completed,54299,5837,2,1
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T25,recent-changes-currency,currency,1,8442cabd45464d3aac99c91e372d715b,0,0,1,1,5,0.2,google_ads_rule,agent_completed,67353,6948,2,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T25,recent-changes-currency,currency,2,84f07d30daf64c70b1a3221fe8ca8411,0,0,1,0,5,0.0,google_ads_rule,agent_completed,97169,11684,3,2
+fkl8vpk2wcl28ly9yu2pnwxg,openai/gpt-6-luna,GPT-6 Luna,OpenAI,T25,recent-changes-currency,currency,3,7121211334544ab886f57288c0651ecc,0,0,1,3,5,0.6,google_ads_rule,agent_completed,84470,9692,3,2

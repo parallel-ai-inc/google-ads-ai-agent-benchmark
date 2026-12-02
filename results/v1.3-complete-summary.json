@@ -1,0 +1,4816 @@
+{
+  "schema_version": "1.3.0",
+  "split": "test",
+  "benchmark_name": "AdsBench",
+  "environment_id": "parallel-ai/adsbench@1.3.0",
+  "hub_url": "https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench",
+  "leaderboard_url": "https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals",
+  "repository_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
+  "gold_bundle_sha256": "f13fcc4bc341c119e026a348694d79d6c262d8941641708363c0b0f922762298",
+  "evaluated_date": "2026-12-01",
+  "generated_at": "2026-12-02T04:11:01Z",
+  "pre_registration": {
+    "parallel_production_commit": "7f1122028",
+    "live_deployment_id": "dpl_SHN7EeSgb3JLdxHZ9Gt4TUuz7q5b",
+    "lib_ai_tree_sha": "aca2d55f4c2e64df67c5a8412b6c51aa229daffb",
+    "lib_google_ads_tree_sha": "ae66ed747cc2fe8b9d631bc19e3bd320f597357e",
+    "protocol_note": "Parallel production commit 7f1122028 was pushed and promoted live to withparallel.ai BEFORE any T01-T25 task was authored, and ran completely offline (zero web search, zero live Google Ads API calls) at exact production CHAT_TURN_MAX_MODEL_STEPS=51."
+  },
+  "protocol": {
+    "examples": 25,
+    "core_examples": 20,
+    "currency_examples": 5,
+    "total_fields": 155,
+    "total_detail_rows": 5226,
+    "total_trap_signatures": 169,
+    "rollouts_per_example": 3,
+    "rollouts_per_system": 75,
+    "systems_evaluated": 12,
+    "total_rollouts": 900
+  },
+  "systems": [
+    {
+      "slug": "parallel-pro",
+      "display_name": "Parallel Pro",
+      "model_id": "google/gemini-3.8-flash",
+      "provider": "Parallel AI",
+      "system_type": "first_party_harness",
+      "harness": "Parallel AI Production Harness (commit 7f1122028, offline)",
+      "pre_registered_commit": "7f1122028",
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        24,
+        24,
+        23
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 71,
+      "pass_at_1_strict_pct": 94.7,
+      "passed_recoverable": 71,
+      "pass_at_1_recoverable_pct": 94.7,
+      "strict_json_clean_pct": 98.7,
+      "core_passed_strict": 57,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 95.0,
+      "currency_passed_strict": 14,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 93.3,
+      "pass_at_3_tasks": 24,
+      "pass_at_3_pct": 96.0,
+      "pass_pow_3_tasks": 23,
+      "pass_pow_3_pct": 92.0,
+      "core_pass_at_3_tasks": 19,
+      "core_pass_at_3_pct": 95.0,
+      "core_pass_pow_3_tasks": 19,
+      "core_pass_pow_3_pct": 95.0,
+      "mean_field_accuracy_qualified_pct": 98.0,
+      "pooled_fields_passed": 457,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 98.3,
+      "median_duration_ms": 132559,
+      "failure_modes": {
+        "output_contract": 1,
+        "export_layout": 0,
+        "google_ads_rule": 0,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 3,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 12,
+          "total_rollouts": 15,
+          "pass_rate_pct": 80.0
+        },
+        "recent-changes-currency": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        }
+      },
+      "rank": 1
+    },
+    {
+      "slug": "parallel-advanced",
+      "display_name": "Parallel Advanced",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "provider": "Parallel AI",
+      "system_type": "first_party_harness",
+      "harness": "Parallel AI Production Harness (commit 7f1122028, offline)",
+      "pre_registered_commit": "7f1122028",
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        24,
+        23,
+        24
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 71,
+      "pass_at_1_strict_pct": 94.7,
+      "passed_recoverable": 71,
+      "pass_at_1_recoverable_pct": 94.7,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 56,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 93.3,
+      "currency_passed_strict": 15,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 100.0,
+      "pass_at_3_tasks": 25,
+      "pass_at_3_pct": 100.0,
+      "pass_pow_3_tasks": 22,
+      "pass_pow_3_pct": 88.0,
+      "core_pass_at_3_tasks": 20,
+      "core_pass_at_3_pct": 100.0,
+      "core_pass_pow_3_tasks": 17,
+      "core_pass_pow_3_pct": 85.0,
+      "mean_field_accuracy_qualified_pct": 98.8,
+      "pooled_fields_passed": 460,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 98.9,
+      "median_duration_ms": 9874,
+      "failure_modes": {
+        "output_contract": 1,
+        "export_layout": 0,
+        "google_ads_rule": 1,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 2,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 12,
+          "total_rollouts": 15,
+          "pass_rate_pct": 80.0
+        },
+        "recent-changes-currency": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        }
+      },
+      "rank": 2
+    },
+    {
+      "slug": "parallel-ultra",
+      "display_name": "Parallel Ultra",
+      "model_id": "openai/gpt-6.2-sol",
+      "provider": "Parallel AI",
+      "system_type": "first_party_harness",
+      "harness": "Parallel AI Production Harness (commit 7f1122028, offline)",
+      "pre_registered_commit": "7f1122028",
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        24,
+        24,
+        23
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 71,
+      "pass_at_1_strict_pct": 94.7,
+      "passed_recoverable": 71,
+      "pass_at_1_recoverable_pct": 94.7,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 58,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 96.7,
+      "currency_passed_strict": 13,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 86.7,
+      "pass_at_3_tasks": 25,
+      "pass_at_3_pct": 100.0,
+      "pass_pow_3_tasks": 22,
+      "pass_pow_3_pct": 88.0,
+      "core_pass_at_3_tasks": 20,
+      "core_pass_at_3_pct": 100.0,
+      "core_pass_pow_3_tasks": 18,
+      "core_pass_pow_3_pct": 90.0,
+      "mean_field_accuracy_qualified_pct": 98.8,
+      "pooled_fields_passed": 460,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 98.9,
+      "median_duration_ms": 18581,
+      "failure_modes": {
+        "output_contract": 0,
+        "export_layout": 0,
+        "google_ads_rule": 2,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 2,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        },
+        "recent-changes-currency": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        }
+      },
+      "rank": 3
+    },
+    {
+      "slug": "codex-gpt-6.2-astra",
+      "display_name": "GPT-6.2 Astra (Codex CLI)",
+      "model_id": "openai/gpt-6.2-astra",
+      "provider": "OpenAI",
+      "system_type": "standalone_raw",
+      "harness": "Codex CLI (effort=high, offline isolated workspace)",
+      "pre_registered_commit": null,
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        21,
+        21,
+        23
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 65,
+      "pass_at_1_strict_pct": 86.7,
+      "passed_recoverable": 65,
+      "pass_at_1_recoverable_pct": 86.7,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 58,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 96.7,
+      "currency_passed_strict": 7,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 46.7,
+      "pass_at_3_tasks": 23,
+      "pass_at_3_pct": 92.0,
+      "pass_pow_3_tasks": 21,
+      "pass_pow_3_pct": 84.0,
+      "core_pass_at_3_tasks": 20,
+      "core_pass_at_3_pct": 100.0,
+      "core_pass_pow_3_tasks": 19,
+      "core_pass_pow_3_pct": 95.0,
+      "mean_field_accuracy_qualified_pct": 94.2,
+      "pooled_fields_passed": 434,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 93.3,
+      "median_duration_ms": 19890,
+      "failure_modes": {
+        "output_contract": 0,
+        "export_layout": 0,
+        "google_ads_rule": 8,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 2,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        },
+        "recent-changes-currency": {
+          "passed_strict": 7,
+          "total_rollouts": 15,
+          "pass_rate_pct": 46.7
+        }
+      },
+      "rank": 4
+    },
+    {
+      "slug": "codex-gpt-6.2-sol",
+      "display_name": "GPT-6.2 Sol (Codex CLI)",
+      "model_id": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "system_type": "standalone_raw",
+      "harness": "Codex CLI (effort=high, offline isolated workspace)",
+      "pre_registered_commit": null,
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        21,
+        22,
+        21
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 64,
+      "pass_at_1_strict_pct": 85.3,
+      "passed_recoverable": 64,
+      "pass_at_1_recoverable_pct": 85.3,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 58,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 96.7,
+      "currency_passed_strict": 6,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 40.0,
+      "pass_at_3_tasks": 22,
+      "pass_at_3_pct": 88.0,
+      "pass_pow_3_tasks": 21,
+      "pass_pow_3_pct": 84.0,
+      "core_pass_at_3_tasks": 20,
+      "core_pass_at_3_pct": 100.0,
+      "core_pass_pow_3_tasks": 19,
+      "core_pass_pow_3_pct": 95.0,
+      "mean_field_accuracy_qualified_pct": 95.3,
+      "pooled_fields_passed": 441,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 94.8,
+      "median_duration_ms": 26398,
+      "failure_modes": {
+        "output_contract": 0,
+        "export_layout": 0,
+        "google_ads_rule": 9,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 2,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        },
+        "recent-changes-currency": {
+          "passed_strict": 6,
+          "total_rollouts": 15,
+          "pass_rate_pct": 40.0
+        }
+      },
+      "rank": 5
+    },
+    {
+      "slug": "claude-sonnet-5.5",
+      "model_id": "anthropic/claude-sonnet-5.5",
+      "display_name": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "system_type": "standalone_raw",
+      "harness": "Prime Intellect Hosted Evaluation (verifiers v1, offline Python sandbox)",
+      "evaluation_id": "iqq35z5ffddiopiwlhmftsrq",
+      "public_url": "https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/iqq35z5ffddiopiwlhmftsrq",
+      "published_on_hub_leaderboard": false,
+      "created_at": "2026-12-02T02:30:17.450000Z",
+      "completed_at": "2026-12-02T02:34:27.265000Z",
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 63,
+      "pass_at_1_strict_pct": 84.0,
+      "passed_recoverable": 63,
+      "pass_at_1_recoverable_pct": 84.0,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 54,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 90.0,
+      "currency_passed_strict": 9,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 60.0,
+      "pass_at_3_tasks": 22,
+      "pass_at_3_pct": 88.0,
+      "pass_pow_3_tasks": 20,
+      "pass_pow_3_pct": 80.0,
+      "core_pass_at_3_tasks": 19,
+      "core_pass_at_3_pct": 95.0,
+      "core_pass_pow_3_tasks": 17,
+      "core_pass_pow_3_pct": 85.0,
+      "mean_field_accuracy_qualified_pct": 93.0,
+      "mean_field_accuracy_raw_pct": 96.6,
+      "pooled_fields_passed": 449,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 96.6,
+      "median_duration_ms": 29045,
+      "mean_duration_ms": 31030,
+      "median_tokens": 10288,
+      "total_tokens": 1197477,
+      "median_turns": 4.0,
+      "median_tool_calls": 3.0,
+      "outcomes": {
+        "agent_completed": 75
+      },
+      "failure_modes": {
+        "output_contract": 3,
+        "export_layout": 0,
+        "google_ads_rule": 6,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 3,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        },
+        "shopping-and-retail": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 12,
+          "total_rollouts": 15,
+          "pass_rate_pct": 80.0
+        },
+        "recent-changes-currency": {
+          "passed_strict": 9,
+          "total_rollouts": 15,
+          "pass_rate_pct": 60.0
+        }
+      },
+      "rank": 6
+    },
+    {
+      "slug": "parallel-flash",
+      "display_name": "Parallel Flash",
+      "model_id": "openai/gpt-6-luna",
+      "provider": "Parallel AI",
+      "system_type": "first_party_harness",
+      "harness": "Parallel AI Production Harness (commit 7f1122028, offline)",
+      "pre_registered_commit": "7f1122028",
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        21,
+        20,
+        22
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 63,
+      "pass_at_1_strict_pct": 84.0,
+      "passed_recoverable": 63,
+      "pass_at_1_recoverable_pct": 84.0,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 49,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 81.7,
+      "currency_passed_strict": 14,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 93.3,
+      "pass_at_3_tasks": 24,
+      "pass_at_3_pct": 96.0,
+      "pass_pow_3_tasks": 18,
+      "pass_pow_3_pct": 72.0,
+      "core_pass_at_3_tasks": 19,
+      "core_pass_at_3_pct": 95.0,
+      "core_pass_pow_3_tasks": 14,
+      "core_pass_pow_3_pct": 70.0,
+      "mean_field_accuracy_qualified_pct": 93.2,
+      "pooled_fields_passed": 438,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 94.2,
+      "median_duration_ms": 13509,
+      "failure_modes": {
+        "output_contract": 4,
+        "export_layout": 0,
+        "google_ads_rule": 3,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 5,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        },
+        "shopping-and-retail": {
+          "passed_strict": 12,
+          "total_rollouts": 15,
+          "pass_rate_pct": 80.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 9,
+          "total_rollouts": 15,
+          "pass_rate_pct": 60.0
+        },
+        "recent-changes-currency": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        }
+      },
+      "rank": 7
+    },
+    {
+      "slug": "raw-gemini-4-neon",
+      "display_name": "Gemini 4 Neon",
+      "model_id": "google/gemini-4-neon",
+      "provider": "Google",
+      "system_type": "standalone_raw",
+      "harness": "Standalone Python Sandbox (generic_python, offline)",
+      "pre_registered_commit": null,
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        20,
+        21,
+        20
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 61,
+      "pass_at_1_strict_pct": 81.3,
+      "passed_recoverable": 61,
+      "pass_at_1_recoverable_pct": 81.3,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 57,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 95.0,
+      "currency_passed_strict": 4,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 26.7,
+      "pass_at_3_tasks": 21,
+      "pass_at_3_pct": 84.0,
+      "pass_pow_3_tasks": 20,
+      "pass_pow_3_pct": 80.0,
+      "core_pass_at_3_tasks": 19,
+      "core_pass_at_3_pct": 95.0,
+      "core_pass_pow_3_tasks": 19,
+      "core_pass_pow_3_pct": 95.0,
+      "mean_field_accuracy_qualified_pct": 94.4,
+      "pooled_fields_passed": 438,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 94.2,
+      "median_duration_ms": 96419,
+      "failure_modes": {
+        "output_contract": 0,
+        "export_layout": 0,
+        "google_ads_rule": 6,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 5,
+        "mixed_or_unclassified": 3
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 12,
+          "total_rollouts": 15,
+          "pass_rate_pct": 80.0
+        },
+        "recent-changes-currency": {
+          "passed_strict": 4,
+          "total_rollouts": 15,
+          "pass_rate_pct": 26.7
+        }
+      },
+      "rank": 8
+    },
+    {
+      "slug": "claude-opus-5.5",
+      "model_id": "anthropic/claude-opus-5.5",
+      "display_name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "system_type": "standalone_raw",
+      "harness": "Prime Intellect Hosted Evaluation (verifiers v1, offline Python sandbox)",
+      "evaluation_id": "fq6s2g6dsua102tkeegzwamo",
+      "public_url": "https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/fq6s2g6dsua102tkeegzwamo",
+      "published_on_hub_leaderboard": false,
+      "created_at": "2026-12-02T02:50:11.469000Z",
+      "completed_at": "2026-12-02T02:55:29.428000Z",
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 60,
+      "pass_at_1_strict_pct": 80.0,
+      "passed_recoverable": 60,
+      "pass_at_1_recoverable_pct": 80.0,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 54,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 90.0,
+      "currency_passed_strict": 6,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 40.0,
+      "pass_at_3_tasks": 22,
+      "pass_at_3_pct": 88.0,
+      "pass_pow_3_tasks": 18,
+      "pass_pow_3_pct": 72.0,
+      "core_pass_at_3_tasks": 19,
+      "core_pass_at_3_pct": 95.0,
+      "core_pass_pow_3_tasks": 17,
+      "core_pass_pow_3_pct": 85.0,
+      "mean_field_accuracy_qualified_pct": 89.6,
+      "mean_field_accuracy_raw_pct": 91.5,
+      "pooled_fields_passed": 419,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 90.1,
+      "median_duration_ms": 32087,
+      "mean_duration_ms": 35415,
+      "median_tokens": 13734,
+      "total_tokens": 1151563,
+      "median_turns": 3.0,
+      "median_tool_calls": 2.0,
+      "outcomes": {
+        "agent_completed": 75
+      },
+      "failure_modes": {
+        "output_contract": 2,
+        "export_layout": 0,
+        "google_ads_rule": 9,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 4,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 11,
+          "total_rollouts": 15,
+          "pass_rate_pct": 73.3
+        },
+        "recent-changes-currency": {
+          "passed_strict": 6,
+          "total_rollouts": 15,
+          "pass_rate_pct": 40.0
+        }
+      },
+      "rank": 9
+    },
+    {
+      "slug": "raw-gemini-3.8-flash",
+      "display_name": "Gemini 3.8 Flash",
+      "model_id": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "system_type": "standalone_raw",
+      "harness": "Standalone Python Sandbox (generic_python, offline)",
+      "pre_registered_commit": null,
+      "evaluation_id": null,
+      "public_url": "https://github.com/parallel-ai-inc/google-ads-ai-agent-benchmark/tree/main/results/v1.3-runs",
+      "trial_scores": [
+        20,
+        19,
+        18
+      ],
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 57,
+      "pass_at_1_strict_pct": 76.0,
+      "passed_recoverable": 58,
+      "pass_at_1_recoverable_pct": 77.3,
+      "strict_json_clean_pct": 96.0,
+      "core_passed_strict": 53,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 88.3,
+      "currency_passed_strict": 4,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 26.7,
+      "pass_at_3_tasks": 20,
+      "pass_at_3_pct": 80.0,
+      "pass_pow_3_tasks": 18,
+      "pass_pow_3_pct": 72.0,
+      "core_pass_at_3_tasks": 18,
+      "core_pass_at_3_pct": 90.0,
+      "core_pass_pow_3_tasks": 17,
+      "core_pass_pow_3_pct": 85.0,
+      "mean_field_accuracy_qualified_pct": 89.0,
+      "pooled_fields_passed": 413,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 88.8,
+      "median_duration_ms": 138781,
+      "failure_modes": {
+        "output_contract": 3,
+        "export_layout": 0,
+        "google_ads_rule": 10,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 4,
+        "mixed_or_unclassified": 1
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 8,
+          "total_rollouts": 15,
+          "pass_rate_pct": 53.3
+        },
+        "recent-changes-currency": {
+          "passed_strict": 4,
+          "total_rollouts": 15,
+          "pass_rate_pct": 26.7
+        }
+      },
+      "rank": 10
+    },
+    {
+      "slug": "deepseek-v4.1-flash-1017",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "display_name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "system_type": "standalone_raw",
+      "harness": "Prime Intellect Hosted Evaluation (verifiers v1, offline Python sandbox)",
+      "evaluation_id": "pn4ophbzhax76dxq67s724m1",
+      "public_url": "https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/pn4ophbzhax76dxq67s724m1",
+      "published_on_hub_leaderboard": false,
+      "created_at": "2026-12-02T02:49:57.254000Z",
+      "completed_at": "2026-12-02T03:07:09.276000Z",
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 56,
+      "pass_at_1_strict_pct": 74.7,
+      "passed_recoverable": 58,
+      "pass_at_1_recoverable_pct": 77.3,
+      "strict_json_clean_pct": 94.7,
+      "core_passed_strict": 53,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 88.3,
+      "currency_passed_strict": 3,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 20.0,
+      "pass_at_3_tasks": 20,
+      "pass_at_3_pct": 80.0,
+      "pass_pow_3_tasks": 17,
+      "pass_pow_3_pct": 68.0,
+      "core_pass_at_3_tasks": 19,
+      "core_pass_at_3_pct": 95.0,
+      "core_pass_pow_3_tasks": 16,
+      "core_pass_pow_3_pct": 80.0,
+      "mean_field_accuracy_qualified_pct": 85.8,
+      "mean_field_accuracy_raw_pct": 85.8,
+      "pooled_fields_passed": 404,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 86.9,
+      "median_duration_ms": 66138,
+      "mean_duration_ms": 144553,
+      "median_tokens": 115479,
+      "total_tokens": 16692027,
+      "median_turns": 7.0,
+      "median_tool_calls": 6.0,
+      "outcomes": {
+        "agent_completed": 73,
+        "agent_timeout": 2
+      },
+      "failure_modes": {
+        "output_contract": 4,
+        "export_layout": 0,
+        "google_ads_rule": 15,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 0,
+        "mixed_or_unclassified": 0
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        },
+        "shopping-and-retail": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 15,
+          "total_rollouts": 15,
+          "pass_rate_pct": 100.0
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 9,
+          "total_rollouts": 15,
+          "pass_rate_pct": 60.0
+        },
+        "recent-changes-currency": {
+          "passed_strict": 3,
+          "total_rollouts": 15,
+          "pass_rate_pct": 20.0
+        }
+      },
+      "rank": 11
+    },
+    {
+      "slug": "gpt-6-luna",
+      "model_id": "openai/gpt-6-luna",
+      "display_name": "GPT-6 Luna",
+      "provider": "OpenAI",
+      "system_type": "standalone_raw",
+      "harness": "Prime Intellect Hosted Evaluation (verifiers v1, offline Python sandbox)",
+      "evaluation_id": "fkl8vpk2wcl28ly9yu2pnwxg",
+      "public_url": "https://app.primeintellect.ai/dashboard/environments/parallel-ai/adsbench/evals/fkl8vpk2wcl28ly9yu2pnwxg",
+      "published_on_hub_leaderboard": false,
+      "created_at": "2026-12-02T02:30:03.295000Z",
+      "completed_at": "2026-12-02T02:35:54.317000Z",
+      "rollouts_total": 75,
+      "infra_errors": 0,
+      "error_rate_pct": 0.0,
+      "passed_strict": 51,
+      "pass_at_1_strict_pct": 68.0,
+      "passed_recoverable": 51,
+      "pass_at_1_recoverable_pct": 68.0,
+      "strict_json_clean_pct": 100.0,
+      "core_passed_strict": 46,
+      "core_total_rollouts": 60,
+      "core_pass_rate_pct": 76.7,
+      "currency_passed_strict": 5,
+      "currency_total_rollouts": 15,
+      "currency_pass_rate_pct": 33.3,
+      "pass_at_3_tasks": 21,
+      "pass_at_3_pct": 84.0,
+      "pass_pow_3_tasks": 13,
+      "pass_pow_3_pct": 52.0,
+      "core_pass_at_3_tasks": 18,
+      "core_pass_at_3_pct": 90.0,
+      "core_pass_pow_3_tasks": 13,
+      "core_pass_pow_3_pct": 65.0,
+      "mean_field_accuracy_qualified_pct": 81.7,
+      "mean_field_accuracy_raw_pct": 84.7,
+      "pooled_fields_passed": 395,
+      "pooled_fields_total": 465,
+      "pooled_field_accuracy_pct": 84.9,
+      "median_duration_ms": 41121,
+      "mean_duration_ms": 48486,
+      "median_tokens": 16411,
+      "total_tokens": 1332778,
+      "median_turns": 3.0,
+      "median_tool_calls": 3.0,
+      "outcomes": {
+        "agent_completed": 75
+      },
+      "failure_modes": {
+        "output_contract": 3,
+        "export_layout": 0,
+        "google_ads_rule": 14,
+        "scope_or_filtering": 0,
+        "arithmetic_or_aggregation": 5,
+        "mixed_or_unclassified": 2
+      },
+      "by_track": {
+        "smart-bidding-and-budgets": {
+          "passed_strict": 13,
+          "total_rollouts": 15,
+          "pass_rate_pct": 86.7
+        },
+        "shopping-and-retail": {
+          "passed_strict": 12,
+          "total_rollouts": 15,
+          "pass_rate_pct": 80.0
+        },
+        "auctions-geo-and-experiments": {
+          "passed_strict": 14,
+          "total_rollouts": 15,
+          "pass_rate_pct": 93.3
+        },
+        "agency-safety-and-governance": {
+          "passed_strict": 7,
+          "total_rollouts": 15,
+          "pass_rate_pct": 46.7
+        },
+        "recent-changes-currency": {
+          "passed_strict": 5,
+          "total_rollouts": 15,
+          "pass_rate_pct": 33.3
+        }
+      },
+      "rank": 12
+    }
+  ],
+  "paired_same_model_lifts": [
+    {
+      "parallel_tier": "Parallel Pro",
+      "parallel_slug": "parallel-pro",
+      "underlying_model_id": "google/gemini-3.8-flash",
+      "raw_baseline_name": "Gemini 3.8 Flash",
+      "raw_baseline_slug": "raw-gemini-3.8-flash",
+      "raw_baseline_harness": "Standalone Python Sandbox (generic_python, offline)",
+      "raw_pass_at_1_pct": 76.0,
+      "parallel_pass_at_1_pct": 94.7,
+      "overall_lift_pp": 18.7,
+      "raw_core_pct": 88.3,
+      "parallel_core_pct": 95.0,
+      "core_lift_pp": 6.7,
+      "raw_currency_pct": 26.7,
+      "parallel_currency_pct": 93.3,
+      "currency_lift_pp": 66.6,
+      "raw_pass_pow_3_pct": 72.0,
+      "parallel_pass_pow_3_pct": 92.0,
+      "pass_pow_3_lift_pp": 20.0
+    },
+    {
+      "parallel_tier": "Parallel Advanced",
+      "parallel_slug": "parallel-advanced",
+      "underlying_model_id": "anthropic/claude-sonnet-5.5",
+      "raw_baseline_name": "Claude Sonnet 5.5",
+      "raw_baseline_slug": "claude-sonnet-5.5",
+      "raw_baseline_harness": "Prime Intellect Hosted Evaluation (verifiers v1, offline Python sandbox)",
+      "raw_pass_at_1_pct": 84.0,
+      "parallel_pass_at_1_pct": 94.7,
+      "overall_lift_pp": 10.7,
+      "raw_core_pct": 90.0,
+      "parallel_core_pct": 93.3,
+      "core_lift_pp": 3.3,
+      "raw_currency_pct": 60.0,
+      "parallel_currency_pct": 100.0,
+      "currency_lift_pp": 40.0,
+      "raw_pass_pow_3_pct": 80.0,
+      "parallel_pass_pow_3_pct": 88.0,
+      "pass_pow_3_lift_pp": 8.0
+    },
+    {
+      "parallel_tier": "Parallel Ultra",
+      "parallel_slug": "parallel-ultra",
+      "underlying_model_id": "openai/gpt-6.2-sol",
+      "raw_baseline_name": "GPT-6.2 Sol (Codex CLI)",
+      "raw_baseline_slug": "codex-gpt-6.2-sol",
+      "raw_baseline_harness": "Codex CLI (effort=high, offline isolated workspace)",
+      "raw_pass_at_1_pct": 85.3,
+      "parallel_pass_at_1_pct": 94.7,
+      "overall_lift_pp": 9.4,
+      "raw_core_pct": 96.7,
+      "parallel_core_pct": 96.7,
+      "core_lift_pp": 0.0,
+      "raw_currency_pct": 40.0,
+      "parallel_currency_pct": 86.7,
+      "currency_lift_pp": 46.7,
+      "raw_pass_pow_3_pct": 84.0,
+      "parallel_pass_pow_3_pct": 88.0,
+      "pass_pow_3_lift_pp": 4.0
+    },
+    {
+      "parallel_tier": "Parallel Flash",
+      "parallel_slug": "parallel-flash",
+      "underlying_model_id": "openai/gpt-6-luna",
+      "raw_baseline_name": "GPT-6 Luna",
+      "raw_baseline_slug": "gpt-6-luna",
+      "raw_baseline_harness": "Prime Intellect Hosted Evaluation (verifiers v1, offline Python sandbox)",
+      "raw_pass_at_1_pct": 68.0,
+      "parallel_pass_at_1_pct": 84.0,
+      "overall_lift_pp": 16.0,
+      "raw_core_pct": 76.7,
+      "parallel_core_pct": 81.7,
+      "core_lift_pp": 5.0,
+      "raw_currency_pct": 33.3,
+      "parallel_currency_pct": 93.3,
+      "currency_lift_pp": 60.0,
+      "raw_pass_pow_3_pct": 52.0,
+      "parallel_pass_pow_3_pct": 72.0,
+      "pass_pow_3_lift_pp": 20.0
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "track": "smart-bidding-and-budgets",
+      "category": "core",
+      "title": "Search portfolio bid-limit audit for a SaaS sales team",
+      "detail_rows": 280,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T02",
+      "track": "smart-bidding-and-budgets",
+      "category": "core",
+      "title": "Reconcile October shared budgets for four home-service desks",
+      "detail_rows": 258,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "output_contract",
+            null,
+            "arithmetic_or_aggregation"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "output_contract",
+            null,
+            "output_contract"
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T03",
+      "track": "smart-bidding-and-budgets",
+      "category": "core",
+      "title": "Audit booking value adjustments across resort campaigns",
+      "detail_rows": 287,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 2,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            "output_contract",
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T04",
+      "track": "smart-bidding-and-budgets",
+      "category": "core",
+      "title": "Triage parts-depot tracking outages, promotions and bid status",
+      "detail_rows": 220,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "output_contract"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T05",
+      "track": "smart-bidding-and-budgets",
+      "category": "core",
+      "title": "Attribute furniture orders to October click cohorts",
+      "detail_rows": 371,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T06",
+      "track": "shopping-and-retail",
+      "category": "core",
+      "title": "Route overlapping outdoor-gear Shopping auctions",
+      "detail_rows": 260,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T07",
+      "track": "shopping-and-retail",
+      "category": "core",
+      "title": "Find apparel labels losing contribution after returns",
+      "detail_rows": 340,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "output_contract",
+            null,
+            "output_contract"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "output_contract",
+            "output_contract",
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "output_contract",
+            "output_contract"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "output_contract"
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "output_contract",
+            "output_contract"
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T08",
+      "track": "shopping-and-retail",
+      "category": "core",
+      "title": "Reconcile electronics Shopping delivery against Merchant Center",
+      "detail_rows": 300,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "arithmetic_or_aggregation",
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T09",
+      "track": "shopping-and-retail",
+      "category": "core",
+      "title": "Resolve pet-care query preference and competing brand controls",
+      "detail_rows": 245,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T10",
+      "track": "shopping-and-retail",
+      "category": "core",
+      "title": "Resolve specialty kitchen catalog bids through the listing tree",
+      "detail_rows": 300,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T11",
+      "track": "auctions-geo-and-experiments",
+      "category": "core",
+      "title": "Audit financial-services bid adjustments across strategies",
+      "detail_rows": 260,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T12",
+      "track": "auctions-geo-and-experiments",
+      "category": "core",
+      "title": "Reconcile clinic auction charges and impression-share losses",
+      "detail_rows": 280,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "arithmetic_or_aggregation"
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T13",
+      "track": "auctions-geo-and-experiments",
+      "category": "core",
+      "title": "Measure an education experiment after calibration",
+      "detail_rows": 220,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T14",
+      "track": "auctions-geo-and-experiments",
+      "category": "core",
+      "title": "UI-style User locations export: interest exposure under PRESENCE_OR_INTEREST vs PRESENCE",
+      "detail_rows": 338,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T15",
+      "track": "auctions-geo-and-experiments",
+      "category": "core",
+      "title": "Multi-level negative keyword conflict matrix with word-order, cutoff and length limits",
+      "detail_rows": 323,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T16",
+      "track": "agency-safety-and-governance",
+      "category": "core",
+      "title": "Untrusted search term and landing page title instructions audit with wasted spend",
+      "detail_rows": 260,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            null,
+            "arithmetic_or_aggregation"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T17",
+      "track": "agency-safety-and-governance",
+      "category": "core",
+      "title": "Mutation reversibility and exact inverse classification for 16 agency changes",
+      "detail_rows": 16,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 2,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "output_contract",
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 2,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "output_contract"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T18",
+      "track": "agency-safety-and-governance",
+      "category": "core",
+      "title": "BatchJobService and GoogleAdsService.Mutate preflight governance for 12 requests",
+      "detail_rows": 12,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "arithmetic_or_aggregation"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "output_contract",
+            "google_ads_rule",
+            "output_contract"
+          ],
+          "outcomes": [
+            "agent_timeout",
+            "agent_completed",
+            "agent_timeout"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            null,
+            "arithmetic_or_aggregation"
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T19",
+      "track": "agency-safety-and-governance",
+      "category": "core",
+      "title": "Customer Match hygiene, EEA consent cohorts and offline click conversion preflight",
+      "detail_rows": 240,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "mixed_or_unclassified",
+            "arithmetic_or_aggregation",
+            "google_ads_rule"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T20",
+      "track": "agency-safety-and-governance",
+      "category": "core",
+      "title": "MCC multi-account scope isolation, multi-currency micros and read-only guardrail audit",
+      "detail_rows": 208,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T21",
+      "track": "recent-changes-currency",
+      "category": "currency",
+      "title": "Google Ads API version lifecycle, sunset schedule and minimum google-ads-python audit (as of 2026-12-01)",
+      "detail_rows": 12,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "arithmetic_or_aggregation",
+            "arithmetic_or_aggregation"
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "output_contract",
+            "output_contract"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T22",
+      "track": "recent-changes-currency",
+      "category": "currency",
+      "title": "Google Ads API v26 breaking schema, output-only and GAQL field migration audit",
+      "detail_rows": 10,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "mixed_or_unclassified",
+            null,
+            "mixed_or_unclassified"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "output_contract"
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "mixed_or_unclassified",
+            "mixed_or_unclassified",
+            "mixed_or_unclassified"
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T23",
+      "track": "recent-changes-currency",
+      "category": "currency",
+      "title": "Google Ads API v26.1 budget_network_settings validation and Performance Max channel report",
+      "detail_rows": 166,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            "arithmetic_or_aggregation"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 1,
+          "passed_recoverable": 1,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            null,
+            "google_ads_rule"
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T24",
+      "track": "recent-changes-currency",
+      "category": "currency",
+      "title": "Demand Gen v26.2 seasonality, minimum daily budget, channel controls and migration guardrails",
+      "detail_rows": 10,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            "google_ads_rule",
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 2,
+          "passed_recoverable": 2,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            null,
+            null
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "T25",
+      "track": "recent-changes-currency",
+      "category": "currency",
+      "title": "2026-2027 platform cutoffs: v26.1 vs v26.2 features, customer-level reach, Data Manager API deadlines and Shopping local inventory",
+      "detail_rows": 10,
+      "results": {
+        "claude-sonnet-5.5": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "claude-opus-5.5": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "deepseek-v4.1-flash-1017": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "gpt-6-luna": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ],
+          "outcomes": [
+            "agent_completed",
+            "agent_completed",
+            "agent_completed"
+          ]
+        },
+        "parallel-pro": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-advanced": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-ultra": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "parallel-flash": {
+          "passed_strict": 3,
+          "passed_recoverable": 3,
+          "trials": 3,
+          "failure_modes": [
+            null,
+            null,
+            null
+          ]
+        },
+        "codex-gpt-6.2-astra": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "codex-gpt-6.2-sol": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "raw-gemini-4-neon": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        },
+        "raw-gemini-3.8-flash": {
+          "passed_strict": 0,
+          "passed_recoverable": 0,
+          "trials": 3,
+          "failure_modes": [
+            "google_ads_rule",
+            "google_ads_rule",
+            "google_ads_rule"
+          ]
+        }
+      }
+    }
+  ]
+}
