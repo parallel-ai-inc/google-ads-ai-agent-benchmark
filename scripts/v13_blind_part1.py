@@ -736,7 +736,7 @@ BRIEFS = {
         "scope. There is no smart-pricing exception in this replay. Apply the supplied limits to the "
         "simulated bid only. Report pipeline_cpa_usd as summed cost per conversion for Pipeline and "
         "renewals_roas_x as summed value per dollar of cost for Renewals. Return floor_keyword_ids and "
-        "ceiling_keyword_ids in ascending keyword ID order across both portfolios. Count a clamp only when "
+        "ceiling_keyword_ids in ascending keyword ID order across both portfolios. Include a keyword in those lists only when "
         "the bid actually changes."),
     "T02": (
         "Reconcile October shared budgets for four home-service desks", HELP+"10487143",
@@ -862,7 +862,7 @@ BRIEFS = {
         "Resolve each specialty-kitchen SKU from the root of partition-tree.json. At each SUBDIVISION use the "
         "child's exact value for that dimension or take its Everything else child. Stop at the reached UNIT. "
         "Excluded units cannot bid. Report kit_8002_max_cpc_usd for KIT-8002, highest_active_max_cpc_usd "
-        "among included catalog SKUs, and excluded_skus. For bid_weighted_exposure_usd sum the reached Max "
+        "among included catalog SKUs, and excluded_skus (integer count of excluded SKUs). For bid_weighted_exposure_usd sum the reached Max "
         "CPC times forecast clicks across all SKUs, with zero exposure for excluded SKUs. Also report "
         "weighted_active_max_cpc_usd, dividing this exposure by forecast clicks of included SKUs only."),
     "T11": (

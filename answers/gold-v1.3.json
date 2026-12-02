@@ -4,7 +4,7 @@
   "published_date": "2026-12-01",
   "canary": "parallel-ai-ads-benchmark:v1.3.0:4c8e2a7d-6b19-4f53-9a04-d71e8c3f5b29",
   "pre_registered_parallel_commit": "7f1122028",
-  "tasks_bundle_sha256": "62b74f07869426c168e7faac3ed9952bf90d7e1473040ebaf5eeab9c42629b88",
+  "tasks_bundle_sha256": "703c7e23752eabbc0f0807dab9f295e796785fb1101aa19fb21fd3e02dcaa49d",
   "task_count": 25,
   "core_task_count": 20,
   "currency_task_count": 5,
