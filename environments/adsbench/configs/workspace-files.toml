@@ -1,4 +1,4 @@
-# AdsBench (v1.2.0) — Generic Coding Agent Evaluation Config
+# AdsBench (v1.3.0) — Blind Held-Out Test Split (T01-T25) Generic Coding Agent Config
 # Isolated Python/Bash sandbox with CSV/JSON inputs pre-staged under ./inputs/
 # and offline container network policy (allow=[]).
 #
@@ -9,6 +9,7 @@ num_rollouts = 3
 
 [env.taskset]
 id = "adsbench"
+split = "test"
 mode = "workspace_files"
 enforce_offline = true
 

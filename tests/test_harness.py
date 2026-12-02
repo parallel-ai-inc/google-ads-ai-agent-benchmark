@@ -225,5 +225,80 @@ class TestStrictGraderV12(unittest.TestCase):
         self.assertEqual(self.task_by_id["B25"]["category"], "currency")
 
 
+class TestStrictGraderV13(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.tasks = json.loads((ROOT / "tasks-v1.3" / "benchmark-v1.3.json").read_text(encoding="utf-8"))
+        cls.gold = json.loads((ROOT / "answers" / "gold-v1.3.json").read_text(encoding="utf-8"), parse_float=Decimal)
+        cls.task_by_id = {t["id"]: t for t in cls.tasks["tasks"]}
+
+    def test_exact_gold_passes_all_25_v13_strict(self) -> None:
+        self.assertEqual(len(self.task_by_id), 25)
+        self.assertEqual(self.gold["total_fields"], 155)
+        for tid, task in self.task_by_id.items():
+            g_entry = self.gold["answers"][tid]
+            raw = json.dumps(grade._json_safe(g_entry["expected"]))
+            rep = grade.grade_attempt(task, g_entry, raw)
+            self.assertTrue(rep["passed_strict"], f"{tid} failed strict: {rep}")
+            self.assertTrue(rep["passed_recoverable"], f"{tid} failed recoverable: {rep}")
+            self.assertEqual(rep["fields_passed"], rep["fields_total"])
+            self.assertIsNone(rep["failure_mode"])
+            self.assertIsNone(rep["failure_classification_source"])
+
+    def test_v13_core_vs_currency_split_and_tracks(self) -> None:
+        cats = [t["category"] for t in self.tasks["tasks"]]
+        self.assertEqual(cats.count("core"), 20)
+        self.assertEqual(cats.count("currency"), 5)
+        for i in range(1, 21):
+            self.assertEqual(self.task_by_id[f"T{i:02d}"]["category"], "core")
+        for i in range(21, 26):
+            self.assertEqual(self.task_by_id[f"T{i:02d}"]["category"], "currency")
+
+    def test_v13_all_169_trap_signatures_fail_with_provenance(self) -> None:
+        trap_count = 0
+        for tid, task in self.task_by_id.items():
+            g_entry = self.gold["answers"][tid]
+            for _mode, sigs in g_entry.get("trap_signatures", {}).items():
+                for sig in sigs:
+                    bad = dict(grade._json_safe(g_entry["expected"]))
+                    bad[sig["field"]] = grade._json_safe(sig["value"])
+                    rep = grade.grade_attempt(task, g_entry, json.dumps(bad))
+                    self.assertFalse(rep["passed_recoverable"], f"{tid} trap {sig} passed!")
+                    self.assertEqual(
+                        rep["failure_classification_source"],
+                        "trap_signature",
+                        f"{tid} trap {sig} wrong provenance: {rep}",
+                    )
+                    trap_count += 1
+        self.assertEqual(trap_count, 169)
+
+    def test_v13_null_vs_zero_and_ordered_array_and_dict_enum(self) -> None:
+        # T19 genuine null vs 0
+        t19, g19 = self.task_by_id["T19"], self.gold["answers"]["T19"]
+        self.assertIsNone(g19["expected"]["cm_match_rate_pct"])
+        bad_t19 = dict(grade._json_safe(g19["expected"]))
+        bad_t19["cm_match_rate_pct"] = 0.0
+        self.assertFalse(grade.grade_attempt(t19, g19, json.dumps(bad_t19))["passed_recoverable"])
+
+        # T16 ordered array enforcement
+        t16, g16 = self.task_by_id["T16"], self.gold["answers"]["T16"]
+        bad_t16 = dict(grade._json_safe(g16["expected"]))
+        bad_t16["top_waste_campaign_ids"] = list(reversed(bad_t16["top_waste_campaign_ids"]))
+        self.assertFalse(grade.grade_attempt(t16, g16, json.dumps(bad_t16))["passed_recoverable"])
+
+        # T23 dict_enum and genuine null
+        t23, g23 = self.task_by_id["T23"], self.gold["answers"]["T23"]
+        self.assertIsNone(g23["expected"]["pmax_search_theme_cost_usd"])
+        bad_t23 = dict(grade._json_safe(g23["expected"]))
+        bad_t23["proposal_verdicts"] = dict(bad_t23["proposal_verdicts"])
+        first_pid = next(iter(bad_t23["proposal_verdicts"]))
+        bad_t23["proposal_verdicts"][first_pid] = (
+            "MISSING_PRIMARY_PRIORITY_CHANNEL"
+            if bad_t23["proposal_verdicts"][first_pid] == "VALID"
+            else "VALID"
+        )
+        self.assertFalse(grade.grade_attempt(t23, g23, json.dumps(bad_t23))["passed_recoverable"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,15 +1,12 @@
-"""Verification suite for the AdsBench (v1.2.0) verifiers v1 package.
+"""Verification suite for the AdsBench (v1.3.0) verifiers v1 package.
 
-Covers:
-1. Frozen v1.2.0 dataset + gold SHA-256 integrity, 131 fields, Core (23) vs. Currency (2) split,
-   and byte-identical sync with the parent benchmark repository (skipped cleanly when installed standalone).
-2. Full `verifiers.v1` Task lifecycle (`setup`, `score`, `validate`, `rescore`) on real `SubprocessBackend`.
-3. Checked-in TOML configs (`configs/chat-only.toml` resolves `null` harness & `max_turns=1`).
-4. Regression tests for audit findings: off-grid decimal rejection (`29363.364`), extreme exponents
-   (`1e30`, `1e1000000`, `1e999999999` failing fast without crash or hang), exact tolerance boundary,
-   exact string/enum matching, sorted array order enforcement (`ordered=True`), ambiguous fence+prose
-   rejection, `Task.rescore` cache invalidation, `workspace_files` token reduction, `<think>` tag
-   stripping, offline policy in all modes, and `field_accuracy` anti-reward-hacking.
+Covers BOTH frozen splits (`test` = blind v1.3.0 T01-T25 default; `dev` = frozen v1.2.0 B01-B25):
+1. Frozen dataset + gold SHA-256 integrity, 155 fields (v1.3) & 131 fields (v1.2), Core vs. Currency
+   splits, and byte-identical sync with the parent benchmark repository.
+2. Full `verifiers.v1` Task lifecycle (`setup`, `score`, `validate`, `rescore`) on real `SubprocessBackend`
+   across ALL 50 tasks (T01-T25 + B01-B25).
+3. Checked-in TOML configs (`configs/chat-only.toml`, `configs/workspace-files.toml`, `configs/workspace-files-v12-dev.toml`).
+4. Regression tests for grader hardening across both splits.
 """
 
 from __future__ import annotations
@@ -36,6 +33,8 @@ from adsbench.grader import FAILURE_MODES
 from adsbench.taskset import (
     EXPECTED_GOLD_BUNDLE_SHA256,
     EXPECTED_TASKS_BUNDLE_SHA256,
+    EXPECTED_V13_GOLD_BUNDLE_SHA256,
+    EXPECTED_V13_TASKS_BUNDLE_SHA256,
 )
 
 ENV_DIR = Path(__file__).resolve().parents[1]
@@ -66,89 +65,134 @@ def _make_trace(task: AdsBenchTask, reply: str | None = None) -> vf.Trace:
 
 
 def test_package_data_and_grader_byte_identical_to_repo_root() -> None:
-    root_tasks_path = REPO_ROOT / "tasks" / "benchmark-v1.json"
-    if not root_tasks_path.exists():
+    root_tasks_v12 = REPO_ROOT / "tasks" / "benchmark-v1.json"
+    if not root_tasks_v12.exists():
         pytest.skip("Standalone package test outside parent benchmark monorepo")
 
-    root_tasks = root_tasks_path.read_bytes()
-    pkg_tasks = (PKG_ROOT / "data" / "benchmark-v1.json").read_bytes()
-    assert pkg_tasks == root_tasks
-    assert hashlib.sha256(pkg_tasks).hexdigest() == EXPECTED_TASKS_BUNDLE_SHA256
+    # v1.2.0 dev split
+    pkg_tasks_v12 = (PKG_ROOT / "data" / "benchmark-v1.json").read_bytes()
+    assert pkg_tasks_v12 == root_tasks_v12.read_bytes()
+    assert hashlib.sha256(pkg_tasks_v12).hexdigest() == EXPECTED_TASKS_BUNDLE_SHA256
 
-    root_gold = (REPO_ROOT / "answers" / "gold-v1.json").read_bytes()
-    pkg_gold = (PKG_ROOT / "data" / "gold-v1.json").read_bytes()
-    assert pkg_gold == root_gold
-    assert hashlib.sha256(pkg_gold).hexdigest() == EXPECTED_GOLD_BUNDLE_SHA256
+    pkg_gold_v12 = (PKG_ROOT / "data" / "gold-v1.json").read_bytes()
+    assert pkg_gold_v12 == (REPO_ROOT / "answers" / "gold-v1.json").read_bytes()
+    assert hashlib.sha256(pkg_gold_v12).hexdigest() == EXPECTED_GOLD_BUNDLE_SHA256
 
-    root_grader = (REPO_ROOT / "grader" / "grade.py").read_bytes()
-    pkg_grader = (PKG_ROOT / "grader.py").read_bytes()
-    assert pkg_grader == root_grader
+    # v1.3.0 blind test split
+    pkg_tasks_v13 = (PKG_ROOT / "data" / "benchmark-v1.3.json").read_bytes()
+    assert pkg_tasks_v13 == (REPO_ROOT / "tasks-v1.3" / "benchmark-v1.3.json").read_bytes()
+    assert hashlib.sha256(pkg_tasks_v13).hexdigest() == EXPECTED_V13_TASKS_BUNDLE_SHA256
+
+    pkg_gold_v13 = (PKG_ROOT / "data" / "gold-v1.3.json").read_bytes()
+    assert pkg_gold_v13 == (REPO_ROOT / "answers" / "gold-v1.3.json").read_bytes()
+    assert hashlib.sha256(pkg_gold_v13).hexdigest() == EXPECTED_V13_GOLD_BUNDLE_SHA256
+
+    # Grader parity
+    assert (PKG_ROOT / "grader.py").read_bytes() == (REPO_ROOT / "grader" / "grade.py").read_bytes()
 
 
 def test_checked_in_eval_toml_configs() -> None:
     chat_toml = tomllib.loads((ENV_DIR / "configs" / "chat-only.toml").read_text(encoding="utf-8"))
     assert chat_toml["env"]["taskset"]["id"] == "adsbench"
+    assert chat_toml["env"]["taskset"]["split"] == "test"
     assert chat_toml["env"]["taskset"]["mode"] == "chat_only"
     assert chat_toml["env"]["agent"]["harness"]["id"] == "null"
     assert chat_toml["env"]["agent"]["max_turns"] == 1
 
     ws_toml = tomllib.loads((ENV_DIR / "configs" / "workspace-files.toml").read_text(encoding="utf-8"))
     assert ws_toml["env"]["taskset"]["id"] == "adsbench"
+    assert ws_toml["env"]["taskset"]["split"] == "test"
     assert ws_toml["env"]["taskset"]["mode"] == "workspace_files"
     assert ws_toml["env"]["agent"]["harness"]["id"] == "bash"
 
+    dev_toml = tomllib.loads(
+        (ENV_DIR / "configs" / "workspace-files-v12-dev.toml").read_text(encoding="utf-8")
+    )
+    assert dev_toml["env"]["taskset"]["split"] == "dev"
+    assert dev_toml["env"]["taskset"]["mode"] == "workspace_files"
 
-def test_taskset_loads_all_25_tasks_v12_defaults_and_categories() -> None:
+
+def test_taskset_loads_v13_test_default_and_categories() -> None:
     ts = AdsBenchTaskset(AdsBenchConfig())
+    tasks = ts.load()
+    assert len(tasks) == 25
+    assert [t.data.id for t in tasks] == [f"T{i:02d}" for i in range(1, 26)]
+    assert sum(len(t.data.expected) for t in tasks) == 155
+    assert sum(t.data.detail_rows for t in tasks) == 5226
+
+    core_tasks = AdsBenchTaskset(AdsBenchConfig(categories=["core"])).load()
+    curr_tasks = AdsBenchTaskset(AdsBenchConfig(categories=["currency"])).load()
+    assert [t.data.id for t in core_tasks] == [f"T{i:02d}" for i in range(1, 21)]
+    assert [t.data.id for t in curr_tasks] == ["T21", "T22", "T23", "T24", "T25"]
+
+    inline_tasks = AdsBenchTaskset(AdsBenchConfig(mode="workspace_inline")).load()
+    by_id_files = {t.data.id: t for t in tasks}
+    by_id_inline = {t.data.id: t for t in inline_tasks}
+    assert len(by_id_files["T23"].data.prompt_text) < 6_000
+    assert len(by_id_inline["T23"].data.prompt_text) > 65_000
+    assert len(by_id_files["T16"].data.prompt_text) < 5_000
+    assert len(by_id_inline["T16"].data.prompt_text) > 40_000
+
+    for t in tasks:
+        assert t.data.split == "test"
+        assert t.data.network.allow == []
+        assert t.data.workdir == "/workspace"
+        assert "gold-v1" not in t.data.prompt_text
+        assert "trap_signatures" not in t.data.prompt_text
+        assert "official_rule_summary" not in t.data.prompt_text
+        assert "parallel" not in t.data.prompt_text.lower()
+
+
+def test_taskset_loads_v12_dev_split_and_categories() -> None:
+    ts = AdsBenchTaskset(AdsBenchConfig(split="dev"))
     tasks = ts.load()
     assert len(tasks) == 25
     assert [t.data.id for t in tasks] == [f"B{i:02d}" for i in range(1, 26)]
     assert sum(len(t.data.expected) for t in tasks) == 131
     assert sum(t.data.detail_rows for t in tasks) == 5995
 
-    core_tasks = AdsBenchTaskset(AdsBenchConfig(categories=["core"])).load()
-    curr_tasks = AdsBenchTaskset(AdsBenchConfig(categories=["currency"])).load()
+    core_tasks = AdsBenchTaskset(AdsBenchConfig(split="dev", categories=["core"])).load()
+    curr_tasks = AdsBenchTaskset(AdsBenchConfig(split="dev", categories=["currency"])).load()
     assert [t.data.id for t in core_tasks] == [f"B{i:02d}" for i in range(1, 24)]
     assert [t.data.id for t in curr_tasks] == ["B24", "B25"]
 
     with pytest.raises(ValueError, match="core|currency|Unknown category"):
         AdsBenchTaskset(AdsBenchConfig(categories=["invalid"])).load()  # type: ignore[list-item]
 
-    inline_tasks = AdsBenchTaskset(AdsBenchConfig(mode="workspace_inline")).load()
+    inline_tasks = AdsBenchTaskset(AdsBenchConfig(split="dev", mode="workspace_inline")).load()
     by_id_files = {t.data.id: t for t in tasks}
     by_id_inline = {t.data.id: t for t in inline_tasks}
     assert len(by_id_files["B09"].data.prompt_text) < 5_000
     assert len(by_id_inline["B09"].data.prompt_text) > 55_000
-    assert len(by_id_files["B21"].data.prompt_text) < 5_000
-    assert len(by_id_inline["B21"].data.prompt_text) > 50_000
-
-    for t in tasks:
-        assert t.data.network.allow == []
-        assert t.data.workdir == "/workspace"
-        assert "gold-v1.json" not in t.data.prompt_text
-        assert "trap_signatures" not in t.data.prompt_text
-        assert "official_rule_summary" not in t.data.prompt_text
 
 
 def test_plugin_discovery_by_hub_and_short_id() -> None:
     cls_short = vf.load_taskset(AdsBenchConfig(id="adsbench"))
     assert isinstance(cls_short, AdsBenchTaskset)
-    cls_hub = vf.load_taskset(AdsBenchConfig(id="parallel-ai/adsbench@1.2.0"))
+    cls_hub = vf.load_taskset(AdsBenchConfig(id="parallel-ai/adsbench@1.3.0"))
     assert isinstance(cls_hub, AdsBenchTaskset)
 
 
-def test_track_filtering_and_invalid_track_rejected() -> None:
-    ts = AdsBenchTaskset(
-        AdsBenchConfig(tracks=["budget-pacing", "api-v26-and-exports"])
+def test_track_filtering_both_splits_and_invalid_track_rejected() -> None:
+    ts_v13 = AdsBenchTaskset(
+        AdsBenchConfig(tracks=["smart-bidding-and-budgets", "recent-changes-currency"])
     )
-    tasks = ts.load()
-    assert len(tasks) == 10
-    assert [t.data.id for t in tasks] == [
+    tasks_v13 = ts_v13.load()
+    assert [t.data.id for t in tasks_v13] == [
+        "T01", "T02", "T03", "T04", "T05",
+        "T21", "T22", "T23", "T24", "T25",
+    ]
+    with pytest.raises(ValueError, match="Unknown track"):
+        AdsBenchTaskset(AdsBenchConfig(split="test", tracks=["budget-pacing"])).load()
+
+    ts_v12 = AdsBenchTaskset(
+        AdsBenchConfig(split="dev", tracks=["budget-pacing", "api-v26-and-exports"])
+    )
+    tasks_v12 = ts_v12.load()
+    assert [t.data.id for t in tasks_v12] == [
         "B01", "B02", "B03", "B04", "B05",
         "B21", "B22", "B23", "B24", "B25",
     ]
-    with pytest.raises(ValueError, match="Unknown track"):
-        AdsBenchTaskset(AdsBenchConfig(tracks=["not-a-track"])).load()
 
 
 def test_chat_only_mode_prompt_and_offline_policy() -> None:
@@ -162,8 +206,9 @@ def test_chat_only_mode_prompt_and_offline_policy() -> None:
     assert ts_sub.load()[0].data.network.allow == ["*"]
 
 
-def test_all_25_gold_score_one_and_noop_score_zero() -> None:
-    ts = AdsBenchTaskset(AdsBenchConfig(enforce_offline=False))
+@pytest.mark.parametrize("split", ["test", "dev"])
+def test_all_25_gold_score_one_and_noop_score_zero(split: str) -> None:
+    ts = AdsBenchTaskset(AdsBenchConfig(split=split, enforce_offline=False))  # type: ignore[arg-type]
     tasks = ts.load()
 
     async def _run() -> None:
@@ -188,13 +233,14 @@ def test_all_25_gold_score_one_and_noop_score_zero() -> None:
     asyncio.run(_run())
 
 
-def test_subprocess_setup_and_validate_all_25_tasks() -> None:
-    ts = AdsBenchTaskset(AdsBenchConfig(enforce_offline=False))
+@pytest.mark.parametrize("split", ["test", "dev"])
+def test_subprocess_setup_and_validate_all_25_tasks(split: str) -> None:
+    ts = AdsBenchTaskset(AdsBenchConfig(split=split, enforce_offline=False))  # type: ignore[arg-type]
     tasks = ts.load()
 
     async def _run() -> None:
         for task in tasks:
-            backend = make_backend(SubprocessConfig(), name=f"test-{task.data.id}")
+            backend = make_backend(SubprocessConfig(), name=f"test-{split}-{task.data.id}")
             deployment = backend.deploy()
             await deployment.start()
             try:
@@ -220,6 +266,7 @@ def test_subprocess_setup_and_validate_all_25_tasks() -> None:
 def test_offline_rescore_recomputes_without_stale_cache() -> None:
     ts = AdsBenchTaskset(AdsBenchConfig(enforce_offline=False))
     task = ts.load()[0]
+    first_key = next(iter(task.data.expected.keys()))
 
     async def _run() -> None:
         trace = _make_trace(task, json.dumps(task.data.expected))
@@ -237,7 +284,7 @@ def test_offline_rescore_recomputes_without_stale_cache() -> None:
         assert trace.reward == 1.0
 
         altered_data = task.data.model_copy(
-            update={"expected": {**task.data.expected, "over_plan_campaign_count": 999}}
+            update={"expected": {**task.data.expected, first_key: -999999}}
         )
         altered_task = AdsBenchTask(altered_data, task.config)
         await altered_task.rescore(trace)
@@ -302,15 +349,19 @@ def test_scoring_modes_and_think_tag_stripping() -> None:
     asyncio.run(_run())
 
 
-def test_v12_adversarial_grader_hardening() -> None:
-    tasks = {
+def test_adversarial_grader_hardening_both_splits() -> None:
+    dev_tasks = {
         t.data.id: t
-        for t in AdsBenchTaskset(AdsBenchConfig(enforce_offline=False)).load()
+        for t in AdsBenchTaskset(AdsBenchConfig(split="dev", enforce_offline=False)).load()
+    }
+    test_tasks = {
+        t.data.id: t
+        for t in AdsBenchTaskset(AdsBenchConfig(split="test", enforce_offline=False)).load()
     }
 
     async def _run() -> None:
-        # 1. Off-grid decimal MUST fail
-        b01 = tasks["B01"]
+        # 1. Off-grid decimal MUST fail (v1.2 B01)
+        b01 = dev_tasks["B01"]
         off_grid = dict(b01.data.expected)
         off_grid["total_monthly_charging_limit_usd"] = round(
             float(off_grid["total_monthly_charging_limit_usd"]) + 0.004, 3
@@ -319,8 +370,8 @@ def test_v12_adversarial_grader_hardening() -> None:
         await b01.score(t_off)
         assert t_off.reward == 0.0
 
-        # 2. Extreme exponents (1e30, 1e1000000, 1e999999999) fail fast with zero crash or hang
-        b23 = tasks["B23"]
+        # 2. Extreme exponents fail fast with zero crash or hang
+        b23 = dev_tasks["B23"]
         for literal in ("1e30", "1e1000000", "1e999999999"):
             t0 = time.monotonic()
             raw_b01 = json.dumps(b01.data.expected).replace(
@@ -340,43 +391,56 @@ def test_v12_adversarial_grader_hardening() -> None:
             assert t_ov23.reward == 0.0
             assert time.monotonic() - t1 < 0.2
 
-        # 3. Reversed sorted array on B24 MUST fail (ordered=True)
-        b24 = tasks["B24"]
-        rev = dict(b24.data.expected)
-        rev["proposal_ids_requiring_correction"] = list(
-            reversed(rev["proposal_ids_requiring_correction"])
+        # 3. Reversed sorted array MUST fail (ordered=True) on both B24 and T16
+        b24 = dev_tasks["B24"]
+        rev_b24 = dict(b24.data.expected)
+        rev_b24["proposal_ids_requiring_correction"] = list(
+            reversed(rev_b24["proposal_ids_requiring_correction"])
         )
-        t_rev = _make_trace(b24, json.dumps(rev))
+        t_rev = _make_trace(b24, json.dumps(rev_b24))
         await b24.score(t_rev)
         assert t_rev.reward == 0.0
 
+        t16 = test_tasks["T16"]
+        rev_t16 = dict(t16.data.expected)
+        rev_t16["top_waste_campaign_ids"] = list(reversed(rev_t16["top_waste_campaign_ids"]))
+        t_rev16 = _make_trace(t16, json.dumps(rev_t16))
+        await t16.score(t_rev16)
+        assert t_rev16.reward == 0.0
+
         # 4. Ambiguous fenced JSON + prose JSON MUST fail recoverable
-        b01_recov = AdsBenchTaskset(
+        t01_recov = AdsBenchTaskset(
             AdsBenchConfig(
+                split="test",
                 enforce_offline=False,
                 task=AdsBenchTaskConfig(scoring_mode="recoverable"),
             )
         ).load()[0]
         ambig = (
             'Draft: {"a": 1}\n```json\n'
-            + json.dumps(b01_recov.data.expected)
+            + json.dumps(t01_recov.data.expected)
             + "\n```"
         )
-        t_ambig = _make_trace(b01_recov, ambig)
-        await b01_recov.score(t_ambig)
+        t_ambig = _make_trace(t01_recov, ambig)
+        await t01_recov.score(t_ambig)
         assert t_ambig.reward == 0.0
         assert t_ambig.metrics["passed_recoverable"] == 0.0
 
-        # 5. B15 includes 14-day exclusion cap field (#131)
-        b15 = tasks["B15"]
-        assert b15.data.expected["minimum_google_ads_exclusions_required"] == 2
-        wrong_cap = dict(b15.data.expected)
-        wrong_cap["minimum_google_ads_exclusions_required"] = 1
-        t_cap = _make_trace(b15, json.dumps(wrong_cap))
-        await b15.score(t_cap)
-        assert t_cap.reward == 0.0
-        assert (
-            t_cap.info["grade"]["failure_classification_source"] == "trap_signature"
-        )
+        # 5. Genuine null vs 0 on v1.3 T19 & T23
+        t19 = test_tasks["T19"]
+        assert t19.data.expected["cm_match_rate_pct"] is None
+        bad_t19 = dict(t19.data.expected)
+        bad_t19["cm_match_rate_pct"] = 0.0
+        tr_t19 = _make_trace(t19, json.dumps(bad_t19))
+        await t19.score(tr_t19)
+        assert tr_t19.reward == 0.0
+
+        t23 = test_tasks["T23"]
+        assert t23.data.expected["pmax_search_theme_cost_usd"] is None
+        bad_t23 = dict(t23.data.expected)
+        bad_t23["pmax_search_theme_cost_usd"] = 0.0
+        tr_t23 = _make_trace(t23, json.dumps(bad_t23))
+        await t23.score(tr_t23)
+        assert tr_t23.reward == 0.0
 
     asyncio.run(_run())

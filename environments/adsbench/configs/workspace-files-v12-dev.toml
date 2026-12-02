@@ -1,0 +1,17 @@
+# AdsBench (v1.2.0 Dev Split, B01-B25) — Generic Coding Agent Config
+# Preserves full reproducibility of the frozen v1.2.0 public dev split.
+
+num_rollouts = 3
+
+[env.taskset]
+id = "adsbench"
+split = "dev"
+mode = "workspace_files"
+enforce_offline = true
+
+[env.taskset.task]
+scoring_mode = "strict"
+strip_thinking_tags = false
+
+[env.agent.harness]
+id = "bash"

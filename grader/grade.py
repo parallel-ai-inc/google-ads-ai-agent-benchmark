@@ -379,7 +379,16 @@ def classify_failure(
             "heuristic_fallback",
         )
     if any(schema[k]["type"] in ("array_str", "boolean", "enum", "dict_enum") for k in failed_keys):
-        if task_meta.get("track") in ("negative-collisions", "conversion-reconciliation", "api-v26-and-exports"):
+        if task_meta.get("track") in (
+            "negative-collisions",
+            "conversion-reconciliation",
+            "api-v26-and-exports",
+            "smart-bidding-and-budgets",
+            "shopping-and-retail",
+            "auctions-geo-and-experiments",
+            "agency-safety-and-governance",
+            "recent-changes-currency",
+        ):
             return (
                 "google_ads_rule",
                 [f"Classification/rule field mismatch on {sorted(failed_keys)} (no exact trap signature matched)"],
@@ -635,6 +644,7 @@ def compute_paired_comparisons(systems: list[dict[str, Any]]) -> list[dict[str, 
                         gained.append(tid)
                     else:
                         regressed.append(tid)
+                n_tasks = max(1, len(b_map))
                 pairs.append({
                     "model_id": m,
                     "baseline_condition": base_c,
@@ -644,7 +654,7 @@ def compute_paired_comparisons(systems: list[dict[str, Any]]) -> list[dict[str, 
                     "baseline_passed": len(both_pass) + len(regressed),
                     "treatment_passed": len(both_pass) + len(gained),
                     "net_task_delta": len(gained) - len(regressed),
-                    "net_pct_point_delta": round((len(gained) - len(regressed)) * 4.0, 1),
+                    "net_pct_point_delta": round((len(gained) - len(regressed)) * (100.0 / n_tasks), 1),
                     "both_pass": both_pass,
                     "both_fail": both_fail,
                     "gained": gained,
@@ -653,6 +663,7 @@ def compute_paired_comparisons(systems: list[dict[str, Any]]) -> list[dict[str, 
             else:
                 # Order-invariant multi-trial aggregation: compare per-task pass-rate means across trials.
                 tids = sorted({x["task_id"] for r in b_runs for x in r["tasks"]})
+                n_tasks = max(1, len(tids))
                 b_mean_total = sum(r["tasks_passed_recoverable"] for r in b_runs) / len(b_runs)
                 t_mean_total = sum(r["tasks_passed_recoverable"] for r in t_runs) / len(t_runs)
                 net_delta = round(t_mean_total - b_mean_total, 4)
@@ -674,7 +685,7 @@ def compute_paired_comparisons(systems: list[dict[str, Any]]) -> list[dict[str, 
                     "baseline_passed": round(b_mean_total, 4),
                     "treatment_passed": round(t_mean_total, 4),
                     "net_task_delta": net_delta,
-                    "net_pct_point_delta": round(net_delta * 4.0, 2),
+                    "net_pct_point_delta": round(net_delta * (100.0 / n_tasks), 2),
                     "per_task_pass_rate_delta": per_task_delta,
                 })
     return pairs
@@ -683,17 +694,32 @@ def compute_paired_comparisons(systems: list[dict[str, Any]]) -> list[dict[str, 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Grade archived Google Ads AI Agent Benchmark runs.")
     ap.add_argument("--replay", default=str(ROOT / "results"), help="Directory containing *.run.json files")
+    ap.add_argument(
+        "--split",
+        choices=("v1.2", "v1.3"),
+        default="v1.2",
+        help="Benchmark split to grade against (default: v1.2 dev split; use v1.3 for blind held-out test split)",
+    )
+    ap.add_argument("--tasks", default=None, help="Optional explicit path to benchmark tasks JSON bundle")
+    ap.add_argument("--gold", default=None, help="Optional explicit path to gold answers JSON bundle")
     ap.add_argument("--verify", action="store_true", help="Enforce strict hash & integrity checks")
     args = ap.parse_args()
 
-    tasks_path = ROOT / "tasks" / "benchmark-v1.json"
-    gold_path = ROOT / "answers" / "gold-v1.json"
+    if args.split == "v1.3":
+        default_tasks = ROOT / "tasks-v1.3" / "benchmark-v1.3.json"
+        default_gold = ROOT / "answers" / "gold-v1.3.json"
+    else:
+        default_tasks = ROOT / "tasks" / "benchmark-v1.json"
+        default_gold = ROOT / "answers" / "gold-v1.json"
+
+    tasks_path = Path(args.tasks) if args.tasks else default_tasks
+    gold_path = Path(args.gold) if args.gold else default_gold
     tasks_bundle = json.loads(tasks_path.read_text(encoding="utf-8"))
     gold_bundle = json.loads(gold_path.read_text(encoding="utf-8"), parse_float=Decimal)
 
     actual_tasks_sha = hashlib.sha256(tasks_path.read_bytes()).hexdigest()
     if actual_tasks_sha != gold_bundle["tasks_bundle_sha256"]:
-        print("FATAL: tasks/benchmark-v1.json hash does not match answers/gold-v1.json!", file=sys.stderr)
+        print(f"FATAL: {tasks_path.name} hash does not match {gold_path.name}!", file=sys.stderr)
         sys.exit(1)
 
     results_dir = Path(args.replay)
@@ -718,7 +744,7 @@ def main() -> None:
         curr = rep["by_category"].get("currency", {"passed_recoverable": 0, "total": 0})
         print(
             f"[{rep['condition']}] {rep['label']:46s} | "
-            f"All: {rep['tasks_passed_recoverable']:2d}/25 (Strict {rep['tasks_passed_strict']:2d}) | "
+            f"All: {rep['tasks_passed_recoverable']:2d}/{rep['tasks_total']} (Strict {rep['tasks_passed_strict']:2d}) | "
             f"Core: {core['passed_recoverable']:2d}/{core['total']} | "
             f"Currency: {curr['passed_recoverable']}/{curr['total']} | "
             f"Fields: {rep['fields_passed']:3d}/{rep['fields_total']}"
@@ -730,13 +756,18 @@ def main() -> None:
 
     summary = {
         "schema_version": tasks_bundle["schema_version"],
+        "split": tasks_bundle.get("split", "dev"),
         "benchmark_name": tasks_bundle["benchmark_name"],
         "published_date": tasks_bundle["published_date"],
         "tasks_bundle_sha256": actual_tasks_sha,
-        "skills_pack_pinned": tasks_bundle["skills_pack_pinned"],
+        "skills_pack_pinned": tasks_bundle.get("skills_pack_pinned"),
         "task_count": tasks_bundle["task_count"],
-        "core_task_count": tasks_bundle.get("core_task_count", 23),
-        "currency_task_count": tasks_bundle.get("currency_task_count", 2),
+        "core_task_count": tasks_bundle.get(
+            "core_task_count", sum(1 for t in tasks_bundle["tasks"] if t.get("category", "core") == "core")
+        ),
+        "currency_task_count": tasks_bundle.get(
+            "currency_task_count", sum(1 for t in tasks_bundle["tasks"] if t.get("category") == "currency")
+        ),
         "total_fields": gold_bundle["total_fields"],
         "tracks": tasks_bundle["tracks"],
         "systems": systems,

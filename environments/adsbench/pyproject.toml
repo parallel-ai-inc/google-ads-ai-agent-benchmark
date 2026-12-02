@@ -1,7 +1,7 @@
 [project]
 name = "adsbench"
-version = "1.2.0"
-description = "AdsBench (v1.2.0) — The Open Benchmark for Google Ads AI Agents by Parallel AI: 25 agency-scale tasks (23 Core + 2 API v26/v26.2 Currency, 5,995 rows, 131 typed fields) with strict zero-tolerance Decimal grading."
+version = "1.3.0"
+description = "AdsBench (v1.3.0) — Blind Held-Out Open Benchmark for Google Ads AI Agents by Parallel AI: 25 unseen test tasks (T01-T25: 20 Core + 5 Recent Changes/API v26.1-v26.2 Currency, 5,226 rows, 155 typed fields) plus frozen v1.2.0 dev split (B01-B25), with strict zero-tolerance Decimal grading."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"

@@ -1,10 +1,15 @@
-"""verifiers v1 taskset for AdsBench (v1.2.0) — Google Ads AI Agent Benchmark 2027.
+"""verifiers v1 taskset for AdsBench (v1.3.0) — Google Ads AI Agent Benchmark 2027.
 
-Wraps the frozen MIT-licensed 25-task benchmark (`B01`-`B25`: 23 Core + 2 API
-v26/v26.2 Currency tasks, 5,995 detail rows, 131 strictly typed fields across
-5 Google Ads tracks) from `parallel-ai-inc/google-ads-ai-agent-benchmark` with
-exact upstream `v1.2.0` Decimal grading parity, evaluator-side gold isolation,
-and offline container network policies.
+Wraps the MIT-licensed Google Ads AI Agent Benchmark from
+`parallel-ai-inc/google-ads-ai-agent-benchmark` with two frozen splits:
+- `split="test"` (default, v1.3.0): 25 brand-new blind held-out tasks (`T01`-`T25`:
+  20 Core + 5 Recent Changes / API v26.1-v26.2 Currency tasks, 5,226 detail rows,
+  155 strictly typed fields, 169 trap signatures across 5 tracks).
+- `split="dev"` (v1.2.0): the original frozen 25-task public dev split (`B01`-`B25`:
+  23 Core + 2 Currency tasks, 5,995 detail rows, 131 strictly typed fields).
+
+Both splits enforce exact upstream Decimal grading parity, SHA-256 bundle verification,
+evaluator-side gold isolation, and offline container network policies.
 """
 
 from __future__ import annotations
@@ -22,7 +27,9 @@ import verifiers.v1 as vf
 
 from adsbench.grader import FAILURE_MODES, _json_safe, grade_attempt
 
-VALID_TRACKS: tuple[str, ...] = (
+SplitName = Literal["test", "dev"]
+
+VALID_TRACKS_V12: tuple[str, ...] = (
     "budget-pacing",
     "negative-collisions",
     "conversion-reconciliation",
@@ -30,14 +37,54 @@ VALID_TRACKS: tuple[str, ...] = (
     "api-v26-and-exports",
 )
 
+VALID_TRACKS_V13: tuple[str, ...] = (
+    "smart-bidding-and-budgets",
+    "shopping-and-retail",
+    "auctions-geo-and-experiments",
+    "agency-safety-and-governance",
+    "recent-changes-currency",
+)
+
+VALID_TRACKS_BY_SPLIT: dict[SplitName, tuple[str, ...]] = {
+    "test": VALID_TRACKS_V13,
+    "dev": VALID_TRACKS_V12,
+}
+
+# Backwards-compatible alias containing all known tracks across both splits
+VALID_TRACKS: tuple[str, ...] = VALID_TRACKS_V13 + VALID_TRACKS_V12
+
 VALID_CATEGORIES: tuple[str, ...] = ("core", "currency")
 
+# Frozen v1.2.0 (`dev` split, B01-B25)
 EXPECTED_TASKS_BUNDLE_SHA256 = (
     "0cd74c831f2f786d6d59887a91896580656b0512f1c8ec07ec0e50d177a96b0e"
 )
 EXPECTED_GOLD_BUNDLE_SHA256 = (
     "854cc76305878cebedba2700c1d121b5dc4d133031cdc4a274e7267b1506b26c"
 )
+
+# Frozen v1.3.0 (`test` split, T01-T25)
+EXPECTED_V13_TASKS_BUNDLE_SHA256 = (
+    "62b74f07869426c168e7faac3ed9952bf90d7e1473040ebaf5eeab9c42629b88"
+)
+EXPECTED_V13_GOLD_BUNDLE_SHA256 = (
+    "cc7d12a05201af92805f2a130e7d05439dad4b1a1ffed5dadf8b250e7357a171"
+)
+
+_SPLIT_BUNDLES: dict[SplitName, tuple[str, str, str, str]] = {
+    "test": (
+        "benchmark-v1.3.json",
+        "gold-v1.3.json",
+        EXPECTED_V13_TASKS_BUNDLE_SHA256,
+        EXPECTED_V13_GOLD_BUNDLE_SHA256,
+    ),
+    "dev": (
+        "benchmark-v1.json",
+        "gold-v1.json",
+        EXPECTED_TASKS_BUNDLE_SHA256,
+        EXPECTED_GOLD_BUNDLE_SHA256,
+    ),
+}
 
 WORKDIR = "/workspace"
 
@@ -47,29 +94,33 @@ CategoryName = Literal["core", "currency"]
 _THINK_BLOCK_RE = re.compile(r"<think>[\s\S]*?</think>\s*", flags=re.IGNORECASE)
 
 
-@lru_cache(maxsize=1)
-def _load_frozen_bundles() -> tuple[dict[str, Any], dict[str, Any]]:
-    """Load and SHA-256 verify the packaged v1.2.0 tasks and gold answers (exact Decimal parse)."""
+@lru_cache(maxsize=2)
+def _load_frozen_bundles(split: SplitName = "test") -> tuple[dict[str, Any], dict[str, Any]]:
+    """Load and SHA-256 verify the packaged tasks and gold answers (exact Decimal parse)."""
+    if split not in _SPLIT_BUNDLES:
+        raise ValueError(f"Unknown split: {split!r}. Valid splits: {sorted(_SPLIT_BUNDLES)}")
+    tasks_fname, gold_fname, exp_tasks_sha, exp_gold_sha = _SPLIT_BUNDLES[split]
+
     data_pkg = files("adsbench.data")
-    tasks_bytes = data_pkg.joinpath("benchmark-v1.json").read_bytes()
-    gold_bytes = data_pkg.joinpath("gold-v1.json").read_bytes()
+    tasks_bytes = data_pkg.joinpath(tasks_fname).read_bytes()
+    gold_bytes = data_pkg.joinpath(gold_fname).read_bytes()
 
     actual_tasks_sha = hashlib.sha256(tasks_bytes).hexdigest()
     actual_gold_sha = hashlib.sha256(gold_bytes).hexdigest()
-    if actual_tasks_sha != EXPECTED_TASKS_BUNDLE_SHA256:
+    if actual_tasks_sha != exp_tasks_sha:
         raise RuntimeError(
-            f"Frozen benchmark-v1.json SHA-256 mismatch: expected {EXPECTED_TASKS_BUNDLE_SHA256}, got {actual_tasks_sha}"
+            f"Frozen {tasks_fname} SHA-256 mismatch: expected {exp_tasks_sha}, got {actual_tasks_sha}"
         )
-    if actual_gold_sha != EXPECTED_GOLD_BUNDLE_SHA256:
+    if actual_gold_sha != exp_gold_sha:
         raise RuntimeError(
-            f"Frozen gold-v1.json SHA-256 mismatch: expected {EXPECTED_GOLD_BUNDLE_SHA256}, got {actual_gold_sha}"
+            f"Frozen {gold_fname} SHA-256 mismatch: expected {exp_gold_sha}, got {actual_gold_sha}"
         )
 
     tasks_bundle = json.loads(tasks_bytes.decode("utf-8"))
     gold_bundle = json.loads(gold_bytes.decode("utf-8"), parse_float=Decimal)
     if gold_bundle.get("tasks_bundle_sha256") != actual_tasks_sha:
         raise RuntimeError(
-            "gold-v1.json tasks_bundle_sha256 does not match benchmark-v1.json"
+            f"{gold_fname} tasks_bundle_sha256 does not match {tasks_fname}"
         )
     return tasks_bundle, gold_bundle
 
@@ -149,6 +200,7 @@ def _preprocess_reply(raw: str, strip_thinking_tags: bool) -> str:
 class AdsBenchData(vf.TaskData):
     """Immutable per-task data. Ground-truth fields stay evaluator-side only."""
 
+    split: SplitName = "test"
     track: str
     category: CategoryName = "core"
     difficulty: str
@@ -180,12 +232,12 @@ class AdsBenchTaskConfig(vf.TaskConfig):
     strip_thinking_tags: bool = False
     """Strip closed `<think>...</think>` blocks before JSON extraction (useful for
     open-weights reasoning models that emit inline chain-of-thought tags). Default
-    `False` preserves exact upstream `v1.2.0` grading behavior.
+    `False` preserves exact upstream grading behavior.
     """
 
 
 class AdsBenchTask(vf.Task[AdsBenchData, AdsBenchState, AdsBenchTaskConfig]):
-    """One frozen AdsBench v1.2.0 task (`B01`-`B25`)."""
+    """One frozen AdsBench task (`T01`-`T25` on `test` split, or `B01`-`B25` on `dev` split)."""
 
     async def setup(self, runtime: vf.Runtime) -> None:
         if self.data.mode == "chat_only":
@@ -208,7 +260,6 @@ class AdsBenchTask(vf.Task[AdsBenchData, AdsBenchState, AdsBenchTaskConfig]):
             "track": self.data.track,
             "category": self.data.category,
         }
-        # Preserve exact Decimal expected values during comparison even if TaskData was serialized
         gold_entry = {
             "category": self.data.category,
             "expected": _expected_to_decimals(self.data.expected),
@@ -218,9 +269,9 @@ class AdsBenchTask(vf.Task[AdsBenchData, AdsBenchState, AdsBenchTaskConfig]):
         return grade_attempt(task_meta, gold_entry, prepared)
 
     def _grade_trace(self, trace: vf.Trace) -> dict[str, Any]:
-        # Always recompute cleanly (sub-millisecond) so Task.rescore never serves stale state.
         result = self._grade_raw(trace.last_reply)
         trace.info["grade"] = {
+            "split": self.data.split,
             "task_id": result["task_id"],
             "track": result["track"],
             "category": result["category"],
@@ -294,7 +345,10 @@ class AdsBenchTask(vf.Task[AdsBenchData, AdsBenchState, AdsBenchTaskConfig]):
                 [
                     "sh",
                     "-c",
-                    "test ! -e gold-v1.json && test ! -e inputs/gold-v1.json && test ! -e answers/gold-v1.json",
+                    (
+                        "test ! -e gold-v1.json && test ! -e inputs/gold-v1.json && test ! -e answers/gold-v1.json "
+                        "&& test ! -e gold-v1.3.json && test ! -e inputs/gold-v1.3.json && test ! -e answers/gold-v1.3.json"
+                    ),
                 ],
                 {},
             )
@@ -321,10 +375,18 @@ class AdsBenchTask(vf.Task[AdsBenchData, AdsBenchState, AdsBenchTaskConfig]):
 class AdsBenchConfig(vf.TasksetConfig):
     """Dataset-level configuration exposed via CLI flags and TOML."""
 
+    split: SplitName = "test"
+    """Benchmark split to load:
+    - `test` (default, v1.3.0): 25 brand-new blind held-out tasks (`T01`-`T25`, 20 Core + 5 Currency,
+      155 scored fields, 5,226 detail rows).
+    - `dev` (v1.2.0): frozen 25-task public dev split (`B01`-`B25`, 23 Core + 2 Currency,
+      131 scored fields, 5,995 detail rows).
+    """
+
     mode: ModeName = "workspace_files"
     """Prompt and workspace presentation:
     - `workspace_files` (default): stages task CSV/JSON inputs under `inputs/` and replaces
-      inline fenced file bodies with file pointers (cuts B09 from ~60 KB to <5 KB).
+      inline fenced file bodies with file pointers.
     - `workspace_inline`: stages `inputs/` AND retains full inline prompt text.
     - `chat_only`: inline prompt data only, zero workspace setup; MUST be paired with the
       `null` harness (`--env.agent.harness.id null` or `configs/chat-only.toml`).
@@ -337,28 +399,28 @@ class AdsBenchConfig(vf.TasksetConfig):
     """
 
     tracks: list[str] | None = None
-    """Optional subset of track slugs to load (default: all 5 tracks / all 25 tasks)."""
+    """Optional subset of track slugs to load (default: all 5 tracks / all 25 tasks in the active split)."""
 
     categories: list[CategoryName] | None = None
-    """Optional subset of task categories (`core` = 23 evergreen tasks B01-B23;
-    `currency` = 2 API v26/v26.2 tasks B24-B25). Default loads all 25 tasks.
-    """
+    """Optional subset of task categories (`core` or `currency`). Default loads all 25 tasks."""
 
     task: AdsBenchTaskConfig = AdsBenchTaskConfig()
 
 
 class AdsBenchTaskset(vf.Taskset[AdsBenchTask, AdsBenchConfig]):
-    """Loader for the frozen 25-task AdsBench (v1.2.0) benchmark."""
+    """Loader for AdsBench (`v1.3.0` blind `test` split `T01`-`T25` by default; `dev` split `B01`-`B25`)."""
 
     def load(self) -> list[AdsBenchTask]:
-        tasks_bundle, gold_bundle = _load_frozen_bundles()
+        tasks_bundle, gold_bundle = _load_frozen_bundles(self.config.split)
+        valid_tracks = VALID_TRACKS_BY_SPLIT[self.config.split]
 
         selected_tracks: set[str] | None = None
         if self.config.tracks is not None:
-            unknown = sorted(set(self.config.tracks) - set(VALID_TRACKS))
+            unknown = sorted(set(self.config.tracks) - set(valid_tracks))
             if unknown:
                 raise ValueError(
-                    f"Unknown track(s): {unknown}. Valid tracks: {list(VALID_TRACKS)}"
+                    f"Unknown track(s) for split={self.config.split!r}: {unknown}. "
+                    f"Valid tracks: {list(valid_tracks)}"
                 )
             selected_tracks = set(self.config.tracks)
 
@@ -396,6 +458,7 @@ class AdsBenchTaskset(vf.Taskset[AdsBenchTask, AdsBenchConfig]):
                 network=network_policy,
                 timeout=vf.TaskTimeout(setup=60, agent=600, finalize=30, scoring=30),
                 resources=vf.TaskResources(cpu=1, memory=2, disk=5),
+                split=self.config.split,
                 track=task["track"],
                 category=category,
                 difficulty=task["difficulty"],
